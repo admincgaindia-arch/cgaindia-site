@@ -810,4 +810,101 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelecto
 })();
 </script>
 <script src="/assets/lang.js" defer></script>
+<script>
+/* CGA signature pad (28 Nov 2026): adds a draw / upload signature box to the engagement sign form
+   and sends it as "sig" with the sign request. */
+(function () {
+  if (window.__cgaSigPad) { return; } window.__cgaSigPad = 1;
+  var sigData = '';
+  var css = '.cga-sp{margin:.6rem 0 .4rem}.cga-sp canvas{display:block;width:100%;max-width:520px;height:160px;border:1.5px dashed #9aa9b2;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}'
+    + '.cga-sp .sp-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.45rem;align-items:center}.cga-sp .sp-b{font:inherit;font-size:.85rem;padding:.4rem .8rem;border:1px solid #9aa9b2;border-radius:8px;background:#fff;color:#0b2f4a;cursor:pointer}'
+    + '.cga-sp .sp-h{font-size:.8rem;color:#5a6b76}.cga-sp .sp-ok{font-size:.8rem;color:#1f7a3d;font-weight:600}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+
+  function setup(nameInput) {
+    if (nameInput.getAttribute('data-sp')) { return; }
+    nameInput.setAttribute('data-sp', '1');
+    var lbl = document.querySelector('label[for="eg-name"]');
+    if (lbl) { lbl.textContent = 'Sign karne wale vyakti ka poora naam (Partner / Director / Proprietor)'; }
+    nameInput.value = ''; nameInput.placeholder = 'Jaise: Umesh Agarwal';
+    var box = document.createElement('div'); box.className = 'cga-sp';
+    box.innerHTML = '<label style="display:block;font-weight:600;margin-bottom:.3rem">Apna signature banaiye (ungli ya mouse se), jaise pen se karte hain</label>'
+      + '<canvas id="cga-pad" aria-label="Signature box"></canvas>'
+      + '<div class="sp-row"><button type="button" class="sp-b" id="cga-clear">Saaf kariye</button>'
+      + '<label class="sp-b" style="margin:0">Signature ki photo upload<input type="file" id="cga-sigfile" accept="image/*" style="display:none"></label>'
+      + '<span class="sp-h" id="cga-sphint">Box mein sign kariye</span></div>';
+    nameInput.parentNode.insertBefore(box, nameInput.nextSibling);
+    var cv = box.querySelector('canvas'), ctx, drawing = false, dirty = false, last = null;
+    function size() {
+      var r = cv.getBoundingClientRect(), dpr = Math.max(1, window.devicePixelRatio || 1);
+      cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
+      ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.lineWidth = 2.4; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#14286b';
+      dirty = false; sigData = ''; hint('Box mein sign kariye', false);
+    }
+    function hint(t, ok) { var h = document.getElementById('cga-sphint'); h.textContent = t; h.className = ok ? 'sp-ok' : 'sp-h'; }
+    function pos(ev) { var r = cv.getBoundingClientRect(); return { x: ev.clientX - r.left, y: ev.clientY - r.top }; }
+    cv.addEventListener('pointerdown', function (ev) { ev.preventDefault(); drawing = true; last = pos(ev); try { cv.setPointerCapture(ev.pointerId); } catch (x) {} ctx.beginPath(); ctx.arc(last.x, last.y, 1.1, 0, 7); ctx.fillStyle = '#14286b'; ctx.fill(); });
+    cv.addEventListener('pointermove', function (ev) { if (!drawing) { return; } ev.preventDefault(); var p = pos(ev); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p; dirty = true; });
+    function end() { if (!drawing) { return; } drawing = false; if (dirty) { sigData = trimmed(); hint('Signature tayyar hai', true); } }
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end); cv.addEventListener('pointerleave', end);
+    box.querySelector('#cga-clear').addEventListener('click', function () { size(); });
+    box.querySelector('#cga-sigfile').addEventListener('change', function () {
+      var f = this.files && this.files[0]; if (!f) { return; }
+      var rd = new FileReader();
+      rd.onload = function () {
+        var im = new Image();
+        im.onload = function () {
+          size();
+          var r = cv.getBoundingClientRect(), k = Math.min(r.width / im.width, r.height / im.height);
+          var w = im.width * k, hgt = im.height * k;
+          ctx.drawImage(im, (r.width - w) / 2, (r.height - hgt) / 2, w, hgt);
+          dirty = true; sigData = trimmed(); hint('Photo se signature lag gaya', true);
+        };
+        im.src = rd.result;
+      };
+      rd.readAsDataURL(f);
+    });
+    function trimmed() {
+      var w = cv.width, hh = cv.height, d = ctx.getImageData(0, 0, w, hh).data, x0 = w, y0 = hh, x1 = 0, y1 = 0;
+      for (var y = 0; y < hh; y += 2) { for (var x = 0; x < w; x += 2) { var i = (y * w + x) * 4; if (d[i + 3] > 20 && (d[i] < 235 || d[i + 1] < 235 || d[i + 2] < 235)) { if (x < x0) { x0 = x; } if (y < y0) { y0 = y; } if (x > x1) { x1 = x; } if (y > y1) { y1 = y; } } } }
+      if (x1 <= x0 || y1 <= y0) { return ''; }
+      var pad = 8; x0 = Math.max(0, x0 - pad); y0 = Math.max(0, y0 - pad); x1 = Math.min(w, x1 + pad); y1 = Math.min(hh, y1 + pad);
+      var sc = Math.min(1, 600 / (x1 - x0), 200 / (y1 - y0));
+      var o = document.createElement('canvas'); o.width = Math.max(1, Math.round((x1 - x0) * sc)); o.height = Math.max(1, Math.round((y1 - y0) * sc));
+      o.getContext('2d').drawImage(cv, x0, y0, x1 - x0, y1 - y0, 0, 0, o.width, o.height);
+      return o.toDataURL('image/png');
+    }
+    size();
+    window.addEventListener('resize', function () { if (!dirty) { size(); } });
+  }
+
+  /* Block signing until a signature exists */
+  document.addEventListener('click', function (ev) {
+    var b = ev.target && ev.target.closest && ev.target.closest('#eg-sign');
+    if (!b || !document.getElementById('cga-pad')) { return; }
+    if (!sigData) {
+      ev.preventDefault(); ev.stopImmediatePropagation();
+      var m = document.getElementById('eg-msg'); if (m) { m.className = 'eg-msg e'; m.textContent = 'Pehle signature box mein apna signature banaiye.'; }
+      document.getElementById('cga-pad').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, true);
+
+  /* Attach the signature to the sign request */
+  var of = window.fetch;
+  window.fetch = function (url, opt) {
+    try {
+      if (String(url).indexOf('/webhook/cga-eng') >= 0 && opt && typeof opt.body === 'string') {
+        var bd = JSON.parse(opt.body);
+        if (bd && bd.action === 'sign') { bd.sig = sigData; opt = Object.assign({}, opt, { body: JSON.stringify(bd) }); }
+      }
+    } catch (x) {}
+    return of.apply(this, [url, opt]);
+  };
+
+  function scan() { var n = document.getElementById('eg-name'); if (n) { setup(n); } }
+  new MutationObserver(scan).observe(document.documentElement, { childList: true, subtree: true });
+  scan();
+})();
+</script>
 </body></html>
