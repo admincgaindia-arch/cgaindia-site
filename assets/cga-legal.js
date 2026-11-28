@@ -44,6 +44,22 @@ var LEGAL_CSS = '<style>'
   + '@media print{.doc{max-width:none}.doc+.doc{border-top:0;margin-top:0}}'
   + '</style>';
 
+function cgaDateWords(s) {
+  var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) { return String(s || ''); }
+  var M = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  return Number(m[3]) + ' ' + M[Number(m[2]) - 1] + ' ' + m[1];
+}
+function cgaCgaStamp(dateTxt, ref, e) {
+  return '<div class="sig" style="page-break-inside:avoid">For <b>Canjain Global Advisors Private Limited</b>'
+    + '<table style="border-collapse:collapse;margin-top:2px"><tr><td style="vertical-align:bottom;padding:0 16px 0 0;border:0">'
+    + '<div class="sg" style="font-family:&#39;Mrs Saint Delafield&#39;,&#39;Great Vibes&#39;,cursive;font-size:38px">Neeraj Jain</div>'
+    + '<div class="ln"><b>Neeraj Jain</b><br>Founder &amp; CEO (Director)</div></td>'
+    + '<td style="vertical-align:bottom;padding:0;border:0"><div style="border:1.5px solid #0b4a6e;border-radius:4px;padding:6px 10px;font-family:Arial,sans-serif;font-size:9.5px;line-height:1.5;color:#0b2f4a;background:#f2f7fb;min-width:235px">'
+    + '<div style="font-weight:bold;color:#0b4a6e;font-size:10.5px">&#10004; Signed for CGA</div>'
+    + 'Signed by: <b>Neeraj Jain</b>, Director<br>For: Canjain Global Advisors Private Limited<br>CIN U69201DL2025PTC450616<br>Date: ' + e(dateTxt || 'on acceptance by the Client') + '<br>Ref.: ' + e(ref)
+    + '<br><span style="color:#5a6b76">Issued electronically under Section 3A, IT Act 2000</span></div></td></tr></table></div>';
+}
 function cgaLetterhead(e) {
   return '<div class="lh"><img src="https://cgaindia.com/assets/img/cga-logo.png" alt="CGA"><div class="co"><b>CANJAIN GLOBAL ADVISORS PRIVATE LIMITED</b>'
     + 'Tax &middot; Compliance &middot; Legal Advisory<br>'
@@ -325,7 +341,7 @@ function renderKit(k, fd, acc) {
       + '<div class="au">Executed electronically. Authenticated by one-time password sent to ' + e(acc.email || k.email) + ' on ' + e(istTxt(acc.at)) + ' from IP address ' + e(acc.ip) + '. Ref. ' + ref + '. Electronic record under Sections 4, 5 and 10A of the Information Technology Act, 2000.</div></div>';
   }
   function cgaSign() {
-    return '<div class="sig">For <b>' + CGA.name + '</b><div class="sg">Neeraj Jain</div><div class="ln"><b>Neeraj Jain</b><br>Director</div></div>';
+    return cgaCgaStamp(dated, ref, e);
   }
   function cl(no, t) { return '<p class="cl"><b>' + no + '</b>' + t + '</p>'; }
 
@@ -339,6 +355,7 @@ function renderKit(k, fd, acc) {
       + '<p><b>Sub.: Terms of our continuing engagement as your tax, compliance and advisory consultants from financial year ' + e(fy) + '</b></p>'
       + '<p>Dear Sir / Madam,</p>'
       + '<p>We thank you for the confidence you have reposed in us. With a view to placing our long-standing professional relationship on a clear and documented footing, and in keeping with the practice followed by well-run professional firms, we set out below the terms on which Canjain Global Advisors Private Limited (&ldquo;CGA&rdquo;) shall continue to act for you. These terms apply equally to the work we are presently handling for you and to every assignment you may entrust to us hereafter.</p>'
+      + (k.since ? '<p>Our engagement with you commenced on <b>' + e(cgaDateWords(k.since)) + '</b>, the date on which the work was first allotted to us. This letter records and confirms the terms on which we have acted for you since that date, and these terms shall apply with effect from that date.</p>' : '')
       + '<h2>1. Services</h2><p>We shall render the services set out below. Any other work shall be a separate assignment, to be undertaken only on your written request and on fees agreed in writing.</p>'
       + table(['Service', 'Period', 'Professional fee (excluding GST)', 'Billing'], svcRows)
       + '<h2>2. Information and approvals</h2><p>The services depend upon your furnishing complete and correct information, records and approvals in time. Every return and form will be filed only after its approval by you or by a person authorised by you in the Declaration of Authorised Persons accompanying this letter.</p>'
@@ -600,7 +617,7 @@ var body = cgaLetterhead(e)
   + '<p><b>Sub.: Engagement for ' + e(c.service) + '</b></p>'
   + '<p>Dear Sir / Madam,</p>'
   + '<p>We thank you for entrusting the above assignment to Canjain Global Advisors Private Limited (&ldquo;CGA&rdquo;, &ldquo;we&rdquo; or &ldquo;us&rdquo;). The purpose of this letter is to confirm the scope of the assignment, the time frame, our fees and the respective responsibilities of yourself (&ldquo;the Client&rdquo;) and of CGA. This letter and the Standard Terms of Engagement annexed to it together govern this assignment and every further assignment we may undertake for you.</p>'
-  + '<h2>1. Scope of the assignment</h2><p>Our work shall comprise the following:</p>' + ul(scope)
+  + (c.since ? '<p>Our engagement with you commenced on <b>' + e(cgaDateWords(c.since)) + '</b>, the date on which this work was first allotted to us. This letter records and confirms the terms on which we have acted for you since that date, and these terms shall apply with effect from that date.</p>' : '') + '<h2>1. Scope of the assignment</h2><p>Our work shall comprise the following:</p>' + ul(scope)
   + (tierNote ? '<p>' + tierNote + '</p>' : '')
   + '<p>Unless separately agreed in writing, the assignment does not include government fees, challans, taxes, interest, penalties or late fees; representation before any authority or court not mentioned above; or work relating to any other period or entity.</p>'
   + '<h2>2. Time frame</h2><p><b>Expected time frame:</b> ' + e(timeline.charAt(0).toUpperCase() + timeline.slice(1)) + '.</p><p>The time frame commences only on receipt of complete documents, information and approvals, and shall stand extended by any delay on the part of the Client, any government portal or authority, or any third party.</p>'
@@ -609,7 +626,7 @@ var body = cgaLetterhead(e)
   + '<h2>5. Standard Terms of Engagement</h2><p>The annexed Standard Terms form an integral part of this letter. We would draw your particular attention to the clauses dealing with authority to instruct (clause 4), digital signatures and credentials (clause 5), fees (clause 6), lien (clause 7), limitation of liability (clause 8) and indemnity (clause 9).</p>'
   + '<p>Kindly signify your acceptance of this letter and the annexed Standard Terms by executing the acceptance below. Our team will commence the assignment immediately thereafter.</p>'
   + '<p>Yours faithfully,</p>'
-  + '<div class="sig">For <b>Canjain Global Advisors Private Limited</b><div class="sg" style="font-family:&#39;Mrs Saint Delafield&#39;,&#39;Great Vibes&#39;,cursive;font-size:38px">Neeraj Jain</div><div class="ln"><b>Neeraj Jain</b><br>Director</div></div>'
+  + cgaCgaStamp(dateTxt, 'CGA/' + engId + '/' + fy, e)
   + '<h2>Acceptance by the Client</h2><p>I/We have read and understood this letter and the annexed Standard Terms of Engagement and accept them for and on behalf of the Client.</p>'
   + 'CLIENT_ACCEPTANCE'
   + '<div style="page-break-before:always;margin-top:26px;border-top:1px solid #999;padding-top:20px">' + cgaLetterhead(e) + cgaStandardTerms({ e: e }) + '<p class="nt" style="margin-top:12px">Annexure to engagement letter Ref. CGA/' + engId + '/' + fy + '</p></div>';
