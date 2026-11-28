@@ -59,7 +59,7 @@
     ctx.fillStyle = 'rgba(0,41,61,0.92)'; ctx.fillRect(40, H - 230, W - 80, 190);
     if (logo.complete && logo.naturalWidth) { var lw = 300, lh = lw * logo.naturalHeight / logo.naturalWidth; ctx.drawImage(logo, 90, H - 135 - lh / 2, lw, lh); }
     ctx.textAlign = 'right'; ctx.fillStyle = '#ffffff'; ctx.font = 'bold 36px Arial,sans-serif'; ctx.fillText('CGA India', W - 90, H - 160);
-    ctx.fillStyle = '#ffe9a8'; ctx.font = '30px Arial,sans-serif'; ctx.fillText('cgaindia.com  |  +91 99966 47888', W - 90, H - 112);
+    ctx.fillStyle = '#ffe9a8'; ctx.font = '30px Arial,sans-serif'; ctx.fillText('cgaindia.com  |  +91 88600 84000', W - 90, H - 112);
     ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.font = '24px Arial,sans-serif'; ctx.fillText('Tax \u00b7 GST \u00b7 Compliance \u00b7 Legal', W - 90, H - 74);
   }
   function msgText(name) { return f[2] + '! ' + f[5] + (name ? '\n\n- ' + name : '') + '\n\nShubhkamnayein: CGA India (cgaindia.com)'; }

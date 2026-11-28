@@ -49,7 +49,7 @@
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = 'Application bhejiye';
-        show('Abhi form submit nahi ho paaya. Thodi der baad dobara try kariye, ya apna resume <a href="https://wa.me/919996647888?text=' + encodeURIComponent('Training / job application: ' + (fd.get('name') || '') + ', ' + (fd.get('city') || '') + ', ' + (fd.get('apply_for') || '')) + '" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.', false);
+        show('Abhi form submit nahi ho paaya. Thodi der baad dobara try kariye, ya apna resume <a href="https://wa.me/918860084000?text=' + encodeURIComponent('Training / job application: ' + (fd.get('name') || '') + ', ' + (fd.get('city') || '') + ', ' + (fd.get('apply_for') || '')) + '" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.', false);
       });
   });
 })();

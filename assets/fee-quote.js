@@ -6,7 +6,7 @@
   var D = null, G = 0, S = null, T = null, Q = '';
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function inr(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
-  function wa(t) { return 'https://wa.me/919996647888?text=' + encodeURIComponent(t); }
+  function wa(t) { return 'https://wa.me/918860084000?text=' + encodeURIComponent(t); }
   function paint() {
     if (!D) { app.innerHTML = '<p class="fq-muted">Fees load ho rahi hai...</p>'; return; }
     var h = '<div class="fq-search"><input id="fqQ" type="search" placeholder="Service dhoondhiye: jaise ITR, GST, company, trademark..." value="' + esc(Q) + '"></div>';
@@ -47,5 +47,5 @@
     var want = (location.hash || '').replace('#', '');
     if (want) { var s = find(want + '.html') || find(want); if (s) { S = s; D.groups.forEach(function (g, i) { if (g.s.indexOf(s) >= 0) { G = i; } }); } }
     paint();
-  }).catch(function () { app.innerHTML = '<p class="fq-muted">Fees load nahi ho payi. <a href="https://wa.me/919996647888">WhatsApp par poochhiye</a>.</p>'; });
+  }).catch(function () { app.innerHTML = '<p class="fq-muted">Fees load nahi ho payi. <a href="https://wa.me/918860084000">WhatsApp par poochhiye</a>.</p>'; });
 })();

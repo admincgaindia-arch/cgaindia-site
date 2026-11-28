@@ -33,11 +33,11 @@
   var SEV = { low: ['Kam jokhim', '#17773f', '#e6f6ec'], medium: ['Dhyan dijiye', '#8a5a00', '#fff4e0'], high: ['Gambhir', '#b3261e', '#fdecea'], urgent: ['Turant kaarwai', '#ffffff', '#b3261e'] };
   function list(a) { return Array.isArray(a) && a.length ? '<ul>' + a.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '<p class="nd-muted">-</p>'; }
   function render(r) {
-    if (r.is_notice === false) { $('ndRes').innerHTML = '<div class="nd-card"><h3>Ye notice jaisa nahi lag raha</h3><p>' + esc(r.summary) + '</p><p>Saaf photo (poora page, roshni mein) ya PDF dobara bhejiye, ya <a href="https://wa.me/919996647888" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.</p></div>'; return; }
+    if (r.is_notice === false) { $('ndRes').innerHTML = '<div class="nd-card"><h3>Ye notice jaisa nahi lag raha</h3><p>' + esc(r.summary) + '</p><p>Saaf photo (poora page, roshni mein) ya PDF dobara bhejiye, ya <a href="https://wa.me/918860084000" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.</p></div>'; return; }
     var sv = SEV[String(r.severity || '').toLowerCase()] || ['Jaanch zaroori', '#005176', '#e3f3f9'];
     var dl = r.reply_deadline ? esc(r.reply_deadline) + (r.days_left != null ? ' <span class="nd-pill" style="background:' + (r.days_left <= 7 ? '#fdecea;color:#b3261e' : '#e6f6ec;color:#17773f') + '">' + (r.days_left < 0 ? (-r.days_left) + ' din nikal gaye' : r.days_left + ' din baaki') + '</span>' : '') : 'Notice mein saaf nahi';
     var rows = [['Kis vibhag ka', r.authority], ['Notice', r.notice_type], ['Section / rule', r.section], ['Reference / DIN', r.reference_no], ['Notice ki date', r.notice_date], ['Period', r.period], ['Amount', r.amount_demanded]].filter(function (x) { return x[1]; }).map(function (x) { return '<tr><td>' + x[0] + '</td><td><b>' + esc(x[1]) + '</b></td></tr>'; }).join('');
-    var wa = 'https://wa.me/919996647888?text=' + encodeURIComponent('Namaste, mujhe notice ka reply karwana hai: ' + (r.notice_type || '') + (r.reply_deadline ? ' (deadline ' + r.reply_deadline + ')' : ''));
+    var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Namaste, mujhe notice ka reply karwana hai: ' + (r.notice_type || '') + (r.reply_deadline ? ' (deadline ' + r.reply_deadline + ')' : ''));
     $('ndRes').innerHTML = '<div class="nd-card">' +
       '<div class="nd-top"><span class="nd-sev" style="color:' + sv[1] + ';background:' + sv[2] + '">' + sv[0] + '</span><span class="nd-muted">AI confidence: ' + esc(r.confidence || '-') + '</span></div>' +
       '<h3>' + esc(r.notice_type || 'Aapka notice') + '</h3><p class="nd-sum">' + esc(r.summary) + '</p>' +
@@ -63,6 +63,6 @@
       .then(function () { return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); })
       .then(function (r) { return r.json(); })
       .then(function (r) { btn.disabled = false; if (r && r.ok && r.result) { say('Ho gaya! Summary neeche hai. CGA team bhi aapse sampark karegi.'); render(r.result); } else { say((r && r.error) || 'Abhi notice padh nahi paaye. Dobara try kariye.', true); } })
-      .catch(function (e) { btn.disabled = false; say(e && e.message === 'big' ? 'File 5 MB se badi hai. Chhoti photo ya PDF bhejiye.' : 'Network dikkat. Dobara try kariye ya WhatsApp kariye: +91 99966 47888.', true); });
+      .catch(function (e) { btn.disabled = false; say(e && e.message === 'big' ? 'File 5 MB se badi hai. Chhoti photo ya PDF bhejiye.' : 'Network dikkat. Dobara try kariye ya WhatsApp kariye: +91 88600 84000.', true); });
   });
 })();

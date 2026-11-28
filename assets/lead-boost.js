@@ -12,7 +12,7 @@
   if (/portal|client-kit|kit-staff|engagement|pay\.html|contact|book-consultation|draft|careers|associate|attendance|partner-dash|404/.test(path)) { return; }
 
   var ENDPOINT = 'https://cga.app.n8n.cloud/webhook/lead';
-  var WA = 'https://wa.me/919996647888?text=';
+  var WA = 'https://wa.me/918860084000?text=';
   var store = function (k, v) { try { if (v === undefined) { return window.localStorage.getItem(k); } window.localStorage.setItem(k, v); } catch (e) { return null; } return null; };
   var sess = function (k, v) { try { if (v === undefined) { return window.sessionStorage.getItem(k); } window.sessionStorage.setItem(k, v); } catch (e) { return null; } return null; };
   if (store('cgaLeadDone')) { return; }

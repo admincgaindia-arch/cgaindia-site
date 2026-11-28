@@ -305,7 +305,7 @@
       }
       sel = 0;
       if (!cur.length) {
-        res.innerHTML = '<div class="cms-empty">Kuch nahi mila. <a href="services.html">Saari services dekhiye</a> ya <a href="https://wa.me/919996647888?text=BIZ" target="_blank" rel="noopener">WhatsApp par poochiye</a>.</div>';
+        res.innerHTML = '<div class="cms-empty">Kuch nahi mila. <a href="services.html">Saari services dekhiye</a> ya <a href="https://wa.me/918860084000?text=BIZ" target="_blank" rel="noopener">WhatsApp par poochiye</a>.</div>';
         return;
       }
       res.innerHTML = cur.map(function (x, i) {
@@ -421,7 +421,7 @@
             var code = String(d.code).replace(/[^A-Z0-9]/g, '');
             set('cga_cpn', JSON.stringify({ code: code, exp: d.expires_on, m: m }));
             try { if (window.gtag) { window.gtag('event', 'generate_lead', { method: 'coupon' }); } } catch (x) {}
-            var wa = 'https://wa.me/919996647888?text=' + encodeURIComponent('Namaste CGA, mera coupon code ' + code + ' hai. Mujhe is service ke liye madad chahiye: ');
+            var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, mera coupon code ' + code + ' hai. Mujhe is service ke liye madad chahiye: ');
             ov.querySelector('.cpn-body').innerHTML = '<p><b>Badhai ho!</b> Aapka coupon taiyaar hai' + (d.isNew === false ? ' (is number par pehle se bana hua)' : '') + ':</p>'
               + '<div class="cpn-code"><b>' + code + '</b><button type="button" class="cpn-cp">Copy</button></div>'
               + '<p style="font-size:.85rem;color:#46626f">Valid: ' + fmt(d.expires_on) + ' tak. Online payment ke form mein ye code daaliye, ya WhatsApp / call par order karte waqt bataiye.</p>'
@@ -434,7 +434,7 @@
             var cp = ov.querySelector('.cpn-cp');
             cp.addEventListener('click', function () { try { navigator.clipboard.writeText(code); cp.textContent = 'Copied'; } catch (x) { cp.textContent = code; } });
           })
-          .catch(function () { btn.disabled = false; btn.textContent = 'Coupon paiye'; err.innerHTML = 'Abhi coupon nahi ban paaya. <a href="https://wa.me/919996647888?text=' + encodeURIComponent('Namaste CGA, mujhe website wala 10% welcome coupon chahiye.') + '" target="_blank" rel="noopener">WhatsApp par maangiye</a>.'; err.style.display = 'block'; });
+          .catch(function () { btn.disabled = false; btn.textContent = 'Coupon paiye'; err.innerHTML = 'Abhi coupon nahi ban paaya. <a href="https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, mujhe website wala 10% welcome coupon chahiye.') + '" target="_blank" rel="noopener">WhatsApp par maangiye</a>.'; err.style.display = 'block'; });
       });
     }
     setTimeout(show, force ? 800 : 25000);
@@ -907,8 +907,8 @@
     if (/^(portal|pay|engagement|review|careers|associate|partners|samvaad[a-z0-9-]*|privacy|terms|refund|contact|notice-decoder|tax-calculators|gst-2b-reconciliation|interest-late-fee-calculator|case-law-search|ais-mismatch-checker|tax-help-desk|fee-quote|book-consultation|health-check|recovery-desk|notice-cover|templates|documents-checklist|compliance-calendar|free-tools)[.]html$/.test(file)) { return; }
     var T = { en: ['WhatsApp par baat kariye', 'Call kariye'], hi: ['WhatsApp पर बात करें', 'कॉल करें'], pa: ['WhatsApp ਉੱਤੇ ਗੱਲ ਕਰੋ', 'ਕਾਲ ਕਰੋ'], mr: ['WhatsApp वर बोला', 'कॉल करा'], gu: ['WhatsApp પર વાત કરો', 'કોલ કરો'], bn: ['WhatsApp-এ কথা বলুন', 'কল করুন'] }[L];
     var topic = String(document.title || '').split('|')[0].split(' — ')[0].split(' – ')[0].replace(/\s+/g, ' ').trim().slice(0, 60);
-    var wa = 'https://wa.me/919996647888?text=' + encodeURIComponent('Namaste CGA, mujhe is baare mein baat karni hai: ' + topic);
-    var tel = 'tel:+919996647888';
+    var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, mujhe is baare mein baat karni hai: ' + topic);
+    var tel = 'tel:+918860084000';
     var st = document.createElement('style');
     st.textContent = '.cga-hcta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.cga-hcta a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;line-height:1.2}.cga-hcta .w{background:#25D366;color:#fff}.cga-hcta .c{border:1.5px solid currentColor}.cga-mbar{display:none}@media(max-width:760px){.cga-mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#00293d;padding:10px 14px;gap:10px;align-items:center;box-shadow:0 -10px 30px -12px rgba(0,0,0,.5)}.cga-mbar .w{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;font-weight:700;font-size:.95rem;padding:13px 14px;border-radius:999px;text-decoration:none}.cga-mbar .c{flex:none;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;color:#fff;text-decoration:none;font-size:1.15rem}body.cga-has-mbar{padding-bottom:70px}body.cga-has-mbar .wa-float{display:none}}';
     (document.head || document.documentElement).appendChild(st);

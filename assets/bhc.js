@@ -1,7 +1,7 @@
 
 (function(){
   'use strict';
-  var WA = 'https://wa.me/919996647888?text=';
+  var WA = 'https://wa.me/918860084000?text=';
   var NL = String.fromCharCode(10);
 
   var Q = [

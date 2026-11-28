@@ -299,7 +299,7 @@ function finish(){
    });
  }
 
- var wa='https://wa.me/919996647888?text='+encodeURIComponent(waText(r));
+ var wa='https://wa.me/918860084000?text='+encodeURIComponent(waText(r));
  h+='<div class="hc-act">'
   +'<p class="hc-hint">Aage baat karni ho toh ye button aapke jawab saath le jata hai — dobara sab likhna nahi padega.</p>'
   +'<a class="btn btn-gold" data-wa href="'+wa+'" target="_blank" rel="noopener">Ye result WhatsApp par bhejiye</a>'

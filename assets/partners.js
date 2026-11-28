@@ -51,7 +51,7 @@
         })
         .catch(function () {
           btn.disabled = false; btn.textContent = label;
-          say('Abhi submit nahi ho paaya. Thodi der baad try kariye, ya <a href="https://wa.me/919996647888?text=' + encodeURIComponent('CGA Partner: ' + (data.partner_name || '') + ' ' + (kind === 'refer' ? '- client refer karna hai: ' + (data.client_name || '') + ' ' + (data.client_mobile || '') + ' (' + (data.service || '') + ')' : '- partner banna hai')) + '" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.', false);
+          say('Abhi submit nahi ho paaya. Thodi der baad try kariye, ya <a href="https://wa.me/918860084000?text=' + encodeURIComponent('CGA Partner: ' + (data.partner_name || '') + ' ' + (kind === 'refer' ? '- client refer karna hai: ' + (data.client_name || '') + ' ' + (data.client_mobile || '') + ' (' + (data.service || '') + ')' : '- partner banna hai')) + '" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.', false);
         });
     });
   });

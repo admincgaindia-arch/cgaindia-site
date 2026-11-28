@@ -368,7 +368,7 @@
     if (dq.length || ans.length || rn.length) {
       h += '<div class="lk-act"><h3>Aapko kya karna hai</h3>' + dq.map(function (x) { return '<div class="lk-ai"><div><b>Document bhejiye:</b> ' + esc(x.title) + (x.due_date ? ' <span class="cp-meta">(' + esc(x.due_date) + ' tak)</span>' : '') + (x.detail ? '<div class="cp-meta">' + esc(x.detail) + '</div>' : '') + '</div><button class="cp-btn s" data-dup="' + esc(x.item_id) + '">Upload kariye</button></div>'; }).join('') +
         ans.map(function (x) { return '<div class="lk-ai"><div><b>CGA ne jawab diya:</b> ' + esc(x.title) + '</div><button class="cp-btn o s" data-goto="tickets" data-topen2="' + esc(x.item_id) + '">Padhiye</button></div>'; }).join('') +
-        rn.map(function (x) { return '<div class="lk-ai"><div><b>Renewal:</b> ' + esc(x.title) + ' ' + dleft(x.days_left) + '</div><a class="cp-btn o s" href="https://wa.me/919996647888?text=' + encodeURIComponent('Renewal karna hai: ' + x.title) + '" target="_blank" rel="noopener">Renew karwaiye</a></div>'; }).join('') + '</div>';
+        rn.map(function (x) { return '<div class="lk-ai"><div><b>Renewal:</b> ' + esc(x.title) + ' ' + dleft(x.days_left) + '</div><a class="cp-btn o s" href="https://wa.me/918860084000?text=' + encodeURIComponent('Renewal karna hai: ' + x.title) + '" target="_blank" rel="noopener">Renew karwaiye</a></div>'; }).join('') + '</div>';
     }
     var nF = HB.filter(function (x) { return x.type === 'filing'; }).length, nT = HB.filter(function (x) { return x.type === 'ticket'; }).length, nR = HB.filter(function (x) { return x.type === 'renewal'; }).length;
     var tb = function (k, l) { return '<button class="lk-tab' + (S.ctab === k ? ' on' : '') + '" data-ctab="' + k + '">' + l + '</button>'; };

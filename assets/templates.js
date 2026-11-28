@@ -9,7 +9,7 @@
         window.CGAPay.open({ service: 'Template ' + code + ': ' + name, amount: amt, invoice: code, tier: code, lockService: true });
         msg('Payment form mein apna email zaroor daaliye - template ka link usi par aayega.');
       } else {
-        location.href = 'https://wa.me/919996647888?text=' + encodeURIComponent('Mujhe template chahiye: ' + code + ' ' + name + ' (Rs ' + amt + ')');
+        location.href = 'https://wa.me/918860084000?text=' + encodeURIComponent('Mujhe template chahiye: ' + code + ' ' + name + ' (Rs ' + amt + ')');
       }
     });
   });

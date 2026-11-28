@@ -6,7 +6,7 @@
   if (document.getElementById('cgaEnquiry')) { return; }
 
   var ENDPOINT = 'https://cga.app.n8n.cloud/webhook/lead';
-  var WA = 'https://wa.me/919996647888?text=';
+  var WA = 'https://wa.me/918860084000?text=';
 
   var SERVICES = [
     'ITR filing', 'GST registration ya return', 'GST notice', 'Company / LLP registration',

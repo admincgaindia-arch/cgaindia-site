@@ -11,7 +11,7 @@
   function esc(v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
   function $(id) { return document.getElementById(id); }
   function fail(msg) { root.innerHTML = '<div class="pd-card pd-err"><h2>Dashboard nahi khul paaya</h2><p>' + esc(msg) + '</p><p><a class="btn btn-gold" href="partners.html">Partner page par jaiye</a></p></div>'; }
-  if (t.length < 24) { fail('Ye link adhoora hai. Apne welcome email wala link dobara kholiye, ya CGA team se sampark kariye: +91 99966 47888'); return; }
+  if (t.length < 24) { fail('Ye link adhoora hai. Apne welcome email wala link dobara kholiye, ya CGA team se sampark kariye: +91 88600 84000'); return; }
   function load() {
     root.innerHTML = '<div class="pd-card"><p>Load ho raha hai...</p></div>';
     fetch(API, { method: 'POST', body: JSON.stringify({ t: t }) }).then(function (r) { return r.json(); }).then(function (d) {
@@ -36,7 +36,7 @@
       + '<div class="pd-full"><label>Kuch aur batana hai?</label><textarea name="notes" rows="2" maxlength="600"></textarea></div></div>'
       + '<label class="pd-decl"><input type="checkbox" required> <span>Client ne apni details CGA ko dene ki anumati di hai.</span></label>'
       + '<button type="submit" class="btn btn-gold">Client bhejiye</button><p class="pd-msg" id="pdMsg" role="status" aria-live="polite"></p></form></div>'
-      + '<div class="pd-card pd-help"><h2>Kaam ki links</h2><p><a href="services.html">Saari services</a> &middot; <a href="fee-quote.html">Fee quote</a> &middot; <a href="free-tools.html">Free tools</a> &middot; <a href="compliance-calendar.html">Compliance calendar</a> &middot; <a href="documents-checklist.html">Documents checklist</a></p><p>Partner desk: <a href="https://wa.me/919996647888">WhatsApp +91 99966 47888</a> &middot; <a href="mailto:admin@cgaindia.com">admin@cgaindia.com</a></p></div>';
+      + '<div class="pd-card pd-help"><h2>Kaam ki links</h2><p><a href="services.html">Saari services</a> &middot; <a href="fee-quote.html">Fee quote</a> &middot; <a href="free-tools.html">Free tools</a> &middot; <a href="compliance-calendar.html">Compliance calendar</a> &middot; <a href="documents-checklist.html">Documents checklist</a></p><p>Partner desk: <a href="https://wa.me/918860084000">WhatsApp +91 88600 84000</a> &middot; <a href="mailto:admin@cgaindia.com">admin@cgaindia.com</a></p></div>';
     $('pdOut').addEventListener('click', function () { try { localStorage.removeItem('cga_partner_t'); } catch (e) {} location.href = 'partners.html'; });
     var f = $('pdForm');
     f.addEventListener('submit', function (ev) {
@@ -48,7 +48,7 @@
       var b = f.querySelector('button[type=submit]'); b.disabled = true; msg.className = 'pd-msg'; msg.textContent = 'Bhej rahe hain...';
       fetch(SEND, { method: 'POST', body: JSON.stringify(data) }).then(function (r) { return r.json(); }).then(function (r) {
         if (r && r.ok) { msg.className = 'pd-msg ok'; msg.textContent = 'Client bhej diya. Referral ID: ' + r.id + '. Team 2 ghante ke andar call karegi.'; f.reset(); setTimeout(load, 2500); }
-        else { msg.className = 'pd-msg err'; msg.textContent = 'Nahi bhej paaye. Dobara try kariye ya WhatsApp kariye: +91 99966 47888'; }
+        else { msg.className = 'pd-msg err'; msg.textContent = 'Nahi bhej paaye. Dobara try kariye ya WhatsApp kariye: +91 88600 84000'; }
       }).catch(function () { msg.className = 'pd-msg err'; msg.textContent = 'Network problem. Dobara try kariye.'; }).then(function () { b.disabled = false; });
     });
   }

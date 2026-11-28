@@ -15,8 +15,8 @@
     go.disabled = true; msg('Bhej rahe hain...');
     fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then(function (r) { return r.json(); }).then(function (r) {
       go.disabled = false;
-      if (r && r.ok) { if (typeof r.left === 'number') { seats(r.left); } $('hdForm').innerHTML = '<div class="hd-done"><div class="hd-tick">&#10003;</div><h3>' + (r.waitlist ? 'Waitlist mein naam jud gaya' : 'Aapki seat pakki!') + '</h3><p>' + (r.msg || '') + '</p><a class="btn btn-gold" href="https://wa.me/919996647888?text=' + encodeURIComponent('Namaste, maine Tax Help Desk par register kiya hai. Naam: ' + b.name) + '" target="_blank" rel="noopener">Abhi WhatsApp kariye</a></div>'; if (window.gtag) { window.gtag('event', 'generate_lead', { form: 'tax_help_desk' }); } if (window.fbq) { window.fbq('track', 'Lead'); } }
+      if (r && r.ok) { if (typeof r.left === 'number') { seats(r.left); } $('hdForm').innerHTML = '<div class="hd-done"><div class="hd-tick">&#10003;</div><h3>' + (r.waitlist ? 'Waitlist mein naam jud gaya' : 'Aapki seat pakki!') + '</h3><p>' + (r.msg || '') + '</p><a class="btn btn-gold" href="https://wa.me/918860084000?text=' + encodeURIComponent('Namaste, maine Tax Help Desk par register kiya hai. Naam: ' + b.name) + '" target="_blank" rel="noopener">Abhi WhatsApp kariye</a></div>'; if (window.gtag) { window.gtag('event', 'generate_lead', { form: 'tax_help_desk' }); } if (window.fbq) { window.fbq('track', 'Lead'); } }
       else { msg((r && r.error) || 'Dobara try kariye.', true); }
-    }).catch(function () { go.disabled = false; msg('Network dikkat. WhatsApp kariye: 9996647888', true); });
+    }).catch(function () { go.disabled = false; msg('Network dikkat. WhatsApp kariye: 8860084000', true); });
   };
 })();

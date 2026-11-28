@@ -51,7 +51,7 @@
     var ref = 'RD-' + Date.now().toString(36).toUpperCase();
     function show(saved) {
       b.disabled = false; msg.textContent = '';
-      var wa = 'https://wa.me/919996647888?text=' + encodeURIComponent('Recovery Desk ' + ref + ': ' + body.name + ', party ' + f.debtor.value.trim() + ', ' + inr(amt) + '. Invoice copies bhej raha/rahi hun.');
+      var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Recovery Desk ' + ref + ': ' + body.name + ', party ' + f.debtor.value.trim() + ', ' + inr(amt) + '. Invoice copies bhej raha/rahi hun.');
       document.getElementById('rdOut').innerHTML = '<div class="rd-card rd-res"><p class="eyebrow">Aapke case ke raaste</p><h2>' + esc(f.debtor.value.trim()) + ' se ' + inr(amt) + ' ki recovery</h2>'
         + routes.map(function (r) { return '<div class="rd-route rd-' + r[0] + '"><b>' + esc(r[1]) + '</b><p>' + esc(r[2]) + '</p></div>'; }).join('')
         + '<div class="rd-cta"><button type="button" class="btn btn-gold" id="rdPay">Legal notice shuru kariye: ₹999</button><a class="btn btn-ghost" href="' + wa + '" target="_blank" rel="noopener">WhatsApp par invoice bhejiye</a></div>'

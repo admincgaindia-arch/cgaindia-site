@@ -64,7 +64,7 @@
     if (!anyAis) { document.getElementById('acOut').innerHTML = '<div class="ac-card ac-res"><p>Pehle AIS / TIS ki raqam bhariye.</p></div>'; return; }
     var colors = ['#17773f', '#8a6d00', '#c25e00', '#b3261e'];
     var table = issues.length ? '<div class="ac-tw"><table class="ac-t ac-r"><thead><tr><th>Entry</th><th>AIS</th><th>ITR</th><th>Kya dikkat</th></tr></thead><tbody>' + issues.sort(function (a, b) { return b.lvl - a.lvl; }).map(function (x) { return '<tr><td><span class="ac-dot" style="background:' + colors[x.lvl] + '"></span><b>' + esc(x.k) + '</b></td><td>' + inr(x.a) + '</td><td>' + inr(x.i) + '</td><td>' + esc(x.t) + '</td></tr>'; }).join('') + '</tbody></table></div>' : '';
-    var wa = 'https://wa.me/919996647888?text=' + encodeURIComponent('AIS Mismatch Checker result: ' + head + '. ' + issues.length + ' farak mile. Mujhe madad chahiye.');
+    var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('AIS Mismatch Checker result: ' + head + '. ' + issues.length + ' farak mile. Mujhe madad chahiye.');
     var cta = lvl >= 2
       ? '<div class="ac-cta"><button type="button" class="btn btn-gold" id="acFix">' + (filed ? 'CGA se ITR revise karwaiye: ₹999 se' : 'CGA se ITR file karwaiye: ₹999 se') + '</button><button type="button" class="btn btn-ghost" id="acNotice">Notice aa chuka hai? Reply ₹2,999 se</button><a class="btn btn-ghost" href="' + wa + '" target="_blank" rel="noopener">WhatsApp par result bhejiye</a></div>'
       : '<div class="ac-cta"><a class="btn btn-ghost" href="' + wa + '" target="_blank" rel="noopener">WhatsApp par expert se poochiye</a><a class="btn btn-ghost" href="notice-cover.html">Notice Cover plan dekhiye</a></div>';

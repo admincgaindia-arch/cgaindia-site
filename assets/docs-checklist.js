@@ -41,7 +41,7 @@
     return load(url).then(function (d) {
       var txt = name + ' - documents:' + String.fromCharCode(10) + d.cards.map(function (c) { return (c.t ? c.t + ': ' : '') + c.li.join(', '); }).join(String.fromCharCode(10));
       body.innerHTML = (d.lede ? '<p class="dc-lede">' + esc(d.lede) + '</p>' : '') + '<div class="dc-cards">' + d.cards.map(function (c) { return '<div class="dc-card">' + (c.t ? '<h3>' + esc(c.t) + '</h3>' : '') + '<ul>' + c.li.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</div>'
-        + '<div class="dc-act"><a class="dc-wa" href="https://wa.me/919996647888?text=' + encodeURIComponent('Namaste CGA, ' + name + ' ke documents bhej raha/rahi hun.') + '" target="_blank" rel="noopener">Documents WhatsApp par bhejiye</a><a class="dc-ln" href="' + url + '">Service aur fees dekhiye &rarr;</a><button type="button" class="dc-cp">List copy kariye</button></div>';
+        + '<div class="dc-act"><a class="dc-wa" href="https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, ' + name + ' ke documents bhej raha/rahi hun.') + '" target="_blank" rel="noopener">Documents WhatsApp par bhejiye</a><a class="dc-ln" href="' + url + '">Service aur fees dekhiye &rarr;</a><button type="button" class="dc-cp">List copy kariye</button></div>';
       var cp = body.querySelector('.dc-cp');
       cp.addEventListener('click', function () { try { navigator.clipboard.writeText(txt); cp.textContent = 'Copied'; } catch (x) { cp.textContent = 'Copy nahi hua'; } });
       det.setAttribute('data-done', '1');

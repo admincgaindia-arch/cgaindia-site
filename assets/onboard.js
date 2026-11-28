@@ -56,7 +56,7 @@
       return '<details class="ob-svc' + (on ? ' has' : '') + '"' + (q && rows.length < 4 ? ' open' : '') + '><summary><b>' + esc(s.n) + '</b>' + (on ? '<em>Chuna gaya</em>' : '') + '</summary><div class="ob-tiers">'
         + s.tiers.map(function (t) { var o = isSel(s.p, t.c); return '<button type="button" class="ob-tier' + (o ? ' on' : '') + '" data-p="' + esc(s.p) + '" data-c="' + esc(t.c) + '" aria-pressed="' + o + '"><b>' + esc(t.n) + '</b><span>' + esc(t.f) + '</span><strong>' + esc(t.pt || 'Quote par') + '</strong></button>'; }).join('')
         + '</div></details>';
-    }).join('') : '<p class="ob-muted">Koi service nahi mili. ' + (STAFF ? 'Neeche "List mein nahi?" se jodiye.' : '<a href="https://wa.me/919996647888?text=Mujhe%20service%20ke%20baare%20mein%20poochna%20hai" target="_blank" rel="noopener">WhatsApp par poochiye</a>') + '</p>';
+    }).join('') : '<p class="ob-muted">Koi service nahi mili. ' + (STAFF ? 'Neeche "List mein nahi?" se jodiye.' : '<a href="https://wa.me/918860084000?text=Mujhe%20service%20ke%20baare%20mein%20poochna%20hai" target="_blank" rel="noopener">WhatsApp par poochiye</a>') + '</p>';
   }
   function find(p, c) { var s = CAT.filter(function (x) { return x.p === p; })[0]; if (!s) { return null; } var t = s.tiers.filter(function (x) { return x.c === c; })[0]; return t ? { s: s, t: t } : null; }
   function selected() {
@@ -147,5 +147,5 @@
     shell(); restore(); chips(); list(); selected(); bind();
     var pre = (location.search.match(/[?&]s=([a-z0-9-]+\.html)/) || [])[1];
     if (pre && !SEL.length) { var s = CAT.filter(function (x) { return x.p === pre; })[0]; if (s && s.tiers[0]) { SEL.push({ p: s.p, c: s.tiers[0].c, billing: guessBill(s.n), fee: 0 }); list(); selected(); } }
-  }).catch(function () { app.innerHTML = '<p class="ob-msg bad">Services load nahi hui. Page refresh kariye ya <a href="https://wa.me/919996647888">WhatsApp kariye</a>.</p>'; });
+  }).catch(function () { app.innerHTML = '<p class="ob-msg bad">Services load nahi hui. Page refresh kariye ya <a href="https://wa.me/918860084000">WhatsApp kariye</a>.</p>'; });
 })();

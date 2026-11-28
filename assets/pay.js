@@ -196,7 +196,7 @@
                 ondismiss: function () {
                   go.disabled = false;
                   go.textContent = 'Dobara try kariye';
-                  say('bad', 'Payment complete nahi hua. Dobara try kar sakte hain, ya WhatsApp kariye: <a href="https://wa.me/919996647888?text=PAYMENT" target="_blank" rel="noopener">+91 99966 47888</a>');
+                  say('bad', 'Payment complete nahi hua. Dobara try kar sakte hain, ya WhatsApp kariye: <a href="https://wa.me/918860084000?text=PAYMENT" target="_blank" rel="noopener">+91 88600 84000</a>');
                 }
               }
             });

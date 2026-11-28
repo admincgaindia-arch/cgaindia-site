@@ -6,7 +6,7 @@
       var ref = 'NC-' + Date.now().toString(36).toUpperCase();
       try { if (window.gtag) { window.gtag('event', 'begin_checkout', { item: plan, value: amt }); } } catch (e) {}
       if (window.CGAPay) { window.CGAPay.open({ service: 'Notice Cover - ' + plan + ' (12 mahine)', amount: amt, invoice: ref, tier: 'notice-cover', lockService: true }); }
-      else { location.href = 'https://wa.me/919996647888?text=' + encodeURIComponent('Notice Cover ' + plan + ' lena hai'); }
+      else { location.href = 'https://wa.me/918860084000?text=' + encodeURIComponent('Notice Cover ' + plan + ' lena hai'); }
     });
   });
 })();
