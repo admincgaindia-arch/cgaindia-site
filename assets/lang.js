@@ -909,6 +909,47 @@
     var topic = String(document.title || '').split('|')[0].split(' — ')[0].split(' – ')[0].replace(/\s+/g, ' ').trim().slice(0, 60);
     var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, mujhe is baare mein baat karni hai: ' + topic);
     var tel = 'tel:+918860084000';
+    var CB = { en: 'Callback maangiye', hi: 'कॉल बैक माँगें', pa: 'ਕਾਲ ਬੈਕ ਮੰਗੋ', mr: 'कॉल बॅक मागा', gu: 'કૉલ બૅક માંગો', bn: 'কল ব্যাক চান' }[L];
+    var cbOpen = function () {
+      if (document.getElementById('cgaCb')) { document.getElementById('cgaCb').style.display = 'flex'; return; }
+      var cs = document.createElement('style');
+      cs.textContent = '#cgaCb{position:fixed;inset:0;z-index:2147483600;background:rgba(0,26,40,.6);display:flex;align-items:center;justify-content:center;padding:14px}#cgaCb .bx{background:#fff;color:#13303d;border-radius:16px;max-width:380px;width:100%;padding:22px;font-family:inherit;box-shadow:0 30px 70px -20px rgba(0,0,0,.5);position:relative}#cgaCb h3{margin:0 0 4px;color:#005176;font-size:1.2rem}#cgaCb p{margin:0 0 12px;font-size:.9rem;color:#46626f}#cgaCb label{display:block;font-weight:700;font-size:.85rem;margin:10px 0 4px}#cgaCb input,#cgaCb select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #b9c4cc;border-radius:8px;font-size:15px;font-family:inherit}#cgaCb button{margin-top:14px;width:100%;padding:12px;border:0;border-radius:999px;background:#005176;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}#cgaCb .x{position:absolute;right:10px;top:8px;background:none;border:0;font-size:1.5rem;color:#46626f;cursor:pointer;width:auto;margin:0;padding:4px}#cgaCb .er{color:#b3261e;display:none;font-size:.85rem;margin-top:6px}#cgaCb .ok{display:none;text-align:center;padding:10px 0}#cgaCb .ok b{display:block;color:#1d7a4f;font-size:1.1rem;margin-bottom:6px}';
+      document.head.appendChild(cs);
+      var o = document.createElement('div');
+      o.id = 'cgaCb';
+      o.setAttribute('role', 'dialog');
+      o.setAttribute('aria-label', 'Callback');
+      o.innerHTML = '<div class="bx"><button type="button" class="x" aria-label="Band kariye">&times;</button><div class="fm"><h3>Free callback</h3><p>Number chhodiye, CGA team aapke bataye time par call karegi. Koi charge nahi.</p>'
+        + '<label for="cbN">Aapka naam</label><input id="cbN" type="text" autocomplete="name">'
+        + '<label for="cbM">Mobile</label><input id="cbM" type="tel" inputmode="numeric" autocomplete="tel">'
+        + '<label for="cbT">Kab call karein</label><select id="cbT"><option>Jitna jaldi ho sake</option><option>Aaj dopahar (12-3)</option><option>Aaj shaam (3-7)</option><option>Kal subah (10-1)</option><option>Kal shaam (3-7)</option></select>'
+        + '<label for="cbW">Kis kaam ke liye (optional)</label><input id="cbW" type="text" maxlength="200">'
+        + '<input id="cbH" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">'
+        + '<p class="er">Naam aur 10 digit ka mobile number daal dijiye.</p><button type="button" class="go">Callback book kariye</button>'
+        + '<p style="margin:10px 0 0;font-size:.78rem">Office time: Mon-Sat, 10 AM - 7 PM. Aapka number sirf is call ke liye use hoga.</p></div>'
+        + '<div class="ok"><b>Ho gaya! Team aapko call karegi.</b><span>Jaldi baat karni ho to WhatsApp par likhiye: +91 88600 84000</span></div></div>';
+      document.body.appendChild(o);
+      var close = function () { o.style.display = 'none'; };
+      o.addEventListener('click', function (ev) { if (ev.target === o) { close(); } });
+      o.querySelector('.x').addEventListener('click', close);
+      o.querySelector('.go').addEventListener('click', function () {
+        var v = function (id) { return String(document.getElementById(id).value || '').trim(); };
+        var nm = v('cbN'), mb = v('cbM').replace(/\D/g, '');
+        if (nm.length < 2 || mb.length < 10) { o.querySelector('.er').style.display = 'block'; return; }
+        o.querySelector('.er').style.display = 'none';
+        if (v('cbH') !== '') { return; }
+        var when = v('cbT');
+        var lead = { name: nm, mobile: mb, email: '', city: '', service: 'CALLBACK - ' + when, message: 'Callback: ' + when + ' | Page: ' + topic + (v('cbW') ? ' | Kaam: ' + v('cbW') : ''), page: location.pathname, at: new Date().toISOString() };
+        try { fetch('https://cga.app.n8n.cloud/webhook/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).catch(function () {}); } catch (x) {}
+        try { if (window.gtag) { window.gtag('event', 'generate_lead', { method: 'callback' }); } } catch (x) {}
+        o.querySelector('.fm').style.display = 'none';
+        o.querySelector('.ok').style.display = 'block';
+      });
+    };
+    document.addEventListener('click', function (ev) {
+      var t = ev.target && ev.target.closest ? ev.target.closest('[data-cga-cb]') : null;
+      if (t) { ev.preventDefault(); cbOpen(); }
+    });
     var st = document.createElement('style');
     st.textContent = '.cga-hcta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.cga-hcta a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;line-height:1.2}.cga-hcta .w{background:#25D366;color:#fff}.cga-hcta .c{border:1.5px solid currentColor}.cga-mbar{display:none}@media(max-width:760px){.cga-mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#00293d;padding:10px 14px;gap:10px;align-items:center;box-shadow:0 -10px 30px -12px rgba(0,0,0,.5)}.cga-mbar .w{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#fff;font-weight:700;font-size:.95rem;padding:13px 14px;border-radius:999px;text-decoration:none}.cga-mbar .c{flex:none;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;color:#fff;text-decoration:none;font-size:1.15rem}body.cga-has-mbar{padding-bottom:70px}body.cga-has-mbar .wa-float{display:none}}';
     (document.head || document.documentElement).appendChild(st);
@@ -917,13 +958,13 @@
       var h = document.createElement('div');
       h.className = 'cga-hcta';
       h.style.color = window.getComputedStyle(lede).color;
-      h.innerHTML = '<a class="w" href="' + wa + '" target="_blank" rel="noopener">💬 ' + T[0] + '</a><a class="c" href="' + tel + '" style="color:inherit">📞 ' + T[1] + '</a>';
+      h.innerHTML = '<a class="w" href="' + wa + '" target="_blank" rel="noopener">💬 ' + T[0] + '</a><a class="c" href="' + tel + '" style="color:inherit">📞 ' + T[1] + '</a><a class="c" href="#callback" data-cga-cb style="color:inherit">🕐 ' + CB + '</a>';
       lede.parentNode.insertBefore(h, lede.nextSibling);
     }
     if (!document.querySelector('.sticky-cta')) {
       var b = document.createElement('div');
       b.className = 'cga-mbar';
-      b.innerHTML = '<a class="w" href="' + wa + '" target="_blank" rel="noopener">💬 ' + T[0] + '</a><a class="c" href="' + tel + '" aria-label="Call">📞</a>';
+      b.innerHTML = '<a class="w" href="' + wa + '" target="_blank" rel="noopener">💬 ' + T[0] + '</a><a class="c" href="' + tel + '" aria-label="Call">📞</a><a class="c" href="#callback" data-cga-cb aria-label="' + CB + '">🕐</a>';
       document.body.appendChild(b);
       document.body.classList.add('cga-has-mbar');
     }
