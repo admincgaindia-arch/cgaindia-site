@@ -1,7 +1,7 @@
 /* CGA festival greeting popup: once a day on festival days. Shareable card with CGA branding. */
 (function () {
   'use strict';
-  if (/portal\.html|engagement\.html|pay\.html/.test(location.pathname)) { return; }
+  if (/portal\.html|engagement\.html|pay\.html|\/lp-[a-z0-9-]+\.html/.test(location.pathname)) { return; }
   var F = [
     ['2026-11-08', '2026-11-08', 'Shubh Deepawali', '\u0936\u0941\u092d \u0926\u0940\u092a\u093e\u0935\u0932\u0940', 'Happy Diwali', 'Is Deepawali Maa Lakshmi aapke ghar aur vyapar mein sukh, samriddhi aur safalta laayein. Diyon ki roshni har andhera door kare.', '#7a1f00', '#e8590c', '\ud83e\ude94'],
     ['2026-11-09', '2026-11-09', 'Govardhan Puja', '\u0917\u094b\u0935\u0930\u094d\u0927\u0928 \u092a\u0942\u091c\u093e', 'Happy Govardhan Puja', 'Shri Krishna ki kripa se aapka ghar annakoot jaisa bhara rahe. Govardhan Puja ki hardik shubhkamnayein.', '#14532d', '#ca8a04', '\ud83d\ude4f'],

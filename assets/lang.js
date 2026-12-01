@@ -349,7 +349,7 @@
   /* ---- welcome coupon (one per mobile, 10% off up to Rs 500) ---- */
   function cmCoupon() {
     var path = location.pathname;
-    if (/(careers|portal|pay|review|engagement|404|offline)\.html$/.test(path)) { return; }
+    if (/(careers|portal|pay|review|engagement|404|offline)\.html$/.test(path) || /\/lp-[a-z0-9-]+\.html$/.test(path)) { return; }
     var LS = window.localStorage;
     function get(k) { try { return LS.getItem(k); } catch (e) { return null; } }
     function set(k, v) { try { LS.setItem(k, v); } catch (e) {} }
@@ -904,7 +904,7 @@
     var seg = location.pathname.split('/').filter(Boolean);
     var L = (seg.length > 1 && /^(hi|pa|mr|gu|bn)$/.test(seg[0])) ? seg[0] : 'en';
     var file = (seg.length ? seg[seg.length - 1] : 'index.html').toLowerCase();
-    if (/^(portal|pay|engagement|review|careers|associate|partners|samvaad[a-z0-9-]*|privacy|terms|refund|contact|notice-decoder|tax-calculators|gst-2b-reconciliation|interest-late-fee-calculator|case-law-search|ais-mismatch-checker|tax-help-desk|fee-quote|book-consultation|health-check|recovery-desk|notice-cover|templates|documents-checklist|compliance-calendar|free-tools)[.]html$/.test(file)) { return; }
+    if (/^(portal|pay|engagement|review|careers|associate|partners|samvaad[a-z0-9-]*|privacy|terms|refund|contact|notice-decoder|tax-calculators|gst-2b-reconciliation|interest-late-fee-calculator|case-law-search|ais-mismatch-checker|tax-help-desk|fee-quote|book-consultation|health-check|recovery-desk|notice-cover|templates|documents-checklist|compliance-calendar|free-tools|lp-[a-z0-9-]+)[.]html$/.test(file)) { return; }
     var T = { en: ['WhatsApp par baat kariye', 'Call kariye'], hi: ['WhatsApp पर बात करें', 'कॉल करें'], pa: ['WhatsApp ਉੱਤੇ ਗੱਲ ਕਰੋ', 'ਕਾਲ ਕਰੋ'], mr: ['WhatsApp वर बोला', 'कॉल करा'], gu: ['WhatsApp પર વાત કરો', 'કોલ કરો'], bn: ['WhatsApp-এ কথা বলুন', 'কল করুন'] }[L];
     var topic = String(document.title || '').split('|')[0].split(' — ')[0].split(' – ')[0].replace(/\s+/g, ' ').trim().slice(0, 60);
     var wa = 'https://wa.me/918860084000?text=' + encodeURIComponent('Namaste CGA, mujhe is baare mein baat karni hai: ' + topic);
