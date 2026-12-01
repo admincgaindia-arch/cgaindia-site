@@ -103,7 +103,7 @@
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
 
     // 1. Inline card after the 3rd paragraph of the main content (not on the home page).
-    if (kind !== 'home') {
+    if (kind !== 'home' && !document.querySelector('[data-noinl]')) {
       var root = document.querySelector('main article, article, main') || document.body;
       var ps = Array.prototype.filter.call(root.querySelectorAll('p'), function (p) {
         return p.textContent.trim().length > 80 && !p.closest('footer,nav,header,.ft,.cgl-card,#cgaLead,.az-box,.page-hero,.cgb-card,form,table');
