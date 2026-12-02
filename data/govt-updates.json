@@ -1,6 +1,115 @@
 {
-  "last_updated": "2026-12-01T02:31:14.457Z",
+  "last_updated": "2026-12-02T02:31:18.028Z",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "Circular 51/2026-Customs",
+          "headline": "ICEGATE bank a/c, AD Code verify auto on CBIC portal",
+          "what": "CBIC ne ICEGATE portal par AD Code aur incentive bank account verification API se automate kar diya hai. Validated applications automatic approve hongi.",
+          "who": "Exporters aur importers jo incentives ke liye apply karte hain ya AD Code register karte hain.",
+          "action": "Account/AD Code register/update karte waqt ICEGATE ka use karein, system automatic verify karega.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cbic-automates-ad-code-incentive-bank-account-verification-icegate.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "Notification No. 157/2026",
+          "headline": "Eligible business trust dividend par TDS nahi, FY 2026-27",
+          "what": "CBDT ne notification jaari kiya hai jisme eligible business trust dividend income par TDS exempt hai, jab SPV Section 200 ka option use karta hai.",
+          "who": "Business trust aur unke investors jinke SPV section 200 opt-in karte hain, FY 2026-27 ke liye.",
+          "action": "Eligible business trust dividend income par TDS deduct na kare agar SPV option use kiya ho.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cbdt-notifies-no-tds-eligible-business-trust-dividend-income-tax-year-2026-27.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "DGFT",
+          "ref": "",
+          "headline": "DGFT: ATS-8 import min price USD 111/kg, 31 Jan tak",
+          "what": "DGFT ne ATS-8 ke imports par minimum import price USD 111 per kg ki extension 31 January 2027 tak badhai hai.",
+          "who": "ATS-8 importers par lagu hai.",
+          "action": "ATS-8 import karte waqt MIP USD 111/kg ka dhyan rakhein, extension 31 Jan 2027 tak hai.",
+          "deadline": "31 Jan 2027",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNazFuaHFubWdMaWdZQVViRnZ1aTBiaUkweXVKU29BWGlCNXZ0OUxHanZ2OXZhVTdENW1hZjctcmVNR0NIbzNFTkJsZUpHQ2psYUF2TmNkS3ZCVk5wdERVYm43UHM0YUJCczBwS0syd2ZvNW00cTRaTWVvNlVCejJITWZ1OGRtODFSZUp6YWFhWHlDVlZxaWY3WVI3dUJHQW9IdW5McVJDY0ZGalhYQTZXV2xza0RaM3c?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "Relevant Ministry/Department (not specified)",
+          "ref": "",
+          "headline": "Central excise duty badla: ab ₹8 & ₹7.5/ltr, Dec 1 se",
+          "what": "Sarkar ne central excise duty ko revise kiya hai. Naye rate ₹8 aur ₹7.5 per litre hain, 1 December 2026 se lagu.",
+          "who": "Excise duty charge karne wali entities aur petroleum products par kaam karne wale sabhi.",
+          "action": "Naye excise rates applicable hain, Dec 1, 2026 se bill/invoice nayi rate par banayein.",
+          "deadline": "1 Dec 2026",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUt5QVFOZXJ0VVMtZTZEREVMVEw1VjRiWUxvMVNBeGwtQVZKeEpvc2tEd3h3VkxOSHp0SVNmVE5UWHp1VlAwN2N2aVVfcGtXNFJyZmJkSmdVeFU0M1htT3A3dEZpX1FnbkpvRUJJX2lZcU5ZVmEzeEkzbC1kMjd5RkQtcWtoMzJSQTFKeW9SZ0Z4ZDYxLVBXQjhIX3p3SzlybzhpdHA3bEd0M0pvRzZSaXU4dDA3czMwZllrNjBYem9DTWw4UHgxallR?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "CBIC",
+          "ref": "",
+          "headline": "GST: Dec 1 se reg. cancel, refund rules naye hue",
+          "what": "GST mein 1 December se registration automatic cancel ho sakta hai aur new refund rules lagu hue hain. Businesses ko nayi compliance follow karni padegi.",
+          "who": "GST registered businesses sabhi, especially jinke compliance pending hain.",
+          "action": "Registration status aur refund claim rules ko check karein; compliance time par karein takki automatic cancellation naa ho.",
+          "deadline": "1 Dec 2026",
+          "source_name": "Livemint",
+          "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTzFCRS1sazVFMzhrbjFqdmp6WlZOa3VCYU01VVlnQWQ5TW9JZ1U4Z3lTUjhxYlVUSm5sNEZGa3BWOE05WkRWYTgxckEwUGNLUTFmRVJwVFBTZzNlQWpuTUhJMGNrNjQ1VFJfbFI3VURvYmYxYnJLNFQ0a184MVFNX3dnNUVWTUpwZGlUdHV4NXpuaWdPSmRzeDBzV1NRd3I3ZHRPQ19hUjNCazktYTdJbDFIWGc3S2I3Ymgxc0ZEYzFJd3liTDFqc003Y1YzWkJJV3hJSUxDWk1oUkNtZHd2Q0swdVR2WnVuM1J4TDJvMUhVLTTSAfgBQVVfeXFMUHEzelhOMi10UE9TOFY2aWxSdGFRMGJOdzdPVFNmOFFKWFl2T0JKbTVtQ29ySW9DQTRYTVJITUd3ZVVQUDRLYUJ2ZlAwMnpZNTRyYnV4M1dtVDk4YVgwT21YdGJrTHR6dWxGYnJpbnk2QTM3VXdMa01VazNBeE1VLTZ6RFZuSXhETTctc0ZISkJXX3Y1bEhDNnZRcXNTZG54d3lYODJJVkFvT0dlWWwwRnltR2MxUThTZVlwSEtkckU3MEcxN3k3WEswRV9DVnNVU0J5WDVpb3A0YmltcUw2aG1EeW0tSGZfaDluZ1FBZEdqeVk0Smw2QVg?oc=5"
+        },
+        {
+          "jur": "Odisha",
+          "cat": "Labour",
+          "authority": "Odisha Government",
+          "ref": "",
+          "headline": "NPS employee death: family pension option ki deadline badhi",
+          "what": "Odisha sarkar ne NPS employees ki service mein mrityu hone par family ko milne wale pension option ki deadline extend kar di hai.",
+          "who": "Wo families jinke member NPS mein the aur job karte waqt unki death hoi.",
+          "action": "Aapke case mein yadi NPS employee ki service mein death hui hai to family pension option ke liye badhi hui deadline tak apply karein.",
+          "deadline": "",
+          "source_name": "Pragativadi",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1c5VHVNdzdRUHFvRmkxWEFQN2lrTTljcFBFbVIwMWxKQzBoY0tqQzc4c09zc0Nnem9xNzEteFAxN1BYTm4yeGZoOG5MNVRKTDhhY3FEdkc0eWdSQlhqRzVJSi1LSTBJM180QjlSUUtmdklYSGR5UHBBbDBiZ3pMbTFJd3lHN2U4WHFiSGR6MnhTWm9qWlF5czNtbGsxS3gtbjBERkZvdjk4cHE3UjF5M0d3MndEUUg2dWNISw?oc=5"
+        },
+        {
+          "jur": "Andhra Pradesh",
+          "cat": "GST",
+          "authority": "Andhra Pradesh Government",
+          "ref": "",
+          "headline": "Gold/jewellery ₹10L+ pe e-way bill: AP rule, 21 Nov se",
+          "what": "Andhra Pradesh ne 21 November 2026 se gold, jewellery aur precious stones (₹10 lakh se upar) par e-way bill mandatory kiya hai.",
+          "who": "Andhra Pradesh mein jewellers, traders aur aise vyapari jo ₹10 lakh se upar ke gold/jewellery transport karte hain.",
+          "action": "Gold/jewellery ka transport ₹10 lakh se adhik rashi ka hai to e-way bill jarur banwayen, 21 Nov 2026 se mandatory hai.",
+          "deadline": "21 Nov 2026",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/andhra-pradesh-bill-gold-jewellery-rs-10-lakh-46-practical-faqs.html"
+        },
+        {
+          "jur": "Tamil Nadu",
+          "cat": "MSME & Scheme",
+          "authority": "Tamil Nadu Government",
+          "ref": "",
+          "headline": "TN: EV component MSMEs ko capital subsidy milega",
+          "what": "Tamil Nadu sarkar ne EV component manufacturing karne wale MSMEs ke liye capital subsidy ki ghoshna ki hai.",
+          "who": "Tamil Nadu mein EV component banane wale MSMEs.",
+          "action": "Agar EV component MSME hai to subsidy policy ki details check karein aur apply karne ka process dekhein.",
+          "deadline": "",
+          "source_name": "Deccan Chronicle",
+          "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNURZUmVLM0FONHJVYVJwYkhJSDVBR0pVOUVuT21Xb2pYUFhoaWVDVTdIM3BXZnlJb2h4cGhpNmxReURnenRRM29rNXZDZHdUdTFVQTcwaFZGNVRKNDBQQmRkWXV3N3kwODhheUR1UEZRd1FfUUIxd3huRnFpS0w0emQ2aFI2cXlsbk9IMHhxSjVTQU9PRGZJWkRJblRIY2xFWGx3ZUc0OEpQcWRaYzhsOE4yMnBxbzQ5TXp3UFVZV2xVYm4zSnZuckRB0gHKAUFVX3lxTFA1RFlSZUszQU40clVhUnBiSElINUFHSlU5RW5PbVdvalhQWGhpZUNVN0gzcFdmeUlvaHhwaGk2bFF5RGd6dFEzb2s1dkNkd1R1MVVBNzBoVkY1VEo0MFBCZGRZdXc3eTA4OGF5RHVQRlF3UV9RQjF3eG5GcWlLTDR6ZDZoUjZxeWxuT0gweHFKNVNBT09EZklaREluVEhjbEVYbHdlRzQ4SlBxZFpjOGw4TjIycHFvNDlNendQVVlXbFVibjNKdm5yREE?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
@@ -4375,102 +4484,6 @@
           "what": "GST input tax credit (ITC) lene ka cutoff FY 2025-26 ke invoices ke liye 30 November 2026 ya annual return fil hone tak hai. GSTR-2B, IMS aur vendor correction ka role.",
           "who": "Har GST registered business jisko FY 2025-26 ka ITC lena hai.",
           "action": "Invoice reconciliation, GSTR-2B aur corrections November ke end tak complete karein.",
-          "deadline": "30 Nov 2026",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-deadline-30-november-2026-fy-2025-26-invoice-reconciliation-section-16-4-checks.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-18",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "IMPRI Impact and Policy Research Institute",
-          "ref": "",
-          "headline": "Udyam Assist Platform formalises micro enterprises",
-          "what": "Udyam Assist Platform (2023) ka aim hai informal micro enterprises ko formal sector mein lana. Isse businesses ko sarkari schemes ka faayda mil sakta hai.",
-          "who": "India ke informal micro enterprises ke liye.",
-          "action": "Agar aapka business abhi informal hai to Udyam Assist Platform par registration karein, formalisation ka faayda uthayein.",
-          "deadline": "",
-          "source_name": "IMPRI Impact and Policy Research Institute",
-          "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZUk5UFVlanl4ajQydm9zNmQzWUVTOGNka05xLXRXUFJ0UE1qNmtKLWZVeERZd3ZxVFljMTNuOVhGWVhxamFyeGF1Q1ppcG1NNktBd3VaVXpkNzZVSzNWTzFZTzl6cjhON2QwX0t5NDlEWTlnZEgweW5JaHN6ZzBFS25Daw?oc=5"
-        },
-        {
-          "jur": "Tamil Nadu",
-          "cat": "GST",
-          "authority": "",
-          "ref": "",
-          "headline": "Tamil Nadu ends roving squads for GST checks",
-          "what": "Tamil Nadu mein roving squads abolish kiye gaye. Ab goods vehicles interception sirf specific intelligence aur Joint Commissioner ki prior authorisation par hoga.",
-          "who": "Tamil Nadu mein goods transport karne wale businesses par lagu.",
-          "action": "Goods ki movement ke time updated GST checking guidelines follow karein; bina proper authorisation koi interception nahi hoga.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNXI2VDhIN2RDSGFUZVE0YS0zOFh0c2pyN2xSY2pOQjhaakFjRGFzbE1jN2tUenlGM0c5VWpQNWNUVG1rOURaWUw1LXhKRzhMd0prSkY3V08tRGRrMlFMRUtaRjZFZzRhRE9OYkJuZkc5eWtCQWd4UmNZUkVDcHl2eWo3UjNKbVhCR3FIM19XRmhPenJBd2RjRXJUMzNZcllZSjZmSjlzOFRkbGptT2tSdlJPSjJHeGJ6bjZ1WUVpMUIxUWhNZXVVZW9QRzdPZU5aQmx3a3BaWG5pRjZrcW5JMktVbjJLUk93aWY3VjRNUC1TY1RoUkdZRTF6ZkZiTUZpU01jUDluZ2RzS1JsSFVSOE5LZw?oc=5"
-        },
-        {
-          "jur": "Karnataka",
-          "cat": "GST",
-          "authority": "",
-          "ref": "",
-          "headline": "Karnataka drops repeat GST notices in closed cases",
-          "what": "Karnataka sarkar ab band ho chuke GST cases par dobara notice nahi bhejegi. Repeat notices se pareshaani khatam hogi.",
-          "who": "Karnataka ke GST taxpayers jin ke cases already close ho chuke hain.",
-          "action": "Agar aapka GST case pehle hi close ho chuka hai to repeat notice ka intezaar na karein, unnecessary compliance se chhutkaara milega.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaXpudGpiRnU3Y29BVmJyOWVGOVlHVmZWcTFyYkxMNDR2MWk4Zlp1NzVrOENKT3NhbVhIYS1zWnNadVVKZy0zS1htaWsxbnhqT1I2SndxZUtlaUZRMl9BLUhyQTE0SFlpTEJRbXgyVnZwYTVONEctWmxTQlhrZ1B0bWFB?oc=5"
-        },
-        {
-          "jur": "Uttar Pradesh",
-          "cat": "GST",
-          "authority": "",
-          "ref": "",
-          "headline": "GST laga brick kiln regulating fee par, mining royalty se alag hai",
-          "what": "GST ab brick kiln regulating fee par bhi lagu hoga, jo mining royalty se alag treat kiya jaayega.",
-          "who": "Uttar Pradesh ke brick kiln operators ke liye.",
-          "action": "Brick kiln regulating fee ka GST compliance check karein; mining royalty wale rules se alag treat karein.",
-          "deadline": "",
-          "source_name": "TaxCorp AI",
-          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFrZW1KclI4dEVzN0p5OElESG5RYV9DMk1HNkRNZEdWaUZzcC1jZ2ptczNZR21CNWpKRXJFU1IySzlyczVQWVg1VXlsT1FOTWhsZlFBQkhBQktYa1htYUcwMjN5SURpdVFITVVRNUhxR0luek5oZ2w3WFF4TWtMWnZkZG9ieW04dmIzN21UcFdGOWtFUE51MVBUNnRQN0IxR2ItN1p6RGxLQQ?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "32/2026-Customs",
-          "headline": "New Zealand imports par customs duty concession",
-          "what": "CBIC ne Notification 32/2026-Customs jaari kiya hai. Kuch New Zealand imports par customs duty aur cess concessions milenge, origin, quota aur doosri conditions ke hisaab se.",
-          "who": "Importers jo New Zealand se specified goods mangwate hain.",
-          "action": "Agar aap New Zealand se specified items import karte hain to Notification 32/2026-Customs ki shartein padhein aur concession ka labh uthayein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/custom-duty/cbic-notifies-customs-duty-concessions-zealand-imports.html"
-        },
-        {
-          "jur": "Delhi",
-          "cat": "Labour",
-          "authority": "Press Information Bureau",
-          "ref": "",
-          "headline": "Delhi: Okhla industrial estate mein labour code awareness camp",
-          "what": "Okhla Industrial Estate, New Delhi mein Shram Samvad Initiative ke tahat district capacity building aur labour codes par awareness programme hua.",
-          "who": "Delhi ke industrial units, workers aur employers.",
-          "action": "Labour laws ke latest updates aur awareness programme ki information prapt karein; applicable laws ko follow karein.",
-          "deadline": "",
-          "source_name": "Press Information Bureau",
-          "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnUHdwOU00SnJwNUpaS3RaX0I3blRSNTZPYTYySDZUamtBQk1sRWhmWV9RM014bTc1Uk0tZEU2bFZnT0NTcmxVX3dFWnpOZzhuNDlQYk5qQU4wbVVkb2llbjQ4bWVfV0xPVnpsVXdfYjRXdFF3QTFHcnFvdHc?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "",
-          "ref": "",
-          "headline": "GST input tax credit FY 25-26 ke liye last date 30 Nov 2026",
-          "what": "Fiscal year 2025-26 ke GST ITC claims ke liye cut-off date 30 November 2026 ya usse pehle annual return file karne ki date hai. Invoice reconciliation aur Section 16(4) ki checks zaroori hain.",
-          "who": "Sare GST registered businesses, accountants, tax professionals.",
-          "action": "FY 2025-26 ki GST ITC reconciliation, invoice matching aur vendor corrections 30 Nov 2026 tak complete kar lein.",
           "deadline": "30 Nov 2026",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-deadline-30-november-2026-fy-2025-26-invoice-reconciliation-section-16-4-checks.html"
