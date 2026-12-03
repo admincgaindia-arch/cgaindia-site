@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-02T02:31:18.028Z",
+  "last_updated": "2026-12-03T02:31:13.143Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "31/2026-Customs (ADD)",
+          "headline": "Anti-dumping duty on Chinese flat rolled aluminium",
+          "what": "Customs ne kuch Chinese flat rolled aluminium products par anti-dumping duty USD 449 per MT lagayi hai. Ye duty 5 saal tak lagu rahegi.",
+          "who": "Importers jo Chinese flat rolled aluminium product import karte hain.",
+          "action": "Import cost ka hisaab lagate waqt USD 449/MT anti-dumping duty ko include karo.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/india-extends-anti-dumping-duty-chinese-flat-rolled-aluminium-products-years.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "",
+          "headline": "Fish harvested by Indian vessels – naye customs rules",
+          "what": "CBIC ne nayi regulations prescribe ki hain duty-free fish landing, export declarations, electronic filing, verification aur record keeping ke liye. Lagu honge 1 January 2027 se.",
+          "who": "Indian-flagged fishing vessels jo India ke territorial waters se bahar fish harvest karte hain.",
+          "action": "Fish land karne, export declaration, verification aur record keeping ka naya system follow karo 1 Jan 2027 se.",
+          "deadline": "01 Jan 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/fish-harvested-indian-flagged-fishing-vessels-territorial-waters-india-regulations-2026.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "MSME & Scheme",
+          "authority": "Ministry of Commerce and Industry",
+          "ref": "",
+          "headline": "India ne sugar export turant roka, ban till Sep 2026",
+          "what": "India ne sugar export par turant pratibandh laga diya hai. Ban September 2026 tak chalega.",
+          "who": "Exporters jo sugar export karte hain.",
+          "action": "Abhi se sugar ka export band hai, koi shipment schedule na kare.",
+          "deadline": "Sep 2026",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0hDSEY1Ml9mQ3NPb2c1eDNrWEN0cVEtTzNhUU50b0xPZEdjeUdZU2kzWUUyVzJSYmZKQ2Jfc0k2Ml9lUEs4NHgyYno1UnFudC1wR3p2UmlwN2dEOGZkYkdXY0o3TGRHb0xBTjZ0a01zR2lobGxDbFc5bi1aeENVZklJby1BdlhGaHF1QUZmU1NQcmUteXVkUA?oc=5"
+        },
+        {
+          "jur": "Andhra Pradesh",
+          "cat": "GST",
+          "authority": "Andhra Pradesh Commercial Taxes Department",
+          "ref": "",
+          "headline": "E-way bill mandatory for gold/jewellery above 10 lakh",
+          "what": "Andhra Pradesh ne 21 November 2026 se 10 lakh se jyada ke gold, jewellery aur precious stones ki movement par e-way bill mandatory kiya hai.",
+          "who": "Dealers aur manufacturers jo gold, jewellery ya precious stones ki movement karte hain Andhra Pradesh mein.",
+          "action": "21 Nov 2026 se 10 lakh se upar ki aisi consignments ke liye e-way bill zaroor banayein.",
+          "deadline": "21 Nov 2026",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/andhra-pradesh-bill-gold-jewellery-rs-10-lakh-46-practical-faqs.html"
+        },
+        {
+          "jur": "Rajasthan",
+          "cat": "GST",
+          "authority": "Rajasthan GST Department",
+          "ref": "Circular 09/2026",
+          "headline": "Rule 96(10) ka omission ab 23 Oct 2017 se",
+          "what": "Rajasthan GST Circular 09/2026 ke mutabik Rule 96(10) ka omission 23 October 2017 se retrospective effect mein maana jayega.",
+          "who": "Rajasthan ke GST taxpayers jo Rule 96(10) se affected hain.",
+          "action": "Agar apka case Rule 96(10) se related hai to ab 23 Oct 2017 se omission valid maani jayegi.",
+          "deadline": "",
+          "source_name": "TaxCorp AI",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVRGYk9lNGFWVVNOVXNUY0RGZnBFUUlTc3E4ZWVNeWh6R2liODdEVGZ2ckYtVUxzdTFPdThuTEdpdWRvRDRFa0JzVmRSNjNqYmV5Yl9OOG11bWhiZW5oY2FmblVMWF9PcDdDRERKYVQzemZlWHQ0NHFDX3F5emctQmRnQXd5VXlucDBYT0hDSVBQUTdCOXd1T3BHbG9lcEVzNTRjSkxhaW9OZDQ0?oc=5"
+        },
+        {
+          "jur": "Odisha",
+          "cat": "Labour",
+          "authority": "Odisha State Government",
+          "ref": "",
+          "headline": "NPS employee ki family ke liye pension option deadline badhi",
+          "what": "Odisha government ne NPS karmcharion ki death ke baad family pension option lene ki deadline badha di hai.",
+          "who": "Odisha ke un NPS employees ki families jinke member ki naukri ke dauran death ho gayi.",
+          "action": "Family pension option lene ke liye updated deadline tak apply karein.",
+          "deadline": "",
+          "source_name": "Pragativadi",
+          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1c5VHVNdzdRUHFvRmkxWEFQN2lrTTljcFBFbVIwMWxKQzBoY0tqQzc4c09zc0Nnem9xNzEteFAxN1BYTm4yeGZoOG5MNVRKTDhhY3FEdkc0eWdSQlhqRzVJSi1LSTBJM180QjlSUUtmdklYSGR5UHBBbDBiZ3pMbTFJd3lHN2U4WHFiSGR6MnhTWm9qWlF5czNtbGsxS3gtbjBERkZvdjk4cHE3UjF5M0d3MndEUUg2dWNISw?oc=5"
+        },
+        {
+          "jur": "Haryana",
+          "cat": "MSME & Scheme",
+          "authority": "Haryana State Government",
+          "ref": "",
+          "headline": "Naye 'Make in Haryana' rule book: capital subsidy, patent benefit",
+          "what": "Haryana sarkar ne nayi 'Make in Haryana' policy notify ki hai. Policy mein capital subsidy aur patent-linked benefits included hain, investor rules update hue hain.",
+          "who": "Manufacturing aur MSME investors Haryana ke liye.",
+          "action": "Nayi scheme aur eligibility ki detail sarkari rule book mein dekhen, plan banayen.",
+          "deadline": "",
+          "source_name": "ThePrint",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdURQcTVycGcyaWV2ajlURVpNenRsRkp2WkkzQmt0YmlILUpNYzFxWUJrdTZjZ0NjZ0pnSVktSWZsMEd6NEJkVTgxaTBXRWpiRGd5V0hMY1k0MGZlZllNTGZyMHozWjV0dVRJTWtNeTB6ZHpZY1FvVnZJTWhfV2NqaFg4anZMcEkxV0hFcGVhMkdiWTg5RTZMR0dmdmJ6TF9DeHpwdjNXMng0YVFYem9kcmtzWGZxVEhY0gG-AUFVX3lxTE9hVGVkeXgwTXhtMWxsaDJxZ1pDMjhwOUFZUDBrZkdsay04c01ydFU1bWxIYUdzbjhoSWlaRy1EY1UybXRaM2xnSnQ3bzdBU0NlUVFfNFJ4aU9HLWZKUGJqN1VPYi1hLUxYZlFMT1NHMW95S3F6Umc0bDJiZVRiNC13SzAtdVd5MHNHU1RlRW0xalRQV3gyYmR0VFNfSkxBSXpBRXEyY090bWFabWhnU1ZCSVF2TDBXdTZUOTFfY3c?"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
@@ -4378,115 +4474,6 @@
           "deadline": "",
           "source_name": "Prop News Time",
           "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnEtV19oWms3eHNyT19jdURVRVJfb2h0ZktidmluUUVqM0VJLVRuY213MmlhUHlnbEx5STRmRnVHd003am12VHFFVEVMc3VKTHhLUDBLYS14U0tVTl9DVXRpbmZZand4dXpwUHJ0dkdOQWMyYi04UmN4TktLdEk4QU0xemo3bXdDQjRiUE4zbFphNVNkbndEREtYVGpmWUluTFc3R3RUUEtNcHd6QnNQU1pWX2l2bkhqdTVzTXotbmRUWW9MZWdsRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-19",
-      "items": [
-        {
-          "jur": "Delhi",
-          "cat": "MSME & Scheme",
-          "authority": "Delhi Cabinet",
-          "ref": "",
-          "headline": "Delhi ne Industrial Policy 2026 approve ki",
-          "what": "Delhi sarkar ne Industrial Policy 2026 ko manzoori di hai. Isme 10 priority sectors ke liye incentives hain.",
-          "who": "Delhi ke businesses, investors aur industrial units.",
-          "action": "Naye incentives ka use karne ke liye policy details dekhein. Relevant sector ke hisab se apply karein.",
-          "deadline": "",
-          "source_name": "Prop News Time",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnEtV19oWms3eHNyT19jdURVRVJfb2h0ZktidmluUUVqM0VJLVRuY213MmlhUHlnbEx5STRmRnVHd003am12VHFFVEVMc3VKTHhLUDBLYS14U0tVTl9DVXRpbmZZand4dXpwUHJ0dkdOQWMyYi04UmN4TktLdEk4QU0xemo3bXdDQjRiUE4zbFphNVNkbndEREtYVGpmWUluTFc3R3RUUEtNcHd6QnNQU1pWX2l2bkhqdTVzTXotbmRUWW9MZWdsRQ?oc=5"
-        },
-        {
-          "jur": "Delhi",
-          "cat": "MSME & Scheme",
-          "authority": "Delhi Cabinet",
-          "ref": "",
-          "headline": "Delhi mein startups ke liye ₹50 crore Go-Delhi Foundation",
-          "what": "Delhi Cabinet ne Go-Delhi Foundation ko approve kiya hai jisme ₹50 crore ka fund hai startups aur innovation ko badhava dene ke liye.",
-          "who": "Delhi ke naye startups aur innovative ventures mein kaam karne wale log.",
-          "action": "Startups policy ki details dekhen, funding ke liye apply karein jab window open ho.",
-          "deadline": "",
-          "source_name": "Business Upturn",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1VmbklZSWU0Z1RxZmx6NG84LVJUekJyV2xZTmRXYjc3SEJMXzA4djVKV0dUeDBiZnhXTHlDeVU3emVSSmRIbjU1Z0d4S2xmU21tT3RmaHQwZGpKNXVIVUpXaFlPeFBUbW1aa19NWXRPakFKMWx3WExRVXFBYl9kWkoyc3VjUm93eVQzTTRZRVozNTlmbF9HcFBUMVZNMFdHSVFfUWRyMG54RERKT3BLV0tfaVpxTjZkd1RQaFF3?oc=5"
-        },
-        {
-          "jur": "Tamil Nadu",
-          "cat": "GST",
-          "authority": "GST Department, Tamil Nadu",
-          "ref": "",
-          "headline": "Tamil Nadu: Roving Squads abolished, goods vehicle checking strict hua",
-          "what": "Tamil Nadu GST department ne roving squads khatam kiye hain. Ab goods vehicles sirf specific intelligence aur Joint Commissioner ke prior authorisation se check honge.",
-          "who": "Tamil Nadu me goods bechne, kharidne ya bhejne wale businesses aur transporters.",
-          "action": "GST compliance ke time pe updated checking rules ka dhyan rakhein. Random checking ab nahi hogi.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNXI2VDhIN2RDSGFUZVE0YS0zOFh0c2pyN2xSY2pOQjhaakFjRGFzbE1jN2tUenlGM0c5VWpQNWNUVG1rOURaWUw1LXhKRzhMd0prSkY3V08tRGRrMlFMRUtaRjZFZzRhRE9OYkJuZkc5eWtCQWd4UmNZUkVDcHl2eWo3UjNKbVhCR3FIM19XRmhPenJBd2RjRXJUMzNZcllZSjZmSjlzOFRkbGptT2tSdlJPSjJHeGJ6bjZ1WUVpMUIxUWhNZXVVZW9QRzdPZU5aQmx3a3BaWG5pRjZrcW5JMktVbjJLUk93aWY3VjRNUC1TY1RoUkdZRTF6ZkZiTUZpU01jUDluZ2RzS1JsSFVSOE5LZw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GST Council",
-          "ref": "",
-          "headline": "Annual GST Return aur Quarterly Payment B2C businesses ke liye propose hua",
-          "what": "GST Council ne proposal diya hai ki B2C businesses jinka turnover ₹5 crore tak hai, wo ek annual GST return file karein aur tax quarterly pay karein.",
-          "who": "Unregistered B2C businesses jinka turnover annual ₹5 crore tak hai.",
-          "action": "Jab scheme lagu ho jaye to annual GST return aur quarterly payment ka option choose karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/annual-gst-return-quarterly-payments-proposed-b2c-businesses-rs-5-crore.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "DGFT ne New Tariff Rate Quotas notify kiye New Zealand FTA me",
-          "what": "DGFT ne apples, kiwifruit, albumins aur Manuka Honey import par naye Tariff Rate Quotas notify kiye hain, jo India–New Zealand FTA ke tehat aayenge.",
-          "who": "In products ka import/export karne wale traders aur businesses.",
-          "action": "Quota ki terms aur FTA ki conditions check karein. Imports plan karte waqt latest quota limit dekhein.",
-          "deadline": "20 Oct 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWRnRm9HUzI4aUR4TVBWREhzSGhnLTNDREV3OUdoZF9hYWE5ZFRIR2NQTHVzeUxwR3dBb1NVY3hEQlhPT3R2eEVqQUNiZ3J5b2k5cVF6ZG85NW05WS0wcU9xSkpwODIzUHpTNDBDSWdkVXBWaTY5MTFUMnJqQjY5Z0xKZ2ZXOHZSZDB6T0xod3d4SzNkenJxclNCd2M0amN1SFBEVXoyZ0N3WVN2TlFkcl9CeDVXSThfbDIzWjF1OGFPYjFUcTA4VXVnTHRWS1NkRjUyTndOWk12aXo5bXU4UWNfZHlrVHAyVHhtRkd4a3plRmFMUlFGRFZR?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "32/2026-Customs",
-          "headline": "CBIC ne Customs Duty Concessions notify ki New Zealand imports par",
-          "what": "CBIC notification 32/2026-Customs se kuch New Zealand se import hone wali items par duty aur cess mein chhoot di gayi hai, origin aur quota conditions ke saath.",
-          "who": "New Zealand se maal import karne wale Indian importers.",
-          "action": "Import aur duty payment se pehle notification ki detail check karein. Origin, quota aur rules ki compliance karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/custom-duty/cbic-notifies-customs-duty-concessions-zealand-imports.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "Income Tax Department",
-          "ref": "",
-          "headline": "Income Tax Form 141 Schedule E: NRI property par naye rules 1 Oct 2026 se",
-          "what": "Income Tax Department ne Form 141 me Schedule E jod diya hai, jo NRI se property kharidne par TDS, filing aur correction rules samjhata hai. Effective 1 October 2026.",
-          "who": "Resident individual/HUF jo non-resident se property kharid rahe hain.",
-          "action": "Property deal se pehle naye Form 141 Schedule E rules padhkar TDS filing ki tayari karein.",
-          "deadline": "01 Oct 2026",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/form-141-schedule-1-october-2026-nri-property-purchase-tds-buyer-filing-rules.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GST Council",
-          "ref": "",
-          "headline": "GST ITC ka cutoff FY 2025-26 ke liye 30 Nov 2026",
-          "what": "GST input tax credit (ITC) lene ka cutoff FY 2025-26 ke invoices ke liye 30 November 2026 ya annual return fil hone tak hai. GSTR-2B, IMS aur vendor correction ka role.",
-          "who": "Har GST registered business jisko FY 2025-26 ka ITC lena hai.",
-          "action": "Invoice reconciliation, GSTR-2B aur corrections November ke end tak complete karein.",
-          "deadline": "30 Nov 2026",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-itc-deadline-30-november-2026-fy-2025-26-invoice-reconciliation-section-16-4-checks.html"
         }
       ]
     }
