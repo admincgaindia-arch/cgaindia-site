@@ -42,7 +42,7 @@
     Array.prototype.forEach.call(app.querySelectorAll('[data-t]'), function (b) { b.onclick = function () { T = Number(b.getAttribute('data-t')); paint(); var r = app.querySelector('.fq-res'); if (r && r.scrollIntoView) { r.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } }; });
   }
   paint();
-  fetch('data/fee-quote.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('/data/fee-quote.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     D = d;
     var want = (location.hash || '').replace('#', '');
     if (want) { var s = find(want + '.html') || find(want); if (s) { S = s; D.groups.forEach(function (g, i) { if (g.s.indexOf(s) >= 0) { G = i; } }); } }

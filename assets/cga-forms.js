@@ -49,7 +49,7 @@
 
   var en = document.getElementById('cgaEnquiry');
   if (en) {
-    fetch('data/service-docs.json').then(function (r) { return r.json(); }).catch(function () { return null; }).then(function (D) {
+    fetch('/data/service-docs.json').then(function (r) { return r.json(); }).catch(function () { return null; }).then(function (D) {
       var opts = '<option value="">Service chuniye</option>';
       if (D && D.groups) {
         D.groups.forEach(function (g) {

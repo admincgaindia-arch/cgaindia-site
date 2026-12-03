@@ -140,7 +140,7 @@
     app.addEventListener('input', function (e) { var el = e.target; if (el.id === 'obQ') { Q = el.value.trim(); list(); return; } if (el.classList.contains('obFee')) { SEL[+el.getAttribute('data-i')].fee = Number(el.value.replace(/\D/g, '')) || 0; } if (el.id === 'obOtp') { el.value = el.value.replace(/\D/g, ''); } save(); });
   }
 
-  Promise.all([fetch('data/fee-quote.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }), fetch('data/service-docs.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (r) {
+  Promise.all([fetch('/data/fee-quote.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }), fetch('/data/service-docs.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (r) {
     (r[0].groups || []).forEach(function (g) { (g.s || []).forEach(function (s) { CAT.push({ g: g.g, n: txt(s.n), p: s.p, tiers: (s.t || []).map(function (t) { return { c: t.c, n: txt(t.n), f: txt(t.f || ''), pt: txt(t.pt || ''), from: t.from || '' }; }) }); }); });
     DOCS = (r[1] && r[1].services) || {};
     Object.keys(DOCS).forEach(function (k) { DOCS[k].name = txt(DOCS[k].name); (DOCS[k].cards || []).forEach(function (c) { c.t = txt(c.t); c.li = (c.li || []).map(txt); }); });

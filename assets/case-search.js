@@ -18,7 +18,7 @@
     $('csList').innerHTML = list.slice(0, shown).map(function (x) { return '<a class="cs-i" href="judgments/' + esc(x.slug) + '.html"><b>' + esc(x.t) + '</b><span>' + esc(x.court) + ' &middot; ' + esc(x.law) + (x.section ? ' &middot; ' + esc(x.section) : '') + ' &middot; ' + esc(x.date) + '</span></a>'; }).join('') + (list.length > shown ? '<button type="button" class="btn cs-more" id="csMore">Aur dikhaiye (' + (list.length - shown) + ')</button>' : '') + (list.length ? '' : '<p class="cs-m">Koi judgment nahi mila. Shabd badal kar dekhiye.</p>');
     var mb = $('csMore'); if (mb) { mb.onclick = function () { shown += 30; render(); }; }
   }
-  fetch('judgments/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (m) {
+  fetch('/judgments/manifest.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (m) {
     var it = m.items || {};
     ALL = Object.keys(it).map(function (k) { var x = it[k]; return { slug: k, t: x.t || k, court: x.court || '', law: x.law || '', section: x.section || '', date: x.date || '', kind: kind(x.court) }; }).sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
     var laws = {}, yrs = {}; ALL.forEach(function (x) { if (x.law) { laws[x.law] = 1; } if (x.date) { yrs[String(x.date).slice(0, 4)] = 1; } });
