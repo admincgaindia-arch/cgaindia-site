@@ -79,6 +79,7 @@
       ['nbfc-nidhi-microfinance.html', 'NBFC, Nidhi &amp; Microfinance', 'RBI, NDH-4, credit society', 'Naya']
     ]],
     ['law', 'Legal &amp; Disputes', 'Advocate-led, court tak', [
+      ['kanooni-samasya.html', 'Kanooni Samasya', 'Udhaar, kabza, dhamki, fraud', 'Naya'],
       ['legal-notice.html', 'Legal Notice', 'Drafting aur reply'],
       ['cheque-bounce.html', 'Cheque Bounce', 'Section 138 NI Act'],
       ['civil-litigation.html', 'Civil Litigation', 'Recovery, property, injunction'],
@@ -86,6 +87,7 @@
       ['family-law.html', 'Family Law', 'Divorce, maintenance, custody'],
       ['property-legal.html', 'Property Legal', 'Title search, sale deed, will'],
       ['succession-certificate.html', 'Succession Certificate', 'Probate, legal heir'],
+      ['legal-heir-estate-settlement.html', 'Parivaar Ka Kaam', 'Death ke baad claims, property', 'Naya'],
       ['rera-complaint.html', 'RERA Complaint', 'Possession delay, refund'],
       ['consumer-complaint.html', 'Consumer Complaint', 'Consumer commission'],
       ['drt-sarfaesi.html', 'DRT &amp; SARFAESI', 'Bank notice, Section 17'],
