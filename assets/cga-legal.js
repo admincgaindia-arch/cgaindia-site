@@ -705,8 +705,11 @@ if (action === 'sign') {
   const fd = cleanFd(b.fd);
   const name = clean(b.name, 80);
   const desig = clean(b.desig, 40);
+  if (!fd.owners.length && name.length >= 3) { fd.owners = [{ name: name, desig: desig, din: '', share: '', mobile: '', email: '', dsc: false }]; }
+  if (!fd.auth.length && name.length >= 3) { fd.auth = [{ name: name, desig: desig || 'Self', authority: 'Single', mobile: clean(row.mobile, 15), email: clean(row.email, 80) }]; }
+  fd.auth = fd.auth.map(function (a) { if (!a.mobile && !a.email) { a.mobile = clean(row.mobile, 15); a.email = clean(row.email, 80); } return a; });
   if (!fd.owners.length) { return out({ ok: false, error: 'Kam se kam ek owner / director / partner ka naam bhariye (Step 1).' }); }
-  if (!fd.auth.length || !fd.auth.every(function (a) { return a.mobile || a.email; })) { return out({ ok: false, error: 'Authorised person ka naam aur mobile ya email bhariye (Step 2).' }); }
+  if (!fd.auth.length || !fd.auth.every(function (a) { return a.mobile || a.email; })) { return out({ ok: false, error: 'Authorised person ka naam aur mobile ya email bhariye (Step 3).' }); }
   if (name.length < 3) { return out({ ok: false, error: 'Kripya sign karne wale ka poora naam likhiye.' }); }
   if (!desig) { return out({ ok: false, error: 'Kripya apna designation likhiye (jaise Director / Partner / Proprietor).' }); }
   if (b.agree !== true) { return out({ ok: false, error: 'Kripya sehmati ka box tick kariye.' }); }

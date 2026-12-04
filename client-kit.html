@@ -644,7 +644,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
 @media (max-width:640px){.kcl li{flex-wrap:wrap}.kc .g2,.kc .g3{grid-template-columns:1fr}.kport thead{display:none}.kport tr{display:block;border:1px solid #e3eaef;border-radius:8px;margin:.5rem 0;padding:.3rem .5rem}.kport td{display:block;border:0;padding:.2rem 0}.kport td[data-l]:before{content:attr(data-l);display:block;font-size:.72rem;color:var(--slate);font-weight:700}.kfr{height:62vh}}
 </style>
 
-<script src="assets/cga-legal.js?v=8"></script>
+<script src="assets/cga-legal.js?v=9"></script>
 <script>
 (function () {
   var API = 'https://cga.app.n8n.cloud/webhook/cga-kit';
@@ -744,7 +744,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
       + PORT.map(function (p) { var r = reg[p[0]] || {}, l = lg[p[0]] || {}; return '<tr data-p="' + p[0] + '"><td><b>' + p[1] + '</b></td><td data-l="Registered mobile"><input type="tel" data-g="m" maxlength="15" value="' + esc(r.m) + '"></td><td data-l="Registered email"><input type="email" data-g="e" maxlength="80" value="' + esc(r.e) + '"></td><td data-l="Kiske naam par"><input type="text" data-g="o" maxlength="60" value="' + esc(r.o) + '"></td><td data-l="Login / User ID"><input type="text" data-g="id" maxlength="40" value="' + esc(l.id) + '"></td><td data-l="OTP kiske paas"><input type="text" data-g="otp" maxlength="60" value="' + esc(l.otp) + '"></td></tr>'; }).join('')
       + '</tbody></table><label for="koth">CGA ke alawa kaun-kaun in logins ko use karta hai? (koi nahi to khaali chhodiye)</label><input type="text" id="koth" maxlength="200" value="' + esc(s.others && s.others !== 'None' ? s.others : '') + '"></div>'
       + '<div class="kc"><h2><span class="kstep">5</span>Documents padhiye</h2><p class="sub">Aapki bhari hui details ke saath documents yahan dikhenge. Details badalne ke baad "Refresh" dabaiye.</p><button class="kb o s" type="button" id="kprev">Refresh preview</button><iframe class="kfr" id="kfr" title="Documents" style="margin-top:.8rem"></iframe></div>'
-      + '<div class="kc"><h2><span class="kstep">6</span>Sign kariye (Email OTP)</h2><div class="g2"><div><label for="ksn">Sign karne wale ka poora naam</label><input type="text" id="ksn" maxlength="80" value="' + esc(s.signer || (k === 'ind' ? d.name : '')) + '"></div><div><label for="ksd">Designation</label><input type="text" id="ksd" maxlength="40" placeholder="Director / Partner / Proprietor / Self" value="' + esc(s.signer_desig || (k === 'ind' ? 'Self' : '')) + '"></div></div>'
+      + '<div class="kc"><h2><span class="kstep">6</span>Sign kariye (Email OTP)</h2><div class="g2"><div><label for="ksn">Sign karne wale ka poora naam</label><input type="text" id="ksn" maxlength="80" value="' + esc(s.signer || (k === 'ind' ? d.name : ((owners[0] && owners[0].name) || ''))) + '"></div><div><label for="ksd">Designation</label><input type="text" id="ksd" maxlength="40" placeholder="Director / Partner / Proprietor / Self" value="' + esc(s.signer_desig || (k === 'ind' ? 'Self' : k === 'prop' ? 'Proprietor' : k === 'huf' ? 'Karta' : '')) + '"></div></div>'
       + (d.needs_email ? '<label for="kem">Aapka email (OTP aur signed copy isi par aayegi)</label><input type="email" id="kem" maxlength="120" style="max-width:420px">' : '')
       + '<label style="font-weight:400;display:flex;gap:.5rem;align-items:flex-start;max-width:720px;margin-top:.8rem"><input type="checkbox" id="kag" style="margin-top:.3rem"> Maine upar ke sabhi documents padh liye hain. Main inhe client ki taraf se sweekar karta / karti hoon, aur confirm karta / karti hoon ki di gayi jaankari sahi hai. Ye electronic acceptance Information Technology Act, 2000 ke under valid hai.</label>'
       + '<div style="margin-top:.8rem"><button class="kb o" type="button" id="kotp">OTP bhejiye' + (d.email_masked ? ' (' + esc(d.email_masked) + ')' : '') + '</button></div>'
@@ -779,6 +779,9 @@ fbq('init','1350244116690583');fbq('track','PageView');
     Array.prototype.forEach.call(document.querySelectorAll('#kcl input[data-k]'), function (i) { fd.sel[i.getAttribute('data-k')] = i.checked ? 'cga' : 'client'; });
     fd.signer = $('ksn') ? $('ksn').value.trim() : '';
     fd.signer_desig = $('ksd') ? $('ksd').value.trim() : '';
+    if (!fd.owners.length && fd.signer) { fd.owners = [{ name: fd.signer, desig: fd.signer_desig || (k === 'prop' ? 'Proprietor' : k === 'huf' ? 'Karta' : ''), din: '', share: '', mobile: '', email: '', dsc: false }]; }
+    if (!fd.auth.length && fd.signer) { fd.auth = [{ name: fd.signer, desig: fd.signer_desig || 'Self', authority: 'Single', mobile: (D && D.mobile) || '', email: (D && D.email) || '' }]; }
+    fd.auth = fd.auth.map(function (a) { if (!a.mobile && !a.email) { a.mobile = (D && D.mobile) || ''; a.email = (D && D.email) || ''; } return a; });
     return fd;
   }
   function msg(txt, ok) { var m = $('kmsg'); m.className = 'kmsg ' + (ok ? 'k' : 'e'); m.textContent = txt; }
@@ -840,12 +843,15 @@ fbq('init','1350244116690583');fbq('track','PageView');
     };
     $('ksign').onclick = function () {
       var fd = collect();
+      if (fd.signer.length < 3) { msg('Kripya sign karne wale ka poora naam likhiye.'); $('ksn').focus(); return; }
+      if (!fd.signer_desig) { msg('Kripya designation likhiye (jaise Proprietor / Director / Partner).'); $('ksd').focus(); return; }
       if (!$('kag').checked) { msg('Kripya sehmati ka box tick kariye.'); return; }
+      if (!/^[0-9]{6}$/.test($('kcode').value.replace(/[^0-9]/g, ''))) { msg('Email par aaya 6-digit OTP likhiye. OTP nahi aaya to "OTP bhejiye" dabaiye.'); $('kcode').focus(); return; }
       var b = $('ksign'); b.disabled = true; msg('Sign ho raha hai...', true);
-      call({ action: 'sign', fd: fd, name: fd.signer, desig: fd.signer_desig, agree: true, otp: $('kcode').value.trim() }).then(function (r) {
+      call({ action: 'sign', fd: fd, name: fd.signer, desig: fd.signer_desig, agree: true, otp: $('kcode').value.replace(/[^0-9]/g, '') }).then(function (r) {
         b.disabled = false;
         if (r && r.ok && r.signed) { try { localStorage.removeItem(DKEY); } catch (x) {} D = r; renderSigned(r); window.scrollTo(0, 0); }
-        else { msg((r && r.error) || 'Sign nahi ho saka.'); }
+        else { var er = (r && r.error) || 'Sign nahi ho saka.'; msg(er); var tg = /Step 1/.test(er) ? $('kownL') : /Step 3/.test(er) ? $('kauL') : null; if (tg) { tg.scrollIntoView({ behavior: 'smooth', block: 'center' }); var f = tg.querySelector('input'); if (f) { setTimeout(function () { f.focus(); }, 500); } } }
       }).catch(function () { b.disabled = false; msg('Network problem. Dobara koshish kariye.'); });
     };
   }
