@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-03T02:31:13.143Z",
+  "last_updated": "2026-12-04T02:31:15.213Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "jur": "Delhi",
+          "cat": "Labour",
+          "authority": "Delhi Govt",
+          "ref": "",
+          "headline": "Delhi ne weekly work limit 48 ghante ki",
+          "what": "Delhi sarkar ne naye wage rules notify kiye hain. Ab har week sirf 48 ghante kaam karaya ja sakega.",
+          "who": "Sabhi employers, businesses, factories, traders, aur offices ko follow karna padega.",
+          "action": "Work schedule/attendance ko 48 ghante week se upar plan mat karo. Wage compliance audit check karo.",
+          "deadline": "",
+          "source_name": "The Tribune",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRQ?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "CBIC Circular 52/2026-Customs",
+          "headline": "Duty-free fish import/export ab Indian ships ke liye",
+          "what": "CBIC ne circular se clarify kiya hai: Indian-flag vessels duty-free fish import-export kar sakti hain. Electronic filing aur risk-based verification hoga.",
+          "who": "Indian-flagged fishing vessels, ship owners aur custom brokers ko lagu hai.",
+          "action": "Import/export filing CBIC ki guideline se karo. Duty-free benefit ke liye ship registration check karo.",
+          "deadline": "1 January 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cbic-implements-duty-free-import-export-framework-indian-flagged-fishing-vessels.html"
+        },
+        {
+          "jur": "Goa",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Goa Excise",
+          "ref": "",
+          "headline": "Goa: Liquor bottle label par ab Re 1 fee",
+          "what": "Goa Excise ne har high-security label ke liye Re 1 fee introduce ki hai. Counterfeit liquor se bachav ke liye yeh rule aaya hai.",
+          "who": "Sabhi liquor manufacturers aur distributors Goa mein.",
+          "action": "High-security label lagate waqt har label ka Re 1 fee jama karo.",
+          "deadline": "",
+          "source_name": "Aabkari Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmw5aGNEamVlc3pVOWFtYXlxMXhCSm84bUx4aWJiazZKcTZ6b0Q0Ukw2NzlmZVQwNnpLMHNKMExabmU2UkZ2S19Gb0x1bHZzMldRSkU1bmNRVkRIdGFJUmgtU2lsZHZoSmlYazdxenhuMEVxdmVIalF6MjFCb0tzU0FNREQ5SnNvNjVNWm1xTmVFbzB0NHZZY01tQ2N6azR2R3NqRWZuMmdLdw?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "MSME & Scheme",
+          "authority": "Ministry Of Labour",
+          "ref": "",
+          "headline": "ESI wage ceiling aur exempted employee ki nayi definition",
+          "what": "Ministry of Labour ne ESI ke wage ceiling aur exempted employee ko define kiya hai Code on Social Security ke tehat.",
+          "who": "All ESI covered employers aur employees par lagu.",
+          "action": "ESI registration/update aur payroll compliance Ministry ke naye criteria ke hisaab se karo.",
+          "deadline": "",
+          "source_name": "Legal 500",
+          "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc0xjRl9rWXc1ZkJEVldySGVJMi1YTXNPZmtMYTFFYV9Hd2dmYjU3NDNoWF83LUhkU0ctenJlLWIzVzlqQUozZUNwNHQtb2UxNGZDd3Z1U1B0QmZDVmZQalplNkVSOUhkUGVPX1htanFtN2hSSGEwc2ExdmktWV9mZ3NIZjBoSGJNODc0YVN1Ry1XS1VrMXREckFGMGVPeWhaaDRGVVpHWWVjdEJrNHprN2ZUN0RlNFRPUXdmUGtMdkFQR0VDWm5GbGhUeGw3d2ZoU3Fub2dzbllYcHBCekQ0MXhCZmQxY2piUmRiUWMxUVhpZTBjX0w3MjJyQ25naWM?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "",
+          "headline": "CBDT ne New Development Bank wali notification ko void kiya",
+          "what": "CBDT ne declare kiya ki Rule 288A aur Form No. 180A ka notification New Development Bank pe ab null and void hai.",
+          "who": "New Development Bank aur is rule se jude entities par effect.",
+          "action": "New Development Bank ko exemption ya compliance ke liye ab yeh rule/form mat use karo.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUNNaHFWa1lnSzVRcnlrcV9NVDhEVjZ2c1V1T09UR0VlamlRZ041X2xGMkxYX04yZVphNnk4WGstdmlneGNEVHZDbzd3MENpV0JRWlRMOEpoeVdyQ1VYZUJtZXRFZ1ZOeEh2b0ZfcW9UdDZQdk5fVDVoMG9LU2l6T0dmRi1mTGxqLVBOZjFoYk4wVnBGQ3lWQ2JKTXd0c2VfalF4MndfN2hiby1NYTBjT1JLUGl4RXRZY3htZ09wX1pRbXEwVW0ySHhJUQ?oc=5"
+        },
+        {
+          "jur": "Maharashtra",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Maharashtra Govt",
+          "ref": "",
+          "headline": "MVAT aur CST ke liye online appeal filing shuru",
+          "what": "Maharashtra sarkar ne MahaGST portal par MVAT aur CST appeals file karne ki online facility launch ki hai.",
+          "who": "Maharashtra ke taxpayers jo MVAT ya CST ke appeal file karna chahte hain.",
+          "action": "Appeal file karte waqt MahaGST portal par nayi online facility ka use karo.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUU9HV1NmYjdaNXQ4YVRON19qbzIzRkFaVnFOcHdVUU9EQmdNcTdsUjBKdUdKM21sUmRTY2J2Tkpkd2dmSzR6SHk3R1hnOVFJcFBnU1M1bUltRkNvdlBOMWstZ21oaTQzYU1rR2E0U0cyeHlvQVpkQ2VuUnl6eU5JZVV2NmszclpfZzRqZ3Z5cE9USER6SlRQTjRDcWdWTlkySHZsc1RXOFI2QVNLb1pTWXhPblE1eVp2OTl2QjZ2S3dhYUpEU2c?oc=5"
+        },
+        {
+          "jur": "Maharashtra",
+          "cat": "Labour",
+          "authority": "Maharashtra Govt",
+          "ref": "",
+          "headline": "Fixed-term employees ko ab 1 saal mein gratuity milegi",
+          "what": "Maharashtra sarkar ne naye rules notify kiye, ab fixed-term employees ko sirf 1 saal ki service par gratuity mil jayegi.",
+          "who": "Sabhi Maharashtra ke employers aur unke fixed-term employees.",
+          "action": "HR policy update karo – fixed-term staff ko 1 year ke baad gratuity obligate karo.",
+          "deadline": "",
+          "source_name": "Free Press Journal",
+          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWhMNzB5M0F6YWdUV2xibkZ2alByWnl1OTc3dExiQ01zUGQ0emEzUXJzeDNpUmxLbXo3ZFpLNWZPaXlmeGQ4UHRvZUEtaXVrTVkyR3h5S25YMnlQaDl3SXNLaUJ3LVNXR1lWam9YSDVmM0VUS0E1T1VvSS1TWUkydmZKWkp6aS1Qa1U1dnlLUVpKZDJpS3dyUHpYbG8zZTdLZVJFUnpleFl2eEQzSnc3RHRCS05HMHlmTTNRdWFMUzlPdXd2ZjVpV0k3QV83Q01WLUV0anNZNDJmbUJDdTJfQWpzZjM3b2l3VDF4cm55Y9IB9AFBVV95cUxQQ2stdmJQMXVTQU1SXy1peXp4YjRYU19TRlBZNTMxY3Y5aWRnME5xV0lPM3dMaU1XSENNQVEtRl9fTlVqVWhhS1ZQUVVpQVBEbHdDV1MySEtiaUlGaVIzVTEtOWs4d19iZy1Iel9OTW11dXlDLTNSbFVGMHB2dU1IUlM4YnhNZTdIbnVGdFJKanhSZ1cxcTR5cFQzVk94eU5ETFNqdUd0dnBPUHQxcFdnOXpXQlJYZEd0UE41b1VrWEIyc2pUMEZvMWgxcnIzRVFZRnREX1R3SEEzelFhUEVybmNHMml4VUw2NWFEVHlGVHk0Snpy?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
@@ -4336,141 +4432,6 @@
           "what": "Dilli sarkar ne 2026 tak ke liye nayi industrial policy approve ki hai, jo 10 priority sectors ko incentive degi.",
           "who": "Delhi ke manufacturing aur service sector ke businesses.",
           "action": "Agar incentive plan lena ho toh nayi policy ke clauses padhkar apply karein.",
-          "deadline": "",
-          "source_name": "Prop News Time",
-          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnEtV19oWms3eHNyT19jdURVRVJfb2h0ZktidmluUUVqM0VJLVRuY213MmlhUHlnbEx5STRmRnVHd003am12VHFFVEVMc3VKTHhLUDBLYS14U0tVTl9DVXRpbmZZand4dXpwUHJ0dkdOQWMyYi04UmN4TktLdEk4QU0xemo3bXdDQjRiUE4zbFphNVNkbndEREtYVGpmWUluTFc3R3RUUEtNcHd6QnNQU1pWX2l2bkhqdTVzTXotbmRUWW9MZWdsRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-20",
-      "items": [
-        {
-          "jur": "Uttar Pradesh",
-          "cat": "MSME & Scheme",
-          "authority": "Uttar Pradesh Government",
-          "ref": "",
-          "headline": "UP Textile & Garmenting Policy: Incentives detail",
-          "what": "Uttar Pradesh Ne Textile and Garmenting Policy 2022 launch ki hai. Policy me incentives, eligibility aur implementation ke bare me bataya gaya hai.",
-          "who": "Policy sabhi textile aur garmenting industry stakeholders par lagu hai jo eligibility criteria meet karte hain.",
-          "action": "Industry players eligibility check karke incentives ka labh utha sakte hain.",
-          "deadline": "",
-          "source_name": "Business Standard",
-          "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWlBzOTlwaXBFblB0MHVzaVhxbmtvbmVmVllKZzlibDBvRGVUTmpXNEl3Wno2ajlpQjJVVHc4eFVPU3FrQTlEYjg5bEtHR21WUkxUTmtseFhUQjZ0VVktWTdxUjlWbzVETkdhQTZzV1Y2LTEyU1hpQ1lFRTJNeGdUbW5Lc1pjNHQ2dXFSdVZock1YbUktd0pfZGlQdmtfb2g3bEhwU2U5TnBzVFAyTjBha3ZWUXNYU2N4NjRNUmFKQXZFb0ZMd2czWDlVTkM2aUhRdGxfbUlMUzlHVC1rTUsxR1pJbEZwaHpvUUZEcEtjb3FyWW02TVlnZWpB0gH_AUFVX3lxTE1qWk84X1NPRXB2ck92SnM5cVFZbWRKSkFEcmJ4WGVKaXhBQzVndlFzYmJPdDRCSllCNDMxYzVEYkFfbnlDYjFnV3l6VGMwdVhWaENqSkRVc285ZHE5NldzWUI3b2sxQ2pObURQZ0tCMTdzbG9FUnBrVEhnbF9TOVRNdDVoRGJLSU1LVHJGenNyb2ZJQ21lZm9mNV9YQUdoZkxVb3Znck55c3hjMkI1TnNmUlBiQVI5cHpWc2dRNGdCcmJkZ3dDX3JjNk5NVWJVRUFRbDAxZnNMb3U0TTg3NnZVbVlRWDFvdHFlZzFEZXlBYjQ2M3JsU2Q3dVRTQ3Mzbw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "",
-          "headline": "Maharajah Bonds: TDS exemption mil gaya",
-          "what": "Maharajah Bonds par TDS exemption de diya gaya hai. Isse investors ka interest badh raha hai.",
-          "who": "Maharajah Bonds purchase karne wale investors par lagu hai.",
-          "action": "Investors ko bond returns par TDS nahi katega; tax compliance dekh lein.",
-          "deadline": "",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUlqVGt3NlFkU2JGcGJINGVWbDdwOElTbkwtSFY2dVl4WDJLdlc4Rk84YjVMMW1zcm5XWS1VanJIY2xDdXdTNjQyaHB5bjhhWkxGZ2ZyMDdWQUpmRjRDbE1VbjVCZERHOTk5TUVnX25nVWREYkVsTWNKY1JqS3RnWUg5SHJSeFFNSkJUTTV1dFRJLVl3WVFkSWEzYUZaZ25FM0J1bF9FUGZrbmotbDNrcVB5YTRUOG5jMlBkcWwzR1HSAcYBQVVfeXFMT0RvbERpZlFYVDlrOTYwbnNJQ0w5UmhYa096RW03WUdqVmd5R0RCcTd6S0U5UzJ6OGxRbkd0UDhpTmdkc0V2T3JFZmRMX1Z1cFNTaVE4UXlnTExJLVV1V2tUYVl4bXhadXZBSjlBT2UyUUZSYVpaS0N0WFVxSHRHTEFjR2VzcmZQNkdkZnRTdVREUGNQWFMyZ3VmQmI3ZkpVX1A0TFN0c3dFZ3g3Q1FHdmZSVmFET25oWkFhM3A1RXNBN3EzeGhn?oc=5"
-        },
-        {
-          "jur": "Tamil Nadu",
-          "cat": "GST",
-          "authority": "Tamil Nadu Government",
-          "ref": "",
-          "headline": "Tamil Nadu ne GST goods movement checks easy kiya",
-          "what": "Tamil Nadu ne naye GST checks adopt kiye hain jisse goods ka movement asaan ho jayega. Checks ka process simplify kiya gaya hai.",
-          "who": "State me GST registered traders aur transporters par lagu.",
-          "action": "Traders aur transporters naye checks ke hisaab se goods movement plan karein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3NRLWwtN3pPZF9YeWlyeVhVNjg2RUJsb1BzWkFTRExnTDlxVmxGZDNPTEtTRnZUVW96TFFjMFR3VmJJNm0zR2hld1R4NnJnd05VMTIxSWhXemN2N1YtcDJDZjU0M2pCMkFKRGhnU0d2dWJ5V2o0ZjhHY04zS2JQckMtM0E0Zw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "GST E-Way Bill: 4 naye rules laye gaye",
-          "what": "GST E-Way Bill process me 4 major changes aaye hain. Nai compliance rules lagu hue hain.",
-          "who": "Har GST taxpayer jise E-Way Bill banana padta hai un par lagu.",
-          "action": "Taxpayers ko latest E-Way Bill rules padh kar apni compliance update karni hogi.",
-          "deadline": "",
-          "source_name": "CAclubindia",
-          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3NfT0xUUlpmT3kwUXBPbFYwazU2OTBhUjJOdXNINDJoQ0l2STgxM2VUYUpNVVVEV0ZLU2FYZ3Nic2h1T3Y1MjFhMEJGaXAxangzbVc5MEpCYmM3aWZBX2Y5Z0h6WVl2VFZITmIxMlhiY1d3ODVSQmR3cjVxUnd1MnR6bF9oUUlrcU8wOWFjVm94T0pZaDJHTF9QN0dGcGRsakE?oc=5"
-        },
-        {
-          "jur": "Delhi",
-          "cat": "MSME & Scheme",
-          "authority": "Delhi Cabinet",
-          "ref": "",
-          "headline": "Delhi: ₹50 crore Go-Delhi Foundation startup fund",
-          "what": "Delhi sarkar ne ₹50 crore ka Go-Delhi Foundation approve kiya hai startups aur innovation ko boost karne ke liye.",
-          "who": "Naye aur existing startups jo Delhi me register hain, fund ka fayda utha sakte hain.",
-          "action": "Startups scheme me apply karke venture funding, support aur incentives le sakte hain.",
-          "deadline": "",
-          "source_name": "Business Upturn",
-          "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1VmbklZSWU0Z1RxZmx6NG84LVJUekJyV2xZTmRXYjc3SEJMXzA4djVKV0dUeDBiZnhXTHlDeVU3emVSSmRIbjU1Z0d4S2xmU21tT3RmaHQwZGpKNXVIVUpXaFlPeFBUbW1aa19NWXRPakFKMWx3WExRVXFBYl9kWkoyc3VjUm93eVQzTTRZRVozNTlmbF9HcFBUMVZNMFdHSVFfUWRyMG54RERKT3BLV0tfaVpxTjZkd1RQaFF3?oc=5"
-        },
-        {
-          "jur": "Punjab",
-          "cat": "MSME & Scheme",
-          "authority": "Punjab Government",
-          "ref": "",
-          "headline": "Punjab: New industrial development scheme approved",
-          "what": "Punjab ne naye industrial development aur export promotion scheme ko approval diya hai. Scheme updates bataye gaye hain.",
-          "who": "Industrial aur export sector ke businesses par lagu.",
-          "action": "Business owners naye scheme ka detail dekhein aur apply karein agar eligible hain.",
-          "deadline": "",
-          "source_name": "Dunya News",
-          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWW5PbmRvbVpwZ0lJTTdmdEhmNk1KSHBTb194Rms0Ujd1cmllMUNvLURRajBvZVhsMjYxQ182a1RjZUJQQWlkUDRvWV9aTEwwdG1ubW5n0gFWQVVfeXFMTTFZbk9uZG9tWnBnSUlNN2Z0SGY2TUpIcFNvX3hGazRSN3VyaWUxQ28tRFFqMG9lWGwyNjFDXzZrVGNlQlBBaWRQNG9ZX1pMTDB0bW5tbmc?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "India–NZ Free Trade New Rules: 20 Oct se lagu",
-          "what": "CBIC ne India–New Zealand Free Trade Agreement ke Rules of Origin notify kiye. Naye rules 20 Oct 2026 se effect me hain.",
-          "who": "Import-export businesses dealing with New Zealand goods par lagu.",
-          "action": "Traders ko apni sourcing aur compliance ko naye Rules of Origin ke hisaab se check karna hoga.",
-          "deadline": "2026-10-20",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEFicEtRall6RWtwS0J5bnVxR0tYR1FfemhoS1BhbFdWUm9kSkt4WjRNcGNFXzB6cXp5c0QxbThWZEdMTUR6elhqYnBnZW1sOWtOLXRiOUQyckFMa0pZYjV6RjdCWlhqQkZ2LWxsM0hDc2puWV9vRHY0NjRESERVNmhrZDhSckhHbDJFTVRlNDE0YjBIdEJqcGZ2cjZsa25PM3RUdlpscVVnT2NuZkNMSEsxX1pJd1pxSjhGdFFqZnNTM1ZxZG5J?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "The Economic Times",
-          "ref": "",
-          "headline": "Tariff quota: New Zealand fruits & honey import par",
-          "what": "New Zealand se fruits aur honey ke import par tariff quota notify kiya gaya hai. Is quota se import volume regulate hoga.",
-          "who": "Importers jo New Zealand se fruits aur honey mangwate hain.",
-          "action": "Importers quota limit aur custom notification check karein trade planning ke liye.",
-          "deadline": "",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2Q3LVhqUlJMclZmbEt0N0JOWVNfZWotY2dUVWdKSjRjdVJhaWtFTUNnWFJuamdoVHI2dnZjRnRLeHF0b2RGN2ZkeWN4aTNScUF6VXAtRXlhRUFodUFFTmVOa2Q1OVhIUjRqS0RIMl9MbFdDWlh3NXQ2c3ZYUGJEYzBLVE1sTS00OEdZSmpZbWQzTUJ1aWp0T0Q2VVc2WGVhcDJVUVdXUlJvdWtmU0piLXhlTVZIckVybHh4REhJTnJQc1Eyb3dQeF8wa9IB0AFBVV95cUxOY3lIZlUxMlk4bE1rVWRBVlRuV2pOQUl5c0VMTGFyMHlvNmZMU1RLU3kwTE82Q0Y4bEVscXV6YjdNTmpfbG1YNEljeU00S1F5OG9LWTYzU3RrWm1SOWduXzJJRFZPU2lrQnNvVlc3anpPUDVTb2ZMOTRwR1pMUTFmblBicktLTlRrak1vbmRhRm9QdFg1Y2VKM0hPV3pjajZPbjgyWEpJeFU5d3JJT2ZtMHlrWVZ4WU5YNG40Qk5qUWVWMk56aldtVWRJcW1zaS1n?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "",
-          "headline": "NDB ke rupee bonds: Interest payment par TDS nahi",
-          "what": "CBDT ne New Development Bank ke rupee-denominated bonds par interest payments ko TDS se exempt kiya hai.",
-          "who": "Jisne New Development Bank ke rupee bonds me invest kiya hai, unpar lagu.",
-          "action": "Investors ko ab is interest income par TDS nahi katega, documentation maintain karein.",
-          "deadline": "",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ3BZZUYwZEJxN0pIRUhkbEhOT2xRTW04dUp2SzVPUnYxY0N2aFlrUDhna09fNEJ3YzVweXlOai1mSUVxZzFOTXBCNGZqaldEMEZJVk1LdnhmNFk5eVlRZkRCeXVMYWIxYTk4VXlhNGozMkR6YTB1QTdEQ3dBRXFTcklCSVVGSC1sMThFMmp6WUhLeDBoOXlLQUFOa2FRcjR6cy1Sa205dl9USkQ1NnRES2JOVUZURHZUNmNfdTlVV3ZZTnotYWNQNG9oWGttd3VCelRkaGxoTDZCdlZuZUV3SVdKSFpIbFAzaTBwZzVRVkFkSUUzSHkxWjdMSV9IU3lt0gGGAkFVX3lxTE1UdTRiMTJtcG5hMDcwV1ZUNDJvbmpMOFJ3NXJJX0FwcFNMc0dWelVGdzRVMHRHNGxVX2M5MC1CM2NzOG5KRGRfM05zMWE0VXpCVTVuSGlHb1ZfTDdXQXQySFJuek11NDBVR3FTWHBWT3lVRHdkczNKeExtaEstLVM2MGdNV29fXzAwVjIxTEEyMUF5MnJ3LTVFc3lkaHA2WEM5MThBNmtZRVdTVm9qNDZkZWNYRzB2d003MG1iNG1fNnFJT0wweUpCWXRfWVByeW44VUNqY3BPQXZqUHdqMkJ2QTNfekRTajBUUU54SlRfUl9yX2hpNlFNZWFJcW01S1BLaU1BMEE?oc=5"
-        },
-        {
-          "jur": "Delhi",
-          "cat": "MSME & Scheme",
-          "authority": "Delhi Cabinet",
-          "ref": "",
-          "headline": "Delhi approves Industrial Policy 2026 for 10 sectors",
-          "what": "Delhi Cabinet ne Industrial Policy 2026 pass ki hai jisme 10 priority sectors ko incentive milega. Policy focus growth aur innovation par hai.",
-          "who": "Delhi ke industrial aur manufacturing businesses jin sectors ko scheme me include kiya gaya hai.",
-          "action": "Eligible units incentive aur policy detail check karke benefit lein.",
           "deadline": "",
           "source_name": "Prop News Time",
           "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnEtV19oWms3eHNyT19jdURVRVJfb2h0ZktidmluUUVqM0VJLVRuY213MmlhUHlnbEx5STRmRnVHd003am12VHFFVEVMc3VKTHhLUDBLYS14U0tVTl9DVXRpbmZZand4dXpwUHJ0dkdOQWMyYi04UmN4TktLdEk4QU0xemo3bXdDQjRiUE4zbFphNVNkbndEREtYVGpmWUluTFc3R3RUUEtNcHd6QnNQU1pWX2l2bkhqdTVzTXotbmRUWW9MZWdsRQ?oc=5"
