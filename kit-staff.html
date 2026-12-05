@@ -52,7 +52,7 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function call(body) { body.pin = PIN; return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
   function waText(r) {
-    return 'Namaste ' + r.n + ' ji,\n\nCGA mein aapke records aur kaam ko surakshit aur record par rakhne ke liye hum sabhi clients se standard Client Documentation (Engagement Letter, Authorised Persons Declaration, Portal Authority) le rahe hain. Ye online hai, lagbhag 10 minute lagenge, email OTP se sign hota hai:\n' + SITE + r.t + '\n\nKoi sawal ho to isi number par message kariye.\nTeam CGA - Canjain Global Advisors';
+    return 'Namaste ' + r.n + ' ji,\n\nCGA mein aapke records aur kaam ko surakshit aur record par rakhne ke liye hum sabhi clients se standard Client Documentation (Engagement Letter, Authorised Persons Declaration, Portal Authority) le rahe hain. Ye online hai, lagbhag 10 minute lagenge, WhatsApp / email OTP se sign hota hai:\n' + SITE + r.t + '\n\nKoi sawal ho to isi number par message kariye.\nTeam CGA - Canjain Global Advisors';
   }
   function load() {
     app.innerHTML = '<div class="card">Loading...</div>';
@@ -68,7 +68,7 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
     var S = [['', 'Total', ROWS.length], ['DRAFT', 'Abhi nahi bheja', count('DRAFT')], ['SENT', 'Bheja', count('SENT')], ['OPENED', 'Khola, sign baaki', count('OPENED')], ['SIGNED', 'Signed', count('SIGNED')], ['D3', 'DSC Deed baaki', count('D3')]];
     app.innerHTML = '<div class="stats" id="stats">' + S.map(function (s) { return '<div class="stat' + (F.st === s[0] ? ' on' : '') + '" data-st="' + s[0] + '"><b>' + s[2] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div>'
       + '<div class="card" style="margin-top:14px"><div class="filters"><input id="q" type="search" placeholder="Naam, client code ya mobile se dhoondhiye" value="' + esc(F.q) + '"><select id="sv"><option value="">Saari services</option><option>GST</option><option>ROC</option><option>TDS</option><option>Balance Sheet</option><option>Income Tax</option></select></div>'
-      + '<p class="muted" style="margin:10px 0 0">Pehle un clients ko bhejiye jinka DSC ya portal login CGA ke paas hai (GST / ROC / TDS wale). "WhatsApp" dabane par message aur link khul jayega; bhejte hi status "Bheja" ho jayega. Email wale clients ko form se bhejiye, unhe 3 reminder apne aap jayenge.</p></div>'
+      + '<p class="muted" style="margin:10px 0 0"><b>Sign karwaiye:</b> client phone par ho ya office mein aaye to us client ke saamne "Sign karwaiye" dabaiye, details bhariye, OTP client ke registered WhatsApp / email par jayega; client se OTP poochh kar sign kariye. Aapka naam signed copy mein "assisted by" ke roop mein aayega.</p><p class="muted" style="margin:6px 0 0">Pehle un clients ko bhejiye jinka DSC ya portal login CGA ke paas hai (GST / ROC / TDS wale). "WhatsApp" dabane par message aur link khul jayega; bhejte hi status "Bheja" ho jayega. Email wale clients ko form se bhejiye, unhe 3 reminder apne aap jayenge.</p></div>'
       + '<div class="card"><table><thead><tr><th>Client</th><th>Mobile</th><th>Services</th><th>Status</th><th></th></tr></thead><tbody id="tb"></tbody></table><div class="pager" id="pg"></div></div>';
     document.getElementById('sv').value = F.sv;
     document.getElementById('q').oninput = function () { F.q = this.value; F.page = 0; draw(); };
@@ -91,7 +91,7 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
     var part = list.slice(F.page * PER, F.page * PER + PER);
     document.getElementById('tb').innerHTML = part.map(function (r) {
       var stx = r.st === 'SIGNED' ? 'Signed ' + esc(r.sa) + (r.d3 === 'PENDING' ? '<br><span class="muted">DSC Deed baaki</span>' : '') : r.st === 'OPENED' ? 'Khola ' + esc(r.op) : r.st === 'SENT' ? 'Bheja ' + esc(r.se) : r.st === 'DRAFT' ? 'Abhi nahi bheja' : esc(r.st);
-      var acts = (r.st !== 'SIGNED' && r.st !== 'VOID' && r.m ? '<a class="btn w s" data-wa="' + esc(r.t) + '" href="https://wa.me/91' + esc(r.m) + '?text=' + encodeURIComponent(waText(r)) + '" target="_blank" rel="noopener">WhatsApp</a> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-cp="' + esc(r.t) + '">Link copy</button>' : '');
+      var acts = (r.st !== 'SIGNED' && r.st !== 'VOID' && r.m ? '<a class="btn w s" data-wa="' + esc(r.t) + '" href="https://wa.me/91' + esc(r.m) + '?text=' + encodeURIComponent(waText(r)) + '" target="_blank" rel="noopener">WhatsApp</a> ' : '') + (r.st !== 'SIGNED' && r.st !== 'VOID' && (r.m || r.e) ? '<button class="btn s" data-as="' + esc(r.t) + '" title="Client phone par ho to unke saath form bhar kar, unke OTP se sign karwaiye">Sign karwaiye</button> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-cp="' + esc(r.t) + '">Link copy</button>' : '');
       return '<tr><td><b>' + esc(r.n) + '</b><div class="muted">' + esc(r.c || r.k) + '</div></td><td>' + esc(r.m || '-') + (r.e ? '<div class="muted">email hai</div>' : '') + '</td><td class="muted">' + esc(r.s) + '</td><td><span class="st ' + esc(r.st) + '">' + esc(r.st) + '</span><div class="muted">' + stx + '</div></td><td class="a">' + acts + '</td></tr>';
     }).join('') || '<tr><td colspan="5" class="muted">Koi client nahi mila.</td></tr>';
     document.getElementById('pg').innerHTML = '<span class="muted">' + list.length + ' clients &middot; page ' + (F.page + 1) + ' / ' + pages + '</span>' + (F.page > 0 ? '<button class="btn o s" id="pv">Pichhla</button>' : '') + (F.page < pages - 1 ? '<button class="btn o s" id="nx">Agla</button>' : '');
@@ -104,6 +104,15 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
       var t = a.getAttribute('data-wa');
       var r = ROWS.find(function (x) { return x.t === t; });
       if (r && r.st === 'DRAFT') { r.st = 'SENT'; r.se = new Date().toISOString().slice(0, 10); call({ action: 'sent', token: t }).catch(function () {}); setTimeout(function () { shell(); draw(); }, 300); }
+      return;
+    }
+    var sg = ev.target.closest && ev.target.closest('[data-as]');
+    if (sg) {
+      var nm = ''; try { nm = sessionStorage.getItem('cga_kit_staff') || ''; } catch (x) {}
+      nm = (window.prompt('Aapka poora naam (signed copy mein "assisted by" likha jayega):', nm) || '').trim();
+      if (nm.length < 3) { return; }
+      try { sessionStorage.setItem('cga_kit_staff', nm); sessionStorage.setItem('cga_kit_pin', PIN); } catch (x) {}
+      location.href = '/client-kit.html?t=' + encodeURIComponent(sg.getAttribute('data-as')) + '&assist=1';
       return;
     }
     var c = ev.target.closest && ev.target.closest('[data-cp]');
