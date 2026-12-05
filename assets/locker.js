@@ -77,6 +77,9 @@
     '#cp-locker details.lk-fy>summary{cursor:pointer;list-style:none;padding:.75rem .95rem;font-weight:800;color:var(--cp-navy);display:flex;justify-content:space-between;align-items:center}',
     '#cp-locker details.lk-fy>summary::-webkit-details-marker{display:none}#cp-locker details.lk-fy>summary:after{content:"+";font-size:1.1rem}#cp-locker details.lk-fy[open]>summary:after{content:"-"}',
     '#cp-locker details.lk-fy .lk-fyb{padding:0 .8rem .4rem}',
+    '#cp-locker .lk-ap{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;margin-right:.35rem;background:#fff4e0;color:#8a5a00}#cp-locker .lk-ap.r{background:#fde8e8;color:#b3261e}',
+    '#cp-locker .lk-pend{border:2px solid #f1d29a;background:#fffaf0;border-radius:14px;padding:.8rem 1rem;margin:.9rem 0}',
+    '#cp-locker .lk-pend h3{color:#8a5a00}',
     '#cp-locker .lk-who{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;background:#eaf0ff;color:#2b4aa0;margin-right:.35rem}',
     '#cp-locker .lk-lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.7rem}',
     '#cp-locker .lk-lc{border:1px solid var(--cp-line);border-radius:12px;padding:.9rem;background:#fff}',
@@ -247,9 +250,11 @@
   function docRow(d, showWho) {
     var canDel = isTeam() || d.by_role === 'client';
     var who = showWho ? entName(d.client_email) : '';
+    var ap = d.approval === 'PENDING' ? '<span class="lk-ap">Admin approval baaki' + (d.by ? ' &middot; ' + esc(d.by) : '') + '</span>' : (d.approval === 'REJECTED' ? '<span class="lk-ap r">Reject hua - client ko nahi dikhega</span>' : '');
     return '<div class="lk-doc"><div class="lk-l"><span class="lk-ic">' + esc(ext(d.file_name)) + '</span><div style="min-width:0"><b>' + esc(d.title) + '</b>' +
-      '<div class="cp-meta">' + (who ? '<span class="lk-who">' + esc(who) + '</span>' : '') + '<span class="' + catCls(d.category) + '">' + esc(d.type || d.category || 'Document') + '</span>' + (d.fy ? esc(d.fy) + ' &middot; ' : '') + esc(d.date) + ' &middot; ' + kb(d.size) + (d.service ? ' &middot; ' + esc(d.service) : '') + '</div></div></div>' +
+      '<div class="cp-meta">' + ap + (who ? '<span class="lk-who">' + esc(who) + '</span>' : '') + '<span class="' + catCls(d.category) + '">' + esc(d.type || d.category || 'Document') + '</span>' + (d.fy ? esc(d.fy) + ' &middot; ' : '') + esc(d.date) + ' &middot; ' + kb(d.size) + (d.service ? ' &middot; ' + esc(d.service) : '') + '</div></div></div>' +
       '<div class="cp-row" style="margin:0"><button class="cp-btn s" data-dl="' + esc(d.doc_id) + '">Download</button>' +
+      (d.approval === 'PENDING' && S.docs.approver ? '<button class="cp-btn s" style="background:#17773f;border-color:#17773f" data-apv="' + esc(d.doc_id) + '">Approve</button><button class="cp-btn o s" data-rej="' + esc(d.doc_id) + '">Reject</button>' : '') +
       (isTeam() ? '<select class="lk-rt" data-rt="' + esc(d.doc_id) + '" title="Section / type badliye">' + typeOpts(false, d.type).replace('<option value="auto">Auto: file ke naam se pehchaan</option>', '') + '</select>' : '') + (canDel ? '<button class="cp-btn o s" data-rm="' + esc(d.doc_id) + '">Hataiye</button>' : '') + '</div></div>';
   }
   function credRow(c, clientView) {
@@ -275,13 +280,14 @@
       h += '<div><label class="cp-lbl">Kis service ke liye?</label><select class="cp-in" id="lk-eng"><option value="">General / permanent document</option>' + so + '</select></div>';
       h += '<div><label class="cp-lbl">Document kya hai?</label><select class="cp-in" id="lk-cat">' + typeOpts(true, S.preType || 'Other') + '</select></div>';
     } else {
-      h += '<div><label class="cp-lbl">Service (engagement)</label><select class="cp-in" id="lk-eng"><option value="">' + (isAll() || preEmail ? 'Service nahi - seedha client ko' : 'Service chuniye') + '</option>' + so + '</select></div>';
-      if (isAll() && !preEmail) { h += '<div><label class="cp-lbl">Client ka email</label><input class="cp-in" id="lk-ce" type="email"></div><div><label class="cp-lbl">Client ka naam</label><input class="cp-in" id="lk-cn"></div>'; }
+      h += '<div><label class="cp-lbl">Service (engagement)</label><select class="cp-in" id="lk-eng"><option value="">Service nahi - seedha client ko</option>' + so + '</select></div>';
+      if (!preEmail) { h += '<div><label class="cp-lbl">Client ka email</label><input class="cp-in" id="lk-ce" type="email"></div><div><label class="cp-lbl">Client ka naam</label><input class="cp-in" id="lk-cn"></div>'; }
       h += '<div><label class="cp-lbl">Document type / section</label><select class="cp-in" id="lk-cat">' + typeOpts(false, S.preType || '') + '</select></div>';
       h += '<div><label class="cp-lbl">Financial year</label><select class="cp-in" id="lk-fy">' + fyOpts() + '</select></div>';
     }
     h += '<div><label class="cp-lbl">Document ka naam (ek file ho to)</label><input class="cp-in" id="lk-t" maxlength="120" placeholder="' + (r === 'client' ? 'jaise PAN card, bank statement' : 'khaali chhodein to file ka naam') + '"></div>' +
       '<div><label class="cp-lbl">' + (r === 'client' ? 'File' : 'Files (ek saath kai chun sakte hain)') + ' &middot; PDF, photo, Word, Excel, ZIP; har file max 8 MB</label><input class="cp-in" id="lk-f" type="file"' + (r === 'client' ? '' : ' multiple') + ' accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip,.json,.xml"></div></div>' +
+      (r !== 'client' && !(S.docs && S.docs.approver) ? '<p class="lk-note" style="margin:.5rem 0 0">Aapke upload kiye documents <b>admin approval ke baad</b> hi client ko dikhenge. Tab tak aapko "Admin approval baaki" dikhega.</p>' : '') +
       '<div class="cp-row"><button class="cp-btn s" id="lk-go">Upload kariye</button><button class="cp-btn o s" id="lk-x">Band kariye</button></div><p class="cp-msg" id="lk-m"></p></div>';
     return h;
   }
@@ -332,9 +338,10 @@
   function teamHome() {
     var r = role(), L = (S.clients || []).filter(function (c) { return !/^(test|locker test)/i.test(String(c.name || '')) && String(c.email || '').indexOf('admin.cgaindia+') !== 0; });
     var h = '<div class="lk-h"><div><h2>Client Workspace</h2><div class="cp-meta">' + (isAll() ? 'Saare clients ke documents aur portal logins ek jagah.' : 'Aapko allot kiye gaye clients ke documents aur portal logins.') + '</div></div>' +
-      (isAll() ? '<div class="cp-row" style="margin:0"><button class="cp-btn o s" id="gp-open">Family / Business Groups</button><button class="cp-btn s" id="lk-open">Document upload kariye</button></div>' : '') + '</div>';
+      '<div class="cp-row" style="margin:0"><a class="cp-btn o s" href="/kit-staff.html" style="text-decoration:none">Client Documentation (MOU) links &amp; sign</a>' + (isAll() ? '<button class="cp-btn o s" id="gp-open">Family / Business Groups</button>' : '') + '<button class="cp-btn s" id="lk-open">Document upload kariye</button></div></div>';
     if (S.flash) { h += '<p class="cp-msg ' + S.flash[0] + '">' + esc(S.flash[1]) + '</p>'; }
     if (S.upOpen) { h += uploadForm(''); }
+    h += pendingBox();
     if (S.hubSum) {
       var sm = S.hubSum;
       h += '<div class="lk-sum"><div class="lk-sb"><b>' + sm.open_tickets.length + '</b><span>Sawaal - jawab baaki</span></div><div class="lk-sb"><b>' + sm.pending_docreqs + '</b><span>Documents client se pending</span></div><div class="lk-sb"><b>' + sm.renewals_due.length + '</b><span>Renewals 30 din mein</span></div></div>';
@@ -351,6 +358,19 @@
     }).join('') + '</div>';
     if (F.length > 200) { h += '<p class="cp-meta">Pehle 200 dikhaye. Search se dhoondhiye.</p>'; }
     return h;
+  }
+  function pendingBox() {
+    var P = (S.docs && S.docs.approver && S.docs.pending) || [];
+    if (!P.length) { return ''; }
+    var g = {}, order = [];
+    P.forEach(function (d) { var k = String(d.client_email || '').toLowerCase(); if (!g[k]) { g[k] = []; order.push(k); } g[k].push(d); });
+    var h = '<div class="lk-pend"><h3>Approval ke liye documents (' + P.length + ')</h3><div class="cp-meta" style="margin:.2rem 0 .6rem">Staff ne upload kiye hain. Aapke approve karne ke baad hi client ko dikhenge aur client ko email jayega.</div>';
+    order.forEach(function (k) {
+      var L = g[k], nm = L[0].client || k;
+      h += '<div class="cp-row" style="justify-content:space-between;margin:.6rem 0 .3rem"><b>' + esc(nm) + ' <span class="cp-meta">' + esc(k) + ' &middot; ' + L.length + ' document</span></b>' + (L.length > 1 ? '<button class="cp-btn s" style="background:#17773f;border-color:#17773f" data-apall="' + esc(L.map(function (d) { return d.doc_id; }).join(',')) + '">Sab ' + L.length + ' approve kariye</button>' : '') + '</div>';
+      h += L.map(function (d) { return docRow(d, false); }).join('');
+    });
+    return h + '</div>';
   }
   function clientHome() {
     var D = S.docs.docs || [], E = S.ents || [], CR = S.myCreds || [];
@@ -547,17 +567,17 @@
         if (role() !== 'client' && !base.eng_id) {
           if (S.sel) { base.client_email = S.sel; var cc = (S.clients || []).find(function (x) { return x.email === S.sel; }); base.client_name = cc ? cc.name : ''; }
           else { var ce = document.getElementById('lk-ce'); base.client_email = ce ? ce.value.trim().toLowerCase() : ''; var cn = document.getElementById('lk-cn'); base.client_name = cn ? cn.value.trim() : ''; }
-          if (!base.client_email && !isAll()) { say('lk-m', 'Pehle service chuniye.', 'e'); return; }
+          if (!base.client_email) { say('lk-m', 'Client ka email daaliye ya service chuniye.', 'e'); return; }
           if (!/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(base.client_email || '')) { say('lk-m', 'Client ka sahi email daaliye.', 'e'); return; }
         }
         var tIn = (document.getElementById('lk-t').value || '').trim();
-        var total = files.length, done = 0, fail = [], types = {};
+        var total = files.length, done = 0, fail = [], types = {}, pend = false;
         go.disabled = true;
         function next(i) {
           if (i >= total) {
             go.disabled = false;
             var tl = Object.keys(types).map(function (k) { return k + ' (' + types[k] + ')'; }).join(', ');
-            if (!fail.length) { S.upOpen = false; S.preType = ''; S.flash = ['k', (total > 1 ? total + ' documents upload ho gaye' : 'Document upload ho gaya') + (tl ? ': ' + tl : '') + (role() === 'client' ? '. CGA team ko alert chala gaya.' : '. Client ko ek email gaya.')]; if (S.upFor) { var q = S.upFor; S.upFor = null; call(HUB, { action: 'docreq_done', item_id: q.item_id }).then(function () { loadAll(); }); } else { loadAll(); } }
+            if (!fail.length) { S.upOpen = false; S.preType = ''; S.flash = ['k', (total > 1 ? total + ' documents upload ho gaye' : 'Document upload ho gaya') + (tl ? ': ' + tl : '') + (role() === 'client' ? '. CGA team ko alert chala gaya.' : (pend ? '. Admin approval ke baad client ko dikhenge (admin ko email gaya).' : '. Client ko ek email gaya.'))]; if (S.upFor) { var q = S.upFor; S.upFor = null; call(HUB, { action: 'docreq_done', item_id: q.item_id }).then(function () { loadAll(); }); } else { loadAll(); } }
             else { say('lk-m', done + ' upload hue, ' + fail.length + ' nahi hue: ' + fail.join('; '), 'e'); if (done) { loadAll(); } }
             return;
           }
@@ -571,7 +591,7 @@
             body.b64 = String(rd.result).split(',')[1] || '';
             body.notify = (i === total - 1); body.batch_total = total;
             call(DOCS, body).then(function (r) {
-              if (r && r.ok) { done++; if (r.type) { types[r.type] = (types[r.type] || 0) + 1; } }
+              if (r && r.ok) { done++; if (r.pending) { pend = true; } if (r.type) { types[r.type] = (types[r.type] || 0) + 1; } }
               else { fail.push(f.name + ': ' + ((r && r.error) || 'nahi hua')); }
               next(i + 1);
             }).catch(function () { fail.push(f.name + ': network error'); next(i + 1); });
@@ -601,6 +621,13 @@
         }).catch(function () { b.disabled = false; b.textContent = t; });
       };
     });
+    function apCall(ids, act, btn, reason) {
+      if (btn) { btn.disabled = true; }
+      call(DOCS, { action: act, doc_ids: ids, reason: reason || '' }).then(function (r) { S.flash = r && r.ok ? ['k', r.msg] : ['e', (r && r.error) || 'Nahi hua.']; loadAll(); }).catch(function () { if (btn) { btn.disabled = false; } });
+    }
+    each(box, '[data-apv]', function (b) { b.onclick = function () { apCall([b.getAttribute('data-apv')], 'approve', b); }; });
+    each(box, '[data-apall]', function (b) { b.onclick = function () { apCall(b.getAttribute('data-apall').split(','), 'approve', b); }; });
+    each(box, '[data-rej]', function (b) { b.onclick = function () { var why = window.prompt('Reject ka kaaran (upload karne wale staff ko email jayega):', ''); if (why === null) { return; } apCall([b.getAttribute('data-rej')], 'reject', b, why); }; });
     each(box, '[data-rm]', function (b) {
       b.onclick = function () {
         if (!confirm('Ye document locker se hata dein?')) { return; }
