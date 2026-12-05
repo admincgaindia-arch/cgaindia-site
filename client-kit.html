@@ -650,7 +650,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
   var API = 'https://cga.app.n8n.cloud/webhook/cga-kit';
   var app = document.getElementById('kit-app');
   var t = '';
-  try { t = new URLSearchParams(location.search).get('t') || ''; } catch (x) {}
+  var AS = null;
+  try { var qp = new URLSearchParams(location.search); t = qp.get('t') || ''; if (qp.get('assist') === '1') { var ap = sessionStorage.getItem('cga_kit_pin') || '', an = sessionStorage.getItem('cga_kit_staff') || ''; if (ap && an) { AS = { pin: ap, staff: an }; } } } catch (x) {}
   var D = null, SEL = {};
   var STATES = ['Haryana', 'Delhi', 'Uttar Pradesh', 'Punjab', 'Rajasthan', 'Himachal Pradesh', 'Uttarakhand', 'Chandigarh', 'Jammu and Kashmir', 'Madhya Pradesh', 'Gujarat', 'Maharashtra', 'Bihar', 'Jharkhand', 'West Bengal', 'Odisha', 'Assam', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Telangana', 'Andhra Pradesh', 'Goa', 'Chhattisgarh', 'Other'];
   var PORT = [['GST', 'GST'], ['IT', 'Income Tax'], ['TDS', 'TRACES (TDS)'], ['MCA', 'MCA'], ['EPF', 'EPFO / ESIC']];
@@ -659,6 +660,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
   function $(id) { return document.getElementById(id); }
   function call(body) {
     body.t = t;
+    if (AS) { body.assist = true; body.pin = AS.pin; body.staff_name = AS.staff; }
     return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
   }
   function kind(c) { c = String(c || '').toLowerCase(); return /llp/.test(c) ? 'llp' : /company/.test(c) ? 'co' : /partner/.test(c) ? 'firm' : /trust/.test(c) ? 'trust' : /society/.test(c) ? 'soc' : /huf/.test(c) ? 'huf' : /propriet/.test(c) ? 'prop' : 'ind'; }
@@ -744,11 +746,11 @@ fbq('init','1350244116690583');fbq('track','PageView');
       + PORT.map(function (p) { var r = reg[p[0]] || {}, l = lg[p[0]] || {}; return '<tr data-p="' + p[0] + '"><td><b>' + p[1] + '</b></td><td data-l="Registered mobile"><input type="tel" data-g="m" maxlength="15" value="' + esc(r.m) + '"></td><td data-l="Registered email"><input type="email" data-g="e" maxlength="80" value="' + esc(r.e) + '"></td><td data-l="Kiske naam par"><input type="text" data-g="o" maxlength="60" value="' + esc(r.o) + '"></td><td data-l="Login / User ID"><input type="text" data-g="id" maxlength="40" value="' + esc(l.id) + '"></td><td data-l="OTP kiske paas"><input type="text" data-g="otp" maxlength="60" value="' + esc(l.otp) + '"></td></tr>'; }).join('')
       + '</tbody></table><label for="koth">CGA ke alawa kaun-kaun in logins ko use karta hai? (koi nahi to khaali chhodiye)</label><input type="text" id="koth" maxlength="200" value="' + esc(s.others && s.others !== 'None' ? s.others : '') + '"></div>'
       + '<div class="kc"><h2><span class="kstep">5</span>Documents padhiye</h2><p class="sub">Aapki bhari hui details ke saath documents yahan dikhenge. Details badalne ke baad "Refresh" dabaiye.</p><button class="kb o s" type="button" id="kprev">Refresh preview</button><iframe class="kfr" id="kfr" title="Documents" style="margin-top:.8rem"></iframe></div>'
-      + '<div class="kc"><h2><span class="kstep">6</span>Sign kariye (Email OTP)</h2><div class="g2"><div><label for="ksn">Sign karne wale ka poora naam</label><input type="text" id="ksn" maxlength="80" value="' + esc(s.signer || (k === 'ind' ? d.name : ((owners[0] && owners[0].name) || ''))) + '"></div><div><label for="ksd">Designation</label><input type="text" id="ksd" maxlength="40" placeholder="Director / Partner / Proprietor / Self" value="' + esc(s.signer_desig || (k === 'ind' ? 'Self' : k === 'prop' ? 'Proprietor' : k === 'huf' ? 'Karta' : '')) + '"></div></div>'
-      + (d.needs_email ? '<label for="kem">Aapka email (OTP aur signed copy isi par aayegi)</label><input type="email" id="kem" maxlength="120" style="max-width:420px">' : '')
+      + '<div class="kc"><h2><span class="kstep">6</span>Sign kariye (OTP)</h2>' + (AS ? '<p class="sub" style="background:#fff4e0;border-left:4px solid #c98a00;padding:.6rem .8rem;border-radius:6px">Staff-assisted signing: <b>' + esc(AS.staff) + '</b>. OTP client ke registered WhatsApp / email par jayega. Client se phone par OTP poochh kar neeche likhiye. Ye record signed copy mein darj hoga. <a href="/kit-staff.html">Tracker par wapas</a></p>' : '') + '<div class="g2"><div><label for="ksn">Sign karne wale ka poora naam</label><input type="text" id="ksn" maxlength="80" value="' + esc(s.signer || (k === 'ind' ? d.name : ((owners[0] && owners[0].name) || ''))) + '"></div><div><label for="ksd">Designation</label><input type="text" id="ksd" maxlength="40" placeholder="Director / Partner / Proprietor / Self" value="' + esc(s.signer_desig || (k === 'ind' ? 'Self' : k === 'prop' ? 'Proprietor' : k === 'huf' ? 'Karta' : '')) + '"></div></div>'
+      + '<div id="kemw"' + (d.needs_email && !AS ? '' : ' style="display:none"') + '><label for="kem">Aapka email (OTP aur signed copy isi par aayegi)</label><input type="email" id="kem" maxlength="120" style="max-width:420px"></div>'
       + '<label style="font-weight:400;display:flex;gap:.5rem;align-items:flex-start;max-width:720px;margin-top:.8rem"><input type="checkbox" id="kag" style="margin-top:.3rem"> Maine upar ke sabhi documents padh liye hain. Main inhe client ki taraf se sweekar karta / karti hoon, aur confirm karta / karti hoon ki di gayi jaankari sahi hai. Ye electronic acceptance Information Technology Act, 2000 ke under valid hai.</label>'
-      + '<div style="margin-top:.8rem"><button class="kb o" type="button" id="kotp">OTP bhejiye' + (d.email_masked ? ' (' + esc(d.email_masked) + ')' : '') + '</button></div>'
-      + '<div id="kotpb" style="display:none"><label for="kcode">Email par aaya 6-digit OTP</label><input type="text" id="kcode" inputmode="numeric" maxlength="6" style="max-width:200px;letter-spacing:.3em"><div style="margin-top:.7rem"><button class="kb" type="button" id="ksign">Accept &amp; Sign</button></div></div>'
+      + '<div style="margin-top:.8rem"><button class="kb o" type="button" id="kotp">OTP bhejiye' + ((d.mobile_masked || d.email_masked) ? ' (' + esc([d.mobile_masked ? 'WhatsApp ' + d.mobile_masked : '', d.email_masked].filter(Boolean).join(' / ')) + ')' : '') + '</button></div>'
+      + '<div id="kotpb" style="display:none"><label for="kcode">' + (AS ? 'Client ke WhatsApp / email par aaya 6-digit OTP (client se poochh kar likhiye)' : 'WhatsApp / email par aaya 6-digit OTP') + '</label><input type="text" id="kcode" inputmode="numeric" maxlength="6" style="max-width:200px;letter-spacing:.3em"><div style="margin-top:.7rem"><button class="kb" type="button" id="ksign">Accept &amp; Sign</button></div></div>'
       + '<p class="kmsg" id="kmsg"></p></div>'
       + '<p style="font-size:.85rem;color:var(--slate)">Koi sawal? <a href="https://wa.me/918860084000?text=' + encodeURIComponent('Client Documentation ' + d.kit_id) + '" target="_blank" rel="noopener">WhatsApp kariye</a> ya <a href="mailto:admin@cgaindia.com">admin@cgaindia.com</a> par likhiye.</p>';
     app.innerHTML = h;
@@ -834,11 +836,11 @@ fbq('init','1350244116690583');fbq('track','PageView');
     $('kotp').onclick = function () {
       var b = $('kotp'); b.disabled = true; msg('OTP bheja ja raha hai...', true);
       var body = { action: 'otp' };
-      if ($('kem')) { body.email = $('kem').value.trim(); }
+      if ($('kem') && $('kemw').style.display !== 'none') { body.email = $('kem').value.trim(); }
       call(body).then(function (r) {
         b.disabled = false;
         if (r && r.ok) { msg('OTP ' + r.sent_to + ' par bheja gaya. 10 minute tak valid hai.', true); $('kotpb').style.display = ''; }
-        else { msg((r && r.error) || 'OTP nahi bheja ja saka.'); }
+        else { if (r && r.need_email && !AS) { $('kemw').style.display = ''; $('kem').focus(); } msg((r && r.error) || 'OTP nahi bheja ja saka.'); }
       }).catch(function () { b.disabled = false; msg('Network problem. Dobara koshish kariye.'); });
     };
     $('ksign').onclick = function () {
@@ -846,7 +848,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
       if (fd.signer.length < 3) { msg('Kripya sign karne wale ka poora naam likhiye.'); $('ksn').focus(); return; }
       if (!fd.signer_desig) { msg('Kripya designation likhiye (jaise Proprietor / Director / Partner).'); $('ksd').focus(); return; }
       if (!$('kag').checked) { msg('Kripya sehmati ka box tick kariye.'); return; }
-      if (!/^[0-9]{6}$/.test($('kcode').value.replace(/[^0-9]/g, ''))) { msg('Email par aaya 6-digit OTP likhiye. OTP nahi aaya to "OTP bhejiye" dabaiye.'); $('kcode').focus(); return; }
+      if (!/^[0-9]{6}$/.test($('kcode').value.replace(/[^0-9]/g, ''))) { msg('WhatsApp / email par aaya 6-digit OTP likhiye. OTP nahi aaya to "OTP bhejiye" dabaiye.'); $('kcode').focus(); return; }
       var b = $('ksign'); b.disabled = true; msg('Sign ho raha hai...', true);
       call({ action: 'sign', fd: fd, name: fd.signer, desig: fd.signer_desig, agree: true, otp: $('kcode').value.replace(/[^0-9]/g, '') }).then(function (r) {
         b.disabled = false;
@@ -857,7 +859,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
   }
 
   if (t.length < 20) { fail('Ye link adhoora hai. Email ya WhatsApp par aaya poora link kholiye.'); return; }
-  call({ action: 'get' }).then(function (d) {
+  call(AS ? { action: 'get', staff: true } : { action: 'get' }).then(function (d) {
     if (!d || !d.ok) { fail(d && d.error); return; }
     D = d;
     if (d.signed) { renderSigned(d); } else { renderForm(d); }
