@@ -338,7 +338,7 @@ function renderKit(k, fd, acc) {
       + '<div class="sg">' + e(acc.name) + '</div>'
       + '<div class="ln"><b>' + e(acc.name) + '</b><br>' + e(acc.desig || 'Authorised Signatory') + '</div>'
       + '<div>Place: ' + e(place || '-') + ' &nbsp; Date: ' + e(dated) + '</div>'
-      + '<div class="au">Executed electronically. Authenticated by one-time password sent to ' + e(acc.email || k.email) + ' on ' + e(istTxt(acc.at)) + ' from IP address ' + e(acc.ip) + '. Ref. ' + ref + '. Electronic record under Sections 4, 5 and 10A of the Information Technology Act, 2000.</div></div>';
+      + '<div class="au">Executed electronically. Authenticated by one-time password sent to the client\'s registered ' + e(acc.via || ('email ' + (acc.email || k.email))) + ' and verified on ' + e(istTxt(acc.at)) + ' from IP address ' + e(acc.ip) + (acc.assist ? ' (device of the assisting CGA staff member)' : '') + '.' + (acc.assist ? ' Signing completed with the assistance of CGA staff member ' + e(acc.assist) + ' at the request of the client; the one-time password was received by the client on the said registered channel and communicated by the client.' : '') + ' Ref. ' + ref + '. Electronic record under Sections 4, 5 and 10A of the Information Technology Act, 2000.</div></div>';
   }
   function cgaSign() {
     return cgaCgaStamp(dated, ref, e);
@@ -676,9 +676,16 @@ function cleanFd(x) {
 const signed = row.status === 'SIGNED';
 const saved = js(row.form_data, null);
 const action = String(b.action || 'get');
+const pinOk = !!(cfg && cfg.staffPin) && String(b.pin || '') === String(cfg.staffPin);
+const assist = (b.assist === true && pinOk) ? clean(b.staff_name, 60) : '';
+if (b.assist === true && assist.length < 2) { return out({ ok: false, error: 'Staff PIN ya staff ka naam sahi nahi hai. Tracker page se dobara kholiye.' }); }
+const waOn = !!(cfg && cfg.waOtp);
+function mob10(m) { const d = String(m || '').replace(/\D/g, ''); const x = d.length > 10 ? d.slice(-10) : d; return /^[6-9][0-9]{9}$/.test(x) ? x : ''; }
+function maskM(m) { return m ? m.slice(0, 2) + '******' + m.slice(-2) : ''; }
+const MOB = mob10(row.mobile);
 function view(fd, acc) {
   const r = renderKit(row, fd || {}, acc || null);
-  return { ok: true, kit_id: row.kit_id, status: row.status, name: row.name, entity_type: row.entity_type, pan: row.pan, email: row.email, mobile: row.mobile, email_masked: row.email ? mask(row.email) : '', needs_email: !/@/.test(row.email || ''), fy: row.fy, portals: js(row.portals, []), dsc_holders: js(row.dsc_holders, []), has6: r.has6, signed: signed, signer_name: row.signer_name || '', signed_at: row.signed_at ? istTxt(row.signed_at) : '', doc3_status: row.doc3_status || '', html: r.html, print: signed ? r.print : '', saved: saved };
+  return { ok: true, kit_id: row.kit_id, status: row.status, name: row.name, entity_type: row.entity_type, pan: row.pan, email: row.email, mobile: row.mobile, email_masked: row.email ? mask(row.email) : '', needs_email: !/@/.test(row.email || '') && !(waOn && MOB), mobile_masked: (waOn && MOB) ? '+91 ' + maskM(MOB) : '', assist: assist, fy: row.fy, portals: js(row.portals, []), dsc_holders: js(row.dsc_holders, []), has6: r.has6, signed: signed, signer_name: row.signer_name || '', signed_at: row.signed_at ? istTxt(row.signed_at) : '', doc3_status: row.doc3_status || '', html: r.html, print: signed ? r.print : '', saved: saved };
 }
 if (action === 'get') {
   if (signed) { return out(Object.assign(view(saved, { name: row.signer_name, desig: (saved && saved.signer_desig) || '', at: row.signed_at, ip: row.signed_ip, place: (saved && saved.place) || '' }), { html: row.signed_html || '' })); }
@@ -693,11 +700,16 @@ if (action === 'preview') {
 if (action === 'otp') {
   if (signed) { return out({ ok: false, error: 'Ye documents pehle hi sign ho chuke hain.' }); }
   if (row.status === 'HOLD') { return out({ ok: false, error: 'Ye link abhi CGA team ke review mein hai. Team ke approve karne ke baad sign ho sakega.' }); }
-  let em = String(row.email || '').trim();
-  if (!/@/.test(em)) { em = clean(b.email, 120).toLowerCase(); if (!/^[^@ ]+@[^@ ]+[.][a-z]{2,}$/.test(em)) { return out({ ok: false, need_email: true, error: 'Kripya apna sahi email address likhiye. OTP aur signed copy isi par aayegi.' }); } }
+  let em = String(row.email || '').trim().toLowerCase();
+  if (!/@/.test(em)) { em = ''; if (!assist) { const te = clean(b.email, 120).toLowerCase(); if (/^[^@ ]+@[^@ ]+[.][a-z]{2,}$/.test(te)) { em = te; } } }
+  const waTo = (waOn && MOB && b.no_wa !== true) ? '91' + MOB : '';
+  if (!em && !waTo) {
+    if (assist) { return out({ ok: false, error: 'Is client ka registered mobile ya email record mein nahi hai. Pehle CGA record update karwaiye, phir OTP bhejiye.' }); }
+    return out({ ok: false, need_email: true, error: 'Kripya apna sahi email address likhiye. OTP aur signed copy isi par aayegi.' });
+  }
   const otp = String(Math.floor(100000 + Math.random() * 900000));
   const html = '<div style="font-family:Arial,sans-serif;font-size:15px">Namaste ' + e(row.name) + ',<br><br>CGA Client Documentation (Ref ' + e(row.kit_id) + ') sign karne ke liye aapka OTP hai:<br><br><b style="font-size:26px;letter-spacing:4px">' + otp + '</b><br><br>Ye OTP 10 minute tak valid hai. Ise kisi ke saath share na kariye.<br><br>Team CGA</div>';
-  return out({ ok: true, sent_to: mask(em) }, 'otp', { otp: otp, otp_exp: Date.now() + 10 * 60000, token: row.token, email: em, mail_html: html, mail_subject: 'Your CGA signing OTP: ' + otp });
+  return out({ ok: true, sent_to: [waTo ? 'WhatsApp +91 ' + maskM(MOB) : '', em ? mask(em) : ''].filter(Boolean).join(' aur ') }, 'otp', { otp: otp, otp_exp: Date.now() + 10 * 60000, token: row.token, email: em, otp_email: em, wa_to: waTo, assisted_by: assist, mail_html: html, mail_subject: 'Your CGA signing OTP: ' + otp });
 }
 if (action === 'sign') {
   if (signed) { return out({ ok: false, error: 'Ye documents pehle hi sign ho chuke hain.' }); }
@@ -717,7 +729,8 @@ if (action === 'sign') {
   fd.signer_desig = desig;
   const at = new Date().toISOString();
   const ip = String(h['x-forwarded-for'] || h['x-real-ip'] || '').split(',')[0].trim() || 'unknown';
-  const acc = { name: name, desig: desig, at: at, ip: ip, place: fd.place, email: row.email };
+  const asBy = assist || String(row.assisted_by || '');
+  const acc = { name: name, desig: desig, at: at, ip: ip, place: fd.place, email: row.email, via: String(row.otp_via || ''), assist: asBy };
   const r = renderKit(row, fd, acc);
   const needPrint = !!r.print;
   const v = Object.assign(view(fd, acc), { status: 'SIGNED', signed: true, signer_name: name, signed_at: istTxt(at), html: r.html, print: r.print, doc3_status: needPrint ? 'PENDING' : 'NA', saved: fd });
@@ -726,7 +739,7 @@ if (action === 'sign') {
   const cHtml = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6">Namaste ' + e(row.name) + ',<br><br>Aapki CGA Client Documentation (Ref ' + e(row.kit_id) + ') e-sign ho gayi hai. Signed copy (PDF) attached hai.<br><br>' +
     (needPrint ? '<b>Ek kaam baaki hai:</b> ' + (r.holders.length ? 'DSC holder(s) <b>' + e(r.holders.join(', ')) + '</b> ke liye DSC ki Deed of Authorisation and Indemnity stamp paper par sign aur notarise karwa kar ' : '') + (fd.owners.length > 1 ? (r.holders.length ? 'aur ' : '') + 'Declaration ka counterpart signature page sab directors / partners se sign karwa kar ' : '') + 'CGA office mein jama karwaiye. Pre-filled print copy yahan se nikaliye: <a href="' + kitUrl + '">Print pages kholiye</a><br><br>' : '') +
     'Kisi bhi sawal ke liye: 88600-84000<br><br>Team CGA</div>';
-  const tHtml = '<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.6"><b>CGA Client Documentation SIGNED</b><br><br>' + e(row.kit_id) + '<br>Client: ' + e(row.name) + ' (' + e(row.mobile) + ')<br>Signed by: ' + e(name) + ', ' + e(desig) + ' / IP ' + e(ip) + '<br>Owners: ' + e(fd.owners.map(function (o) { return o.name; }).join(', ')) + '<br>Authorised: ' + e(fd.auth.map(function (a) { return a.name + ' ' + (a.mobile || '') + ' ' + (a.email || ''); }).join('; ')) + '<br><br>' +
+  const tHtml = '<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.6"><b>CGA Client Documentation SIGNED</b><br><br>' + e(row.kit_id) + '<br>Client: ' + e(row.name) + ' (' + e(row.mobile) + ')<br>Signed by: ' + e(name) + ', ' + e(desig) + ' / IP ' + e(ip) + '<br>OTP verified on: ' + e(row.otp_via || row.email || '-') + (asBy ? '<br><b>Assisted signing</b> by CGA staff: ' + e(asBy) + ' (client ne OTP bataya)' : '') + '<br>Owners: ' + e(fd.owners.map(function (o) { return o.name; }).join(', ')) + '<br>Authorised: ' + e(fd.auth.map(function (a) { return a.name + ' ' + (a.mobile || '') + ' ' + (a.email || ''); }).join('; ')) + '<br><br>' +
     (needPrint ? '<b>Physical pending:</b> ' + (r.holders.length ? 'DSC Deed (stamp paper + notary) for ' + e(r.holders.join(', ')) + '. ' : '') + (fd.owners.length > 1 ? 'Declaration counterpart signed by all owners.' : '') + '<br>Jab originals office mein aa jayen: <a href="' + actBase + '&a=doc3" style="display:inline-block;background:#0a7d3c;color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none">Print pack received</a><br><br><b>Rule:</b> DSC Deed aane se pehle DSC custody mein na lein.<br><br>' : 'Koi physical document baaki nahi.<br><br>') +
     'Signed PDF attached. Scan + file in client folder same day.</div>';
   return out(v, 'sign', { token: row.token, signer_name: name, signed_at: at, signed_ip: ip, form_data: JSON.stringify(fd), signed_html: r.html, doc3_status: needPrint ? 'PENDING' : 'NA', email: row.email, client_html: cHtml, team_html: tHtml, client_subject: 'Signed: CGA Client Documentation ' + row.kit_id, team_subject: '[CGA Kit] SIGNED: ' + row.kit_id + ' - ' + row.name + (needPrint ? ' (print pack pending)' : ''), file_name: row.kit_id + '-CGA-Client-Documentation.pdf' });
