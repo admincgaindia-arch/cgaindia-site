@@ -3,7 +3,7 @@
   'use strict';
   var API = 'https://cga.app.n8n.cloud/webhook/cga-attendance';
   var S = null; try { S = JSON.parse(localStorage.getItem('cga_portal_session') || 'null'); } catch (e) { S = null; }
-  if (!S || !S.token || ['staff', 'senior', 'admin'].indexOf(String(S.role || '').toLowerCase()) < 0) { return; }
+  if (!S || !S.token || S.viewas || ['staff', 'senior', 'admin'].indexOf(String(S.role || '').toLowerCase()) < 0) { return; }
   var isAll = ['senior', 'admin'].indexOf(String(S.role).toLowerCase()) >= 0;
   var ST = null, TD = null, mode = 'office', busy = false, msgTxt = '', msgBad = false;
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
