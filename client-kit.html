@@ -651,7 +651,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
   var app = document.getElementById('kit-app');
   var t = '';
   var AS = null;
-  try { var qp = new URLSearchParams(location.search); t = qp.get('t') || ''; if (qp.get('assist') === '1') { var ap = sessionStorage.getItem('cga_kit_pin') || '', an = sessionStorage.getItem('cga_kit_staff') || ''; if (ap && an) { AS = { pin: ap, staff: an }; } } } catch (x) {}
+  try { var qp = new URLSearchParams(location.search); t = qp.get('t') || ''; if (qp.get('assist') === '1') { var ss = JSON.parse(localStorage.getItem('cga_portal_session') || 'null'); if (ss && ss.token && ['staff', 'senior', 'admin'].indexOf(String(ss.role || '').toLowerCase()) >= 0) { AS = { tok: ss.token, staff: ss.name || ss.email || 'CGA staff' }; } } } catch (x) {}
   var D = null, SEL = {};
   var STATES = ['Haryana', 'Delhi', 'Uttar Pradesh', 'Punjab', 'Rajasthan', 'Himachal Pradesh', 'Uttarakhand', 'Chandigarh', 'Jammu and Kashmir', 'Madhya Pradesh', 'Gujarat', 'Maharashtra', 'Bihar', 'Jharkhand', 'West Bengal', 'Odisha', 'Assam', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Telangana', 'Andhra Pradesh', 'Goa', 'Chhattisgarh', 'Other'];
   var PORT = [['GST', 'GST'], ['IT', 'Income Tax'], ['TDS', 'TRACES (TDS)'], ['MCA', 'MCA'], ['EPF', 'EPFO / ESIC']];
@@ -660,7 +660,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
   function $(id) { return document.getElementById(id); }
   function call(body) {
     body.t = t;
-    if (AS) { body.assist = true; body.pin = AS.pin; body.staff_name = AS.staff; }
+    if (AS) { body.assist = true; body.staff_token = AS.tok; }
     return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
   }
   function kind(c) { c = String(c || '').toLowerCase(); return /llp/.test(c) ? 'llp' : /company/.test(c) ? 'co' : /partner/.test(c) ? 'firm' : /trust/.test(c) ? 'trust' : /society/.test(c) ? 'soc' : /huf/.test(c) ? 'huf' : /propriet/.test(c) ? 'prop' : 'ind'; }
