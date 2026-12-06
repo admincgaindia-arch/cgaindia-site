@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-05T02:31:14.968Z",
+  "last_updated": "2026-12-06T02:31:16.039Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "jur": "Tamil Nadu",
+          "cat": "GST",
+          "authority": "Tamil Nadu GST Department",
+          "ref": "",
+          "headline": "No GST dues? Cancel registration online, TN",
+          "what": "Ab Tamil Nadu mein jinke GST dues pending nahi hain, woh apna registration online cancel kar sakte hain. Online process introduce kiya gaya hai.",
+          "who": "Tamil Nadu ke businesses jinke upar koi GST dues nahi hain.",
+          "action": "Portal par login karke GST registration online cancel karein.",
+          "deadline": "",
+          "source_name": "DT Next",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkpGendLTmxQSWRlelFtODd3aUgwTkd6NW44LTZTdEdSOGZzY1pVRk1xcWxSb3pIYUpGeDh1cTRtT1FUUTNET2hOVm9KelBTeEpvSnpqM0dwbndGLVhOVWl5S3JpdUZ0dHhRWGR1cUZkYW11ZmN6TUFXX3pDN2dBVlZHNm1SUWRPM1k0UDBaMTlpcS1FaGhkUlhZM2lxZUFyU3lETDJoTlE5dmxD0gG6AUFVX3lxTE9ZT0NjRjlJeG9aY2UwSUo5VUZneDZRZ1VsS2ItM2FxRV9DYTQwMTZ0VmtlT1JLeGRKYkJ5N0xaU0xpM2taQWgtSnFKbnJLS0R4aU9sVVpuNHppNzZZUzZyTDZWR3NhZUpKWE55Y3RQbzVqSV85THlGQ29OQjRXTjdDU05qb2dUaVBpbXQydDliWlV0eGl2S1dUZ09iWE4zM0lwaUo2U1NSZHcyOTROQUs2Nmx5UWJ1Q09yZw?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "106/2026-Customs",
+          "headline": "Special Warehouse Regulations amended from 1 Jan 2027",
+          "what": "CBIC ne Special Warehouse Regulations, 2020 mein amendment ki hai. Licensing aur documentation rules revise kiye gaye hain. Ye effect mein aayega 1 January 2027 se.",
+          "who": "Warehousing and customs manufacturing units under Special Warehouse Regulations.",
+          "action": "1 January 2027 ke baad warehouse licensing aur documentation naye rules ke according karein.",
+          "deadline": "01 Jan 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cbic-amends-special-warehouse-manufacturing-regulations-vide-notification-106-2026-customs.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Liquor sale margins may shift to percentage system in Delhi",
+          "what": "Delhi ki nayi excise policy mein liquor sale pe fixed margins ko percentage-based margin system se replace karne ka proposal hai.",
+          "who": "Delhi ke liquor wholesalers, retailers aur trade license holders.",
+          "action": "Agar nayi policy lagu hoti hai toh nayi percentage-based margin system ki terms samjhein aur apply hone par relevant compliance karein.",
+          "deadline": "",
+          "source_name": "ET BrandEquity",
+          "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSEU4YUZJRWFDNjlpa3BLRE9GN3BVaExuQ1FyMkl6OXJrQ1lZdFRFb2FtTjZudTJraUlpTVpqempWdnF6VGZxM0gxRzkxRHZQZHhSTUR3cllNMmY5cndGRTRGcUs2eVUzaGZrTDlsTElHcTBLV1p5V0UyRUJwb2ExaU1EWHFNQUUyX003cFNhakNJNFV3Wk44WkVHOHhubGl5eklHQjFXeU1oNnJOQllvYjhtZWwwSDNobWlHTUk5Y2V3NHRvVldIbVVOb1A2M0RNQ0FlOEZCVWVRVlVtbVB3REVWWG9JMkhIS0Uyd3dBYWMxZks4MEJwMnd3RFFuZXExaWlmRTBlZnh4UdIBjwJBVV95cUxQVTBJWU5MTFl4R19md3djbjk5NjI3aUFvMlJwSVdWYUZ0ckJpZzJPaHRpQWROZnlRSkFvWGs1Q1ZKaXcwQkxJb09vVTNiV3dhbE02LXJNRExaRjhyb2R1a1pBUWhqS3Q0M2VBQmhGTE1qckszY0VZT1lZTWZuTmx2OWJneGxEOWg1cEJjQ0d4OEtSQzc0TDAwZk1hQWxZb0wzU3NJdWEyOWF5V3R0MG9tQW5xcDNXUy1sUjN3NFNfZjZCTGRCWGJPSmN2c1Q2Qk91UWJpdFVvZ2dpSHgwbjh5WXVrQ0dqeE9aVWphREh3UlVEcnJyMnVscTVIU0gxS3Q2R0QxOFU0aFZBY2VXTm5B?oc=5"
+        },
+        {
+          "jur": "Jammu and Kashmir",
+          "cat": "Labour",
+          "authority": "J&K Government",
+          "ref": "",
+          "headline": "Hazardous industries: New workplace safety rules in J&K",
+          "what": "J&K Govt ne hazardous industries aur women workers ke liye naye workplace safety rules notify kiye hain. Inmein specific safety norms shamil hain.",
+          "who": "Hazardous industry employers aur women employees in Jammu & Kashmir.",
+          "action": "Naye workplace safety standards ko implement karein aur compliance documents prepare rakhein.",
+          "deadline": "",
+          "source_name": "Kashmir News Observer",
+          "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEtSbzNWVHRBMlRKOFFSQmQwN3lFYi1NcV9TcURwVy1vM1RUZ09IalpRUnk5UHM4ak5rRkt1T1BmV2JCZkxsNEl5Q2lqTE5kdU1jNHdjZG1aTjByQXM0b0NWZmR4TV8zRjVPRl80TFhEejY0bUhpR3Eyeld5bW9MZ1lIenVRSUhFZ3U5d2F3Wk50SFVOYWk2UkhJMUhqenNORkJ3dVJPM1VMamE3TzNILU1tMWZ4WGtiQkdCeVUzNmdUcEZPZGp2RkpZMTNXT2ZxSThjbXQ2aw?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "Labour",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi notifies wage rules, working week capped at 48 hrs",
+          "what": "Delhi Govt ne nayi wage rules notify kiye hain. Iske tahat weekly working hour ab 48 ghante se zyada nahi ho sakte.",
+          "who": "Delhi ke employers aur employees across formal sector.",
+          "action": "Company ki HR policies ko nayi wage aur working hour rules ke mutabiq update karein.",
+          "deadline": "",
+          "source_name": "The Tribune",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRQ?oc=5"
+        },
+        {
+          "jur": "Maharashtra",
+          "cat": "Labour",
+          "authority": "Government of Maharashtra",
+          "ref": "",
+          "headline": "Maharashtra: Gratuity for fixed-term staff after 1 year service",
+          "what": "Maharashtra Govt ne nayi rules notify ki hai jisse fixed-term employees ab sirf 1 saal kaam karke gratuity ke liye eligible ho jayenge.",
+          "who": "Maharashtra ke fixed-term contract par working employees aur unke employers.",
+          "action": "HR/Payroll teams apne records aur gratuity eligibility rules update karein.",
+          "deadline": "",
+          "source_name": "Free Press Journal",
+          "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWhMNzB5M0F6YWdUV2xibkZ2alByWnl1OTc3dExiQ01zUGQ0emEzUXJzeDNpUmxLbXo3ZFpLNWZPaXlmeGQ4UHRvZUEtaXVrTVkyR3h5S25YMnlQaDl3SXNLaUJ3LVNXR1lWam9YSDVmM0VUS0E1T1VvSS1TWUkydmZKWkp6aS1Qa1U1dnlLUVpKZDJpS3dyUHpYbG8zZTdLZVJFUnpleFl2eEQzSnc3RHRCS05HMHlmTTNRdWFMUzlPdXd2ZjVpV0k3QV83Q01WLUV0anNZNDJmbUJDdTJfQWpzZjM3b2l3VDF4cm55Y9IB9AFBVV95cUxQQ2stdmJQMXVTQU1SXy1peXp4YjRYU19TRlBZNTMxY3Y5aWRnME5xV0lPM3dMaU1XSENNQVEtRl9fTlVqVWhhS1ZQUVVpQVBEbHdDV1MySEtiaUlGaVIzVTEtOWs4d19iZy1Iel9OTW11dXlDLTNSbFVGMHB2dU1IUlM4YnhNZTdIbnVGdFJKanhSZ1cxcTR5cFQzVk94eU5ETFNqdUd0dnBPUHQxcFdnOXpXQlJYZEd0UE41b1VrWEIyc2pUMEZvMWgxcnIzRVFZRnREX1R3SEEzelFhUEVybmNHMml4VUw2NWFEVHlGVHk0Snpy?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPF November ECR file karne ki last date 15 Dec",
+          "what": "November mahine ki EPF ki ECR (Electronic Challan-cum-Return) file karne ki deadline 15 December hai. Employers ko file banana zaruri hai.",
+          "who": "Saare employers jo EPF file karte hain November 2026 ke liye.",
+          "action": "15 December se pehle November ki ECR file kar dein.",
+          "deadline": "15 Dec 2026",
+          "source_name": "ETV Bharat",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjZ4YWhHaVVlbjRleExiWGpXaTdnRS1SbWpWX042WmM3bGlCM21lTlVlbmtJSHNwNzhuRmJDYzVyMG9LNjJ0LS1qX0N2dEtuMGtfREdCcFo0bjdJZUxSeXZMQlRaX3owdlFBc3lOMXdUUlZzc2pnOW1WTklrLVN3SFUtbklPOWNDYXdnMllPZ3U0UDVpMjdXVVV2U0J5ZTZuSUg0M0dDSmdZbDg4ZWFHWkY4cTM0ZGdDa2NmV1FWX2NjMXpZdzZvRDBLS3hsRDlxY25sSDF30gHbAUFVX3lxTE9YZDU1d2thcHpOUFQwdkhKSEFtRFdIUERqeEhjdTFWTmxYRlhBeHhpT2xMMlNkLUNiMk56SGtTOWNFZzJTSUk4b2cydWQyNzZ0V3JJODAzZVBEMWJ1U0Y5RHRJVVJ6OTFBZDFYYl9mY093cXVDM1o2TUhkbC1LZG1meEZ3cW9lSXBXbnl2clljWGRJZUNkNUwwcV9oSWlydTlPNnA0dFZNLXpaOFdIR3ROaVV4TWZYSVNSU3hTY0ljNi1takFfeGJFaHdETm5xamJ1cklYWWFDUFRNTQ?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
@@ -4339,102 +4435,6 @@
           "deadline": "",
           "source_name": "ET Government",
           "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaF8tX243RjBWSHU3Wi1BSTNMa1d6MnVwMmZQaUtQV2szZkJXMDJua3EyVGdzeGVHakQ1OWNnTkZPNXdIZHl3MjEyUHF2UXNwOGQzZ1hWMDdqOXBwNHNiNEd1Wkpzd0N2MEVHZVhhQkZfd0s1czhBMGFYUTlOZFl0NHhDdTI0dE5rdUtLS0R2Snp0bXVHZVMyUFJTNGJTbnUwcGhxbGhjNG9NUjlHLTdmNnVyekpGak93QzlXZVJfbkNPbFBZM3RPd3dVNVI2ZnU5UlRiNm5rODR1WFdYMdIB5gFBVV95cUxORFJ6T1Mwc1E3R1lTRl82anBQV1BQbWRTZHFvQnZSR1AyYURHM0hrY0d0Q3k1LXA4S1djQVQtN3BsM0w0MC1fSXFkUkVXZ0tpQXZoMDdrMG45YWFtdkpWRWdoNS0xeVd4aXRfOXhjZVNJbnVJbGNCNmhqam1VaTUza1pHRV9nUGdzUXM0REw5ZjZCVHJNTnpkUUlfc181bEdUQmY2N1pEQ18tSEppMFBtbXNqcVl0cXFUUnhDaUJBNU0tYTVwa05mZm9la1ZvV3RTMXJIQXdQeERhMWg3X1VDWWtHUGFwUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-22",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GST Council",
-          "ref": "",
-          "headline": "Health & Life Insurance par GST ITC rules mein change aane wale hain",
-          "what": "57th GST Council meeting mein group health aur life insurance par input tax credit (ITC) rules relax karne ka proposal discuss hua hai. Section 17(5) ke changes, employee coverage, premium recovery aur ISD rules par focus hai.",
-          "who": "Jin businesses ne group health ya life insurance apne employees ko diya hai.",
-          "action": "Agar aap apne employees ke liye insurance ka premium dete hain, toh naye ITC eligibility rules aane par apni compliance policies update karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/57th-gst-council-health-life-insurance-itc-section-17-5-eligibility-practical-impact.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "Notification 137/2026",
-          "headline": "Government bonds par tax exemption ke liye naya Form 173A",
-          "what": "CBDT ne Rule 281A aur Form 173A notify kiya hai jisse government securities par milne wale interest aur capital gains par income tax exemption claim ki ja sakegi.",
-          "who": "Jin tax payers ke paas government securities hai ya aise invest karna chahte hain.",
-          "action": "Agar aapko government bonds par interest ya capital gains exemption chahiye toh naya Form 173A use kar sakte hain.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/cbdt-notifies-form-173a-exemption-government-securities-notification-137-2026.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "",
-          "headline": "Reverse charge ke self-invoices ab E-Invoice system mein bana sakte hain",
-          "what": "GSTN ne reverse charge (RCM) supplies ke liye self-invoice (RCMDOM, RCMIMP) generate karne ki capability E-Invoice system mein add ki hai. Ab IRN generate possible hai, lekin abhi mandatory nahi hai.",
-          "who": "Jin businesses ka aggregate turnover ₹5 crore ya usse zyada hai aur reverse charge cases mein self-invoice banaate hain.",
-          "action": "Agar aap reverse charge ke liye self-invoice banaate hain, toh E-Invoice system ka optional use kar sakte hain. Regulatory updates ka wait karein for any compulsion.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/reverse-charge-invoices-enter-invoice-system-capability-not-obligation.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "GSTR-3B ke liye due dates extend, late fee maaf",
-          "what": "CBIC ne GST GSTR-3B return filing ki due dates badhai hain aur kuch taxpayers ke liye late fee bhi maaf ki hai.",
-          "who": "Jo businesses GSTR-3B return file karte hain.",
-          "action": "Apne portal par relevant month ki extended due date check karein aur late fee waiver ka benefit lein.",
-          "deadline": "",
-          "source_name": "Goodreturns",
-          "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWx5VE1yNVIyM3k5RENuOW5FdXVMaGVHWGlhUjBFbDNuaUh6clJ0b1dUbV8wN2p4bWZ1dDBpejJiSnczSkNOa3Vhb0xTYTY3SHBhTVotZ01WUnFxbm9PaGYxRlhCY2o0bm8tVDYxeGhKZ05vZ0kzMThlY05DNlBaOHdpMENvTm96LWxib1V3VXYtenJWMmJYY1RFMTVkblpPcVhQVDRTWTI5R1E?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "India–New Zealand FTA: 20 Oct se Indian exports par zero tariff",
-          "what": "DGFT ne bataya ki India-New Zealand FTA ke tahat 20 October se sabhi Indian exports par New Zealand mein duty khatam ho jayegi.",
-          "who": "Exporters jo New Zealand ko goods bhejte hain.",
-          "action": "New Zealand ko export karne wale businesses FTA ka benefit lene ke liye export documentation mein proper mention karein.",
-          "deadline": "20 Oct 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXUzbk1MbEtQcnY4dk5UaXVmUTJTUjloZ2pERmlQOVUwN1hsSW9GOW0ycjdLelFhMk42RjEzd2g0RUo3MC1Jcm5hR0d2bjhCUzJSNmpCQ1h6ZGwwRW1kLVBmejVoNXNKdnpTVU5MTXJTcEVkXzMwUzZHaHctejFkMDZIRWdqdDlheGdaWVdRbGJKQm9GVTdBZWlDTGhheE5pMlMwd1FiTGQyemtFYmtiX2VzZXUwai1UYlE?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "",
-          "headline": "October 2026 GST return se pehle 12 critical checks karein",
-          "what": "FY 2025-26 GST compliance aur ITC, credit notes, RCM, ISD, IMS aur key deadlines ki review list GSTN ne release ki hai. October 2026 ke return file karne se pehle inn points par focus karein.",
-          "who": "Har registered GST taxpayer, especially jo October 2026 ke returns file karenge.",
-          "action": "October 2026 return se pehle 12 points ki review checklist follow karein, jaise credit notes/RCM/ISD compliance.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-year-review-fy-2025-26-12-critical-checks-october-2026-return.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "MCA / ROC",
-          "authority": "MCA",
-          "ref": "",
-          "headline": "Form CRA-4: Cost audit report file karne ka 30 din ka niyam",
-          "what": "FY 2025-26 ke liye MCA ne guide jaari ki hai jisme Form CRA-4 file karne ka process, XBRL filing, Board review aur attachments ka compliance explain hua hai. Receipt milne ke 30 din ke andar file karna hoga.",
-          "who": "Companies jin par cost audit applicable hai.",
-          "action": "Cost audit report milte hi 30 days ke andar Form CRA-4 file karein, XBRL aur supporting documents attach karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/company-law/mca-form-cra-4-fy-2025-26-filing-trigger-cost-audit-report-checks.html"
         }
       ]
     }
