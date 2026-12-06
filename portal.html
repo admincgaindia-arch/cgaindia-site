@@ -703,6 +703,19 @@ fbq('init','1350244116690583');fbq('track','PageView');
   function rs(n) { return 'Rs ' + Number(n || 0).toLocaleString('en-IN', { maximumFractionDigits: 2 }); }
   function mob10(v) { var d = String(v || '').replace(/\D/g, ''); if (d.length > 10) { d = d.slice(-10); } return /^[6-9][0-9]{9}$/.test(d) ? d : ''; }
   function callM(body) { return fetch('https://cga.app.n8n.cloud/webhook/cga-portal-m', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
+  function vaBack() { try { return JSON.parse(localStorage.getItem('cga_admin_back') || 'null'); } catch (e) { return null; } }
+  function vaExit() { var bk = vaBack(); try { localStorage.removeItem('cga_admin_back'); } catch (e) {} if (bk && bk.token) { S = bk; save(); tab = 'viewas'; dash(); } else { S = null; save(); loginView(''); } }
+  function vaOpen(body, btn, msgEl) {
+    if (btn) { btn.disabled = true; }
+    if (msgEl) { msgEl.className = 'cp-msg'; msgEl.textContent = 'Dashboard khul raha hai...'; }
+    body.action = 'viewas'; body.token = S.token;
+    fetch('https://cga.app.n8n.cloud/webhook/cga-portal-viewas', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }).then(function (r) {
+      if (btn) { btn.disabled = false; }
+      if (!r || !r.ok) { if (msgEl) { msgEl.className = 'cp-msg e'; msgEl.textContent = (r && r.error) || 'Nahi khula.'; } return; }
+      try { localStorage.setItem('cga_admin_back', JSON.stringify(S)); } catch (e) {}
+      S = { token: r.token, role: r.role, name: r.name, email: r.email, viewas: true }; save(); tab = 'work'; window.scrollTo(0, 0); dash();
+    }).catch(function () { if (btn) { btn.disabled = false; } if (msgEl) { msgEl.className = 'cp-msg e'; msgEl.textContent = 'Network error.'; } });
+  }
   function call(body) {
     if (S && S.token) { body.token = S.token; }
     return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
@@ -765,7 +778,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
     var sub = r === 'client' ? 'Aapki services, documents aur filings ek jagah' : (r === 'admin' ? 'Firm ka poora haal ek nazar mein' : 'Aaj ka kaam, clients aur deadlines');
     if (!window.__cpClock) { window.__cpClock = setInterval(function () { var el = document.getElementById('cp-clock'); if (el) { var n = new Date(Date.now() + 19800000), h = n.getUTCHours(), m = n.getUTCMinutes(); el.textContent = ((h % 12) || 12) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? ' AM' : ' PM'); } }, 20000); }
     var h0 = now.getUTCHours(), m0 = now.getUTCMinutes();
-    return '<div class="cp-hero"><div class="cp-hero-l"><div class="cp-hero-av">' + esc(first.charAt(0).toUpperCase() || 'C') + '</div><div><h2>' + greet + ', ' + esc(first || 'ji') + '</h2><div class="cp-hero-sub">' + sub + '</div><div class="cp-hero-meta"><span class="cp-badge cp-b-' + r + '">' + r + '</span><span>' + esc(/@m\.cgaindia\.com$/.test(String(D.email || '')) ? '+91 ' + String(D.email).slice(1, 11) : D.email) + '</span></div></div></div>' +
+    var bk = vaBack();
+    return (bk && S && S.viewas ? '<div class="cp-card" style="background:#fff4e0;border:2px solid #e0a73a;display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:.8rem"><div><b>Admin view:</b> aap <b>' + esc(D.name || D.email) + '</b> (' + esc(r) + ') ka dashboard dekh rahe hain. Yahan jo bhi badlav karenge, wo inke account se hoga aur admin audit mein bhi darj hai.</div><button class="cp-btn s" id="va-back">Admin par wapas jaiye</button></div>' : '') + '<div class="cp-hero"><div class="cp-hero-l"><div class="cp-hero-av">' + esc(first.charAt(0).toUpperCase() || 'C') + '</div><div><h2>' + greet + ', ' + esc(first || 'ji') + '</h2><div class="cp-hero-sub">' + sub + '</div><div class="cp-hero-meta"><span class="cp-badge cp-b-' + r + '">' + r + '</span><span>' + esc(/@m\.cgaindia\.com$/.test(String(D.email || '')) ? '+91 ' + String(D.email).slice(1, 11) : D.email) + '</span></div></div></div>' +
       '<div class="cp-hero-r"><div class="cp-when"><span>&#128197; ' + ds + '</span><span id="cp-clock">&#128339; ' + ((h0 % 12) || 12) + ':' + (m0 < 10 ? '0' : '') + m0 + (h0 < 12 ? ' AM' : ' PM') + '</span></div><div class="cp-row" style="margin:0"><button class="cp-btn o s" id="cp-ref">&#8635; Refresh</button><button class="cp-btn o s" id="cp-out">Logout</button></div></div></div>';
   }
   function kpis(list) {
@@ -826,7 +840,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
       if (r === 'admin') { k = [['Clients', t.clients], ['Engagements', t.engagements], ['Active', t.active], ['Unassigned', t.unassigned, t.unassigned > 0], ['This month', rs(t.revenue_month)], ['Pending dues', rs(t.pending), t.pending > 0]]; }
       h += kpis(k);
       var tabs = [['work', (r === 'admin' || r === 'senior') ? 'All engagements' : 'Mera kaam']];
-      if (r === 'admin') { tabs.push(['pay', 'Payments']); tabs.push(['team', 'Team']); }
+      if (r === 'admin') { tabs.push(['pay', 'Payments']); tabs.push(['team', 'Team']); tabs.push(['viewas', 'Kisi ka dashboard']); }
       h += '<div class="cp-tabs">' + tabs.map(function (x) { return '<button class="cp-tab' + (tab === x[0] ? ' on' : '') + '" data-tab="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
       if (tab === 'work') {
         var L = filtered();
@@ -834,6 +848,11 @@ fbq('init','1350244116690583');fbq('track','PageView');
         h += L.length ? L.map(function (e) { return engCard(e, r); }).join('') : '<div class="cp-card"><p class="cp-meta">' + (r === 'staff' ? 'Abhi aapko koi kaam allot nahi hai.' : 'Koi record nahi.') + '</p></div>';
       } else if (tab === 'pay') {
         h += '<div class="cp-card"><div class="cp-kpis" style="margin-bottom:.6rem"><div class="cp-kpi"><small>Is mahine</small><b>' + rs(t.revenue_month) + '</b></div><div class="cp-kpi"><small>Total online</small><b>' + rs(t.revenue_all) + '</b></div></div>' + payTable(D.payments, true) + '</div>';
+      } else if (tab === 'viewas') {
+        var SL = (D.staff || []).filter(function (s) { return String(s.name || '').indexOf('(temp)') < 0 && String(s.active || '') !== 'no' && String(s.role || '') !== 'admin'; });
+        h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Kisi ka bhi dashboard dekhiye (admin)</h2><p class="cp-meta">Staff ya client ka dashboard bilkul waisa hi khulega jaisa unhe dikhta hai. Wahan aap kaam ka status, documents, services, sign &mdash; sab kuch dekh aur badal sakte hain. Upar peeli patti se wapas admin par aa jayenge. Har baar ka record admin audit mein rehta hai.</p>'
+          + '<h3 style="font-size:1rem;margin:1rem 0 .4rem">Staff</h3><div class="cp-row" style="flex-wrap:wrap;gap:.5rem">' + (SL.map(function (s) { return '<button class="cp-btn o s" data-va-email="' + esc(s.email) + '">' + esc(s.name || s.email) + ' <span class="cp-meta">(' + esc(s.role) + ')</span></button>'; }).join('') || '<span class="cp-meta">Koi staff nahi.</span>') + '</div>'
+          + '<h3 style="font-size:1rem;margin:1.2rem 0 .4rem">Client (2,600+)</h3><input class="cp-in" id="va-q" autocomplete="off" placeholder="Client ka naam, code ya mobile (3 akshar)" style="max-width:460px"><div id="va-r" style="margin-top:.5rem"></div><p class="cp-msg" id="va-m"></p></div>';
       } else if (tab === 'team') {
         h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Team members</h2><div class="cp-scroll"><table class="cp-tbl"><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Last login</th><th></th></tr>' + (D.staff || []).filter(function (s) { return String(s.name || '').indexOf('(temp)') < 0; }).map(function (s) { return '<tr><td>' + esc(s.name) + '</td><td>' + esc(s.email) + '</td><td>' + esc(s.role) + '</td><td>' + (s.active === 'no' ? 'Disabled' : 'Active') + '</td><td>' + esc(s.last_login || '-') + '</td><td>' + (s.email === D.email ? '' : '<button class="cp-btn o s" data-tg="' + esc(s.email) + '" data-on="' + (s.active === 'no' ? 'yes' : 'no') + '" data-nm="' + esc(s.name) + '" data-rl="' + esc(s.role) + '">' + (s.active === 'no' ? 'Enable' : 'Disable') + '</button>') + '</td></tr>'; }).join('') + '</table></div>' +
           '<h3 style="font-size:1rem;margin:1.2rem 0 .3rem">Naya staff jodiye</h3><div class="cp-act on" style="display:block"><div class="g"><div><label class="cp-lbl">Name</label><input class="cp-in" id="nu-n"></div><div><label class="cp-lbl">Email (login isi se)</label><input class="cp-in" id="nu-e" type="email"></div><div><label class="cp-lbl">Role</label><select class="cp-in" id="nu-r"><option value="staff">Staff (sirf apne kaam)</option><option value="senior">Senior staff (saare kaam + documents)</option><option value="admin">Admin</option></select></div></div><div class="cp-row"><button class="cp-btn s" id="nu-go">Add / update</button></div><p class="cp-msg" id="nu-m"></p></div>' +
@@ -844,7 +863,26 @@ fbq('init','1350244116690583');fbq('track','PageView');
     wire();
   }
   function wire() {
-    document.getElementById('cp-out').onclick = function () { call({ action: 'logout' }).catch(function () {}); S = null; save(); loginView('Aap logout ho gaye.'); };
+    document.getElementById('cp-out').onclick = function () { if (S && S.viewas) { vaExit(); return; } call({ action: 'logout' }).catch(function () {}); S = null; save(); loginView('Aap logout ho gaye.'); };
+    var vb = document.getElementById('va-back'); if (vb) { vb.onclick = vaExit; }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-va-email]'), function (b) { b.onclick = function () { vaOpen({ email: b.getAttribute('data-va-email') }, b, document.getElementById('va-m')); }; });
+    var vq = document.getElementById('va-q');
+    if (vq) {
+      var vt = null, vs = 0;
+      vq.oninput = function () {
+        var q = vq.value.trim(), out = document.getElementById('va-r'); clearTimeout(vt);
+        if (q.length < 3) { out.innerHTML = ''; return; }
+        vt = setTimeout(function () {
+          var my = ++vs; out.innerHTML = '<p class="cp-meta">Dhoondh rahe hain...</p>';
+          fetch('https://cga.app.n8n.cloud/webhook/cga-portal-docs', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'clients', q: q, token: S.token }) }).then(function (x) { return x.json(); }).then(function (x) {
+            if (my !== vs) { return; }
+            var L = (x && x.ok && x.clients) || [];
+            out.innerHTML = L.length ? L.map(function (c) { return '<div class="cp-row" style="justify-content:space-between;border:1px solid #e3ecf1;border-radius:10px;padding:.5rem .7rem;margin:.3rem 0;background:#fff"><div><b>' + esc(c.name) + '</b> <span class="cp-meta">' + esc(c.code) + ' &middot; ' + esc(c.mob || 'mobile nahi') + '</span></div>' + (c.ok ? '<button class="cp-btn s" data-va-code="' + esc(c.code) + '">Dashboard kholiye</button>' : '<span class="cp-meta">mobile / email record mein nahi</span>') + '</div>'; }).join('') : '<p class="cp-meta">Koi client nahi mila.</p>';
+            Array.prototype.forEach.call(out.querySelectorAll('[data-va-code]'), function (b) { b.onclick = function () { vaOpen({ code: b.getAttribute('data-va-code') }, b, document.getElementById('va-m')); }; });
+          }).catch(function () { out.innerHTML = '<p class="cp-meta">Network error.</p>'; });
+        }, 350);
+      };
+    }
     document.getElementById('cp-ref').onclick = dash;
     Array.prototype.forEach.call(document.querySelectorAll('[data-tab]'), function (b) { b.onclick = function () { tab = b.getAttribute('data-tab'); render(); }; });
     var q = document.getElementById('cp-q');
@@ -874,7 +912,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
   function dash() {
     app.innerHTML = '<div class="cp-card" style="text-align:center;color:var(--cp-mute)">Aapka data load ho raha hai...</div>';
     call({ action: 'dashboard' }).then(function (r) {
-      if (!r || !r.ok) { S = null; save(); loginView((r && r.error) || ''); return; }
+      if (!r || !r.ok) { if (S && S.viewas && vaBack()) { vaExit(); return; } S = null; save(); loginView((r && r.error) || ''); return; }
       D = r; render();
     }).catch(function () { app.innerHTML = '<div class="cp-card">Server se connect nahi ho paaye. <button class="cp-btn s" onclick="location.reload()">Retry</button></div>'; });
   }
@@ -930,8 +968,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelecto
 <script defer src="assets/pay.js?v=20261002"></script>
 
 <script src="assets/pwa.js" defer></script>
-<script src="assets/locker.js?v=20261206b" defer></script>
-<script src="assets/attendance.js?v=1" defer></script>
+<script src="assets/locker.js?v=20261206c" defer></script>
+<script src="assets/attendance.js?v=2" defer></script>
 <script src="assets/activate.js?v=20261103" defer></script>
 <script>
 (function(){
