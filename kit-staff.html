@@ -57,6 +57,7 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
   var SITE = 'https://cgaindia.com/client-kit.html?t=';
   var app = document.getElementById('app');
   var PIN = '', ROWS = [], F = { q: '', st: '', sv: '', page: 0 };
+  try { F.q = new URLSearchParams(location.search).get('q') || ''; } catch (x) {}
   var PER = 50, OPEN = { t: '', mode: '' };
   var DOCS = 'https://cga.app.n8n.cloud/webhook/cga-portal-docs';
   var CAT = [['Income Tax', [['itr', 'ITR filing aur computation of income'], ['ais', 'AIS / TIS / 26AS se reconciliation'], ['itc', 'Income tax consultancy / advisory']]],
