@@ -342,7 +342,7 @@
   function teamHome() {
     var r = role(), L = (S.clients || []).filter(function (c) { return !/^(test|locker test)/i.test(String(c.name || '')) && String(c.email || '').indexOf('admin.cgaindia+') !== 0; });
     var h = '<div class="lk-h"><div><h2>Client Workspace</h2><div class="cp-meta">' + (isAll() ? 'Saare clients ke documents aur portal logins ek jagah.' : 'Aapko allot kiye gaye clients ke documents aur portal logins.') + '</div></div>' +
-      '<div class="cp-row" style="margin:0"><a class="cp-btn o s" href="/kit-staff.html" style="text-decoration:none">Client Documentation (MOU) links &amp; sign</a>' + (isAll() ? '<button class="cp-btn o s" id="gp-open">Family / Business Groups</button>' : '') + '<button class="cp-btn s" id="lk-open">Document upload kariye</button></div></div>';
+      '<div class="cp-row" style="margin:0"><a class="cp-btn o s" href="/kit-staff.html" style="text-decoration:none">Client Desk: services, sign &amp; documents</a>' + (isAll() ? '<button class="cp-btn o s" id="gp-open">Family / Business Groups</button>' : '') + '<button class="cp-btn s" id="lk-open">Document upload kariye</button></div></div>';
     if (S.flash) { h += '<p class="cp-msg ' + S.flash[0] + '">' + esc(S.flash[1]) + '</p>'; }
     if (S.upOpen) { h += uploadForm(''); }
     h += pendingBox();
