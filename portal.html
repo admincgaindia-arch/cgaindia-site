@@ -701,6 +701,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
   var S = null, D = null, tab = 'work', filt = '';
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function rs(n) { return 'Rs ' + Number(n || 0).toLocaleString('en-IN', { maximumFractionDigits: 2 }); }
+  function mob10(v) { var d = String(v || '').replace(/\D/g, ''); if (d.length > 10) { d = d.slice(-10); } return /^[6-9][0-9]{9}$/.test(d) ? d : ''; }
+  function callM(body) { return fetch('https://cga.app.n8n.cloud/webhook/cga-portal-m', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
   function call(body) {
     if (S && S.token) { body.token = S.token; }
     return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
@@ -712,9 +714,9 @@ fbq('init','1350244116690583');fbq('track','PageView');
 
   function loginView(msg) {
     app.innerHTML = '<div class="cp-grid2">' +
-      '<div class="cp-card"><h2 style="margin-top:0">Login</h2><p class="cp-meta" style="font-size:.9rem">Client, staff aur admin, sab apne registered email se login karein. OTP aapke email par aayega.</p><p class="cp-meta" style="font-size:.9rem">CGA ke naye client hain? <a href="onboard.html">Online onboarding kariye &rarr;</a></p>' +
-      '<label class="cp-lbl" for="cp-em">Email</label><input class="cp-in" id="cp-em" type="email" autocomplete="email" placeholder="aapka@email.com">' +
-      '<div id="cp-otpw" style="display:none"><label class="cp-lbl" for="cp-otp">Email par aaya 6-digit OTP</label><input class="cp-in" id="cp-otp" inputmode="numeric" maxlength="6" style="letter-spacing:.35em;max-width:220px"></div>' +
+      '<div class="cp-card"><h2 style="margin-top:0">Login</h2><p class="cp-meta" style="font-size:.9rem">Client apna registered <b>mobile number</b> (OTP WhatsApp par) ya email daal kar login karein. CGA team apne registered email se login kare.</p><p class="cp-meta" style="font-size:.9rem">CGA ke naye client hain? <a href="onboard.html">Online onboarding kariye &rarr;</a></p>' +
+      '<label class="cp-lbl" for="cp-em">Mobile number ya email</label><input class="cp-in" id="cp-em" type="text" autocomplete="username" placeholder="98XXXXXXXX ya aapka@email.com">' +
+      '<div id="cp-otpw" style="display:none"><label class="cp-lbl" for="cp-otp" id="cp-otpl">6-digit OTP</label><input class="cp-in" id="cp-otp" inputmode="numeric" maxlength="6" style="letter-spacing:.35em;max-width:220px"></div>' +
       '<div class="cp-row"><button class="cp-btn" id="cp-go">OTP bhejiye</button><button class="cp-btn o" id="cp-re" style="display:none">OTP dobara</button></div>' +
       '<p class="cp-msg" id="cp-msg">' + (msg || '') + '</p>' +
       '<p class="cp-meta" style="margin-top:1rem">Login karke aap apni services, payment history, pending dues aur har service ke documents dekh aur download kar sakte hain. Aapka data sirf aapko dikhta hai.</p></div>' +
@@ -728,10 +730,10 @@ fbq('init','1350244116690583');fbq('track','PageView');
     var stage = 'email';
     function say(c, t) { m.className = 'cp-msg ' + c; m.textContent = t; }
     function sendOtp() {
-      var v = em.value.trim();
-      if (!/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(v)) { say('e', 'Sahi email daaliye.'); return; }
+      var v = em.value.trim(), mb = /@/.test(v) ? '' : mob10(v);
+      if (!mb && !/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(v)) { say('e', 'Sahi 10 digit mobile number ya email daaliye.'); return; }
       go.disabled = true; say('', 'OTP bhej rahe hain...');
-      call({ action: 'otp', email: v }).then(function (r) {
+      (mb ? callM({ action: 'otp', mobile: mb }) : call({ action: 'otp', email: v })).then(function (r) {
         go.disabled = false;
         if (r && r.ok) { stage = 'otp'; document.getElementById('cp-otpw').style.display = 'block'; go.textContent = 'Login'; re.style.display = 'inline-block'; em.readOnly = true; say('k', 'OTP ' + r.sent_to + ' par bheja hai (10 minute valid).'); document.getElementById('cp-otp').focus(); }
         else { say('e', (r && r.error) || 'OTP nahi gaya.'); }
@@ -742,9 +744,10 @@ fbq('init','1350244116690583');fbq('track','PageView');
       var o = document.getElementById('cp-otp').value.trim();
       if (o.length !== 6) { say('e', '6-digit OTP daaliye.'); return; }
       go.disabled = true; say('', 'Login ho raha hai...');
-      call({ action: 'verify', email: em.value.trim(), otp: o }).then(function (r) {
+      var v2 = em.value.trim(), mb2 = /@/.test(v2) ? '' : mob10(v2);
+      (mb2 ? callM({ action: 'verify', mobile: mb2, otp: o }) : call({ action: 'verify', email: v2, otp: o })).then(function (r) {
         go.disabled = false;
-        if (r && r.ok) { S = { token: r.token, role: r.role, name: r.name, email: r.email }; save(); dash(); }
+        if (r && r.ok) { S = { token: r.token, role: r.role, name: r.name, email: r.email, mobile: r.mobile || '' }; save(); dash(); }
         else { say('e', (r && r.error) || 'Login nahi hua.'); }
       }).catch(function () { go.disabled = false; say('e', 'Network error.'); });
     });
@@ -762,7 +765,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
     var sub = r === 'client' ? 'Aapki services, documents aur filings ek jagah' : (r === 'admin' ? 'Firm ka poora haal ek nazar mein' : 'Aaj ka kaam, clients aur deadlines');
     if (!window.__cpClock) { window.__cpClock = setInterval(function () { var el = document.getElementById('cp-clock'); if (el) { var n = new Date(Date.now() + 19800000), h = n.getUTCHours(), m = n.getUTCMinutes(); el.textContent = ((h % 12) || 12) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? ' AM' : ' PM'); } }, 20000); }
     var h0 = now.getUTCHours(), m0 = now.getUTCMinutes();
-    return '<div class="cp-hero"><div class="cp-hero-l"><div class="cp-hero-av">' + esc(first.charAt(0).toUpperCase() || 'C') + '</div><div><h2>' + greet + ', ' + esc(first || 'ji') + '</h2><div class="cp-hero-sub">' + sub + '</div><div class="cp-hero-meta"><span class="cp-badge cp-b-' + r + '">' + r + '</span><span>' + esc(D.email) + '</span></div></div></div>' +
+    return '<div class="cp-hero"><div class="cp-hero-l"><div class="cp-hero-av">' + esc(first.charAt(0).toUpperCase() || 'C') + '</div><div><h2>' + greet + ', ' + esc(first || 'ji') + '</h2><div class="cp-hero-sub">' + sub + '</div><div class="cp-hero-meta"><span class="cp-badge cp-b-' + r + '">' + r + '</span><span>' + esc(/@m\.cgaindia\.com$/.test(String(D.email || '')) ? '+91 ' + String(D.email).slice(1, 11) : D.email) + '</span></div></div></div>' +
       '<div class="cp-hero-r"><div class="cp-when"><span>&#128197; ' + ds + '</span><span id="cp-clock">&#128339; ' + ((h0 % 12) || 12) + ':' + (m0 < 10 ? '0' : '') + m0 + (h0 < 12 ? ' AM' : ' PM') + '</span></div><div class="cp-row" style="margin:0"><button class="cp-btn o s" id="cp-ref">&#8635; Refresh</button><button class="cp-btn o s" id="cp-out">Logout</button></div></div></div>';
   }
   function kpis(list) {
@@ -927,7 +930,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelecto
 <script defer src="assets/pay.js?v=20261002"></script>
 
 <script src="assets/pwa.js" defer></script>
-<script src="assets/locker.js?v=20261205" defer></script>
+<script src="assets/locker.js?v=20261206" defer></script>
 <script src="assets/attendance.js?v=1" defer></script>
 <script src="assets/activate.js?v=20261103" defer></script>
 <script>
