@@ -40,7 +40,7 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
 <body>
 <header><img src="/assets/img/cga-logo.png" alt="CGA"><h1>Client Documentation Tracker</h1><a href="/onboard.html?staff=1" target="_blank" rel="noopener">+ Naya client onboard kariye (services ke saath)</a></header>
 <main id="app">
-<div class="card" id="pinbox"><h2 style="margin:0 0 10px;font-size:18px">Staff PIN daaliye</h2><form id="pf"><input type="password" id="pin" placeholder="PIN" style="width:100%" autocomplete="current-password"><div style="margin-top:10px"><button class="btn" type="submit">Kholiye</button></div><div class="err" id="perr"></div></form></div>
+<div class="card" id="pinbox"><h2 style="margin:0 0 10px;font-size:18px">Pehle staff login kariye</h2><p style="margin:0 0 12px">Ye page sirf CGA team ke liye hai. Apne registered email aur OTP se CGA Portal mein login kariye, phir yahan wapas aaiye.</p><a class="btn" href="/portal.html">CGA Portal login</a><div class="err" id="perr"></div></div>
 </main>
 <script>
 (function () {
@@ -50,14 +50,14 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
   var PIN = '', ROWS = [], F = { q: '', st: '', sv: '', page: 0 };
   var PER = 50;
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  function call(body) { body.pin = PIN; return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
+  function call(body) { body.staff_token = PIN; return fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
   function waText(r) {
     return 'Namaste ' + r.n + ' ji,\n\nCGA mein aapke records aur kaam ko surakshit aur record par rakhne ke liye hum sabhi clients se standard Client Documentation (Engagement Letter, Authorised Persons Declaration, Portal Authority) le rahe hain. Ye online hai, lagbhag 10 minute lagenge, WhatsApp / email OTP se sign hota hai:\n' + SITE + r.t + '\n\nKoi sawal ho to isi number par message kariye.\nTeam CGA - Canjain Global Advisors';
   }
   function load() {
     app.innerHTML = '<div class="card">Loading...</div>';
     call({ action: 'list' }).then(function (d) {
-      if (!d || !d.ok) { try { sessionStorage.removeItem('cga_kit_pin'); } catch (x) {} location.reload(); return; }
+      if (!d || !d.ok) { app.innerHTML = '<div class="card" id="pinbox"><h2 style="margin:0 0 10px;font-size:18px">Dobara login kariye</h2><p style="margin:0 0 12px">' + esc((d && d.error) || 'Login expire ho gaya.') + '</p><a class="btn" href="/portal.html">CGA Portal login</a></div>'; return; }
       ROWS = d.rows || [];
       ROWS.sort(function (a, b) { var o = { OPENED: 0, SENT: 1, DRAFT: 2, SIGNED: 3, VOID: 4 }; return (o[a.st] - o[b.st]) || a.n.localeCompare(b.n); });
       shell(); draw();
@@ -68,7 +68,7 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
     var S = [['', 'Total', ROWS.length], ['DRAFT', 'Abhi nahi bheja', count('DRAFT')], ['SENT', 'Bheja', count('SENT')], ['OPENED', 'Khola, sign baaki', count('OPENED')], ['SIGNED', 'Signed', count('SIGNED')], ['D3', 'DSC Deed baaki', count('D3')]];
     app.innerHTML = '<div class="stats" id="stats">' + S.map(function (s) { return '<div class="stat' + (F.st === s[0] ? ' on' : '') + '" data-st="' + s[0] + '"><b>' + s[2] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div>'
       + '<div class="card" style="margin-top:14px"><div class="filters"><input id="q" type="search" placeholder="Naam, client code ya mobile se dhoondhiye" value="' + esc(F.q) + '"><select id="sv"><option value="">Saari services</option><option>GST</option><option>ROC</option><option>TDS</option><option>Balance Sheet</option><option>Income Tax</option></select></div>'
-      + '<p class="muted" style="margin:10px 0 0"><b>Sign karwaiye:</b> client phone par ho ya office mein aaye to us client ke saamne "Sign karwaiye" dabaiye, details bhariye, OTP client ke registered WhatsApp / email par jayega; client se OTP poochh kar sign kariye. Aapka naam signed copy mein "assisted by" ke roop mein aayega.</p><p class="muted" style="margin:6px 0 0">Pehle un clients ko bhejiye jinka DSC ya portal login CGA ke paas hai (GST / ROC / TDS wale). "WhatsApp" dabane par message aur link khul jayega; bhejte hi status "Bheja" ho jayega. Email wale clients ko form se bhejiye, unhe 3 reminder apne aap jayenge.</p></div>'
+      + '<p class="muted" style="margin:10px 0 0"><b>Sign karwaiye:</b> client phone par ho ya office mein aaye to us client ke saamne "Sign karwaiye" dabaiye, details bhariye, OTP client ke registered WhatsApp / email par jayega; client se OTP poochh kar sign kariye. Aapka naam (aapke login se) signed copy mein "assisted by" ke roop mein apne aap aayega.</p><p class="muted" style="margin:6px 0 0">Pehle un clients ko bhejiye jinka DSC ya portal login CGA ke paas hai (GST / ROC / TDS wale). "WhatsApp" dabane par message aur link khul jayega; bhejte hi status "Bheja" ho jayega. Email wale clients ko form se bhejiye, unhe 3 reminder apne aap jayenge.</p></div>'
       + '<div class="card"><table><thead><tr><th>Client</th><th>Mobile</th><th>Services</th><th>Status</th><th></th></tr></thead><tbody id="tb"></tbody></table><div class="pager" id="pg"></div></div>';
     document.getElementById('sv').value = F.sv;
     document.getElementById('q').oninput = function () { F.q = this.value; F.page = 0; draw(); };
@@ -108,10 +108,6 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
     }
     var sg = ev.target.closest && ev.target.closest('[data-as]');
     if (sg) {
-      var nm = ''; try { nm = sessionStorage.getItem('cga_kit_staff') || ''; } catch (x) {}
-      nm = (window.prompt('Aapka poora naam (signed copy mein "assisted by" likha jayega):', nm) || '').trim();
-      if (nm.length < 3) { return; }
-      try { sessionStorage.setItem('cga_kit_staff', nm); sessionStorage.setItem('cga_kit_pin', PIN); } catch (x) {}
       location.href = '/client-kit.html?t=' + encodeURIComponent(sg.getAttribute('data-as')) + '&assist=1';
       return;
     }
@@ -121,15 +117,8 @@ th{font-size:12px;color:var(--slate);text-transform:uppercase;letter-spacing:.04
       try { navigator.clipboard.writeText(link); c.textContent = 'Copied'; } catch (x) { window.prompt('Link copy kariye', link); }
     }
   });
-  try { PIN = sessionStorage.getItem('cga_kit_pin') || ''; } catch (x) {}
-  if (PIN) { load(); return; }
-  document.getElementById('pf').onsubmit = function (e) {
-    e.preventDefault(); PIN = document.getElementById('pin').value.trim();
-    call({ action: 'list' }).then(function (d) {
-      if (d && d.ok) { try { sessionStorage.setItem('cga_kit_pin', PIN); } catch (x) {} ROWS = d.rows || []; load(); }
-      else { document.getElementById('perr').textContent = (d && d.error) || 'PIN galat hai.'; }
-    }).catch(function () { document.getElementById('perr').textContent = 'Network problem.'; });
-  };
+  var SS = null; try { SS = JSON.parse(localStorage.getItem('cga_portal_session') || 'null'); sessionStorage.removeItem('cga_kit_pin'); sessionStorage.removeItem('cga_kit_staff'); } catch (x) { SS = null; }
+  if (SS && SS.token && ['staff', 'senior', 'admin'].indexOf(String(SS.role || '').toLowerCase()) >= 0) { PIN = SS.token; document.getElementById('pinbox').style.display = 'none'; load(); }
 })();
 </script>
 </body>
