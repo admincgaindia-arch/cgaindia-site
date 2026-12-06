@@ -676,9 +676,8 @@ function cleanFd(x) {
 const signed = row.status === 'SIGNED';
 const saved = js(row.form_data, null);
 const action = String(b.action || 'get');
-const pinOk = !!(cfg && cfg.staffPin) && String(b.pin || '') === String(cfg.staffPin);
-const assist = (b.assist === true && pinOk) ? clean(b.staff_name, 60) : '';
-if (b.assist === true && assist.length < 2) { return out({ ok: false, error: 'Staff PIN ya staff ka naam sahi nahi hai. Tracker page se dobara kholiye.' }); }
+const assist = (b.assist === true && cfg && cfg.staffName) ? clean(cfg.staffName, 90) : '';
+if (b.assist === true && assist.length < 2) { return out({ ok: false, error: 'Staff login expire ho gaya. CGA Portal mein dobara login karke tracker se kholiye.' }); }
 const waOn = !!(cfg && cfg.waOtp);
 function mob10(m) { const d = String(m || '').replace(/\D/g, ''); const x = d.length > 10 ? d.slice(-10) : d; return /^[6-9][0-9]{9}$/.test(x) ? x : ''; }
 function maskM(m) { return m ? m.slice(0, 2) + '******' + m.slice(-2) : ''; }
