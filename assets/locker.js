@@ -80,6 +80,7 @@
     '#cp-locker .lk-ap{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;margin-right:.35rem;background:#fff4e0;color:#8a5a00}#cp-locker .lk-ap.r{background:#fde8e8;color:#b3261e}',
     '#cp-locker .lk-pend{border:2px solid #f1d29a;background:#fffaf0;border-radius:14px;padding:.8rem 1rem;margin:.9rem 0}',
     '#cp-locker .lk-pend h3{color:#8a5a00}',
+    '#cp-locker .lk-cr{margin-top:.35rem;border:1px solid #dbe5ea;border-radius:10px;max-height:260px;overflow:auto;background:#fff}#cp-locker .lk-cr:empty{display:none}#cp-locker .lk-cr button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eef3f5;background:#fff;padding:.55rem .75rem;font:inherit;cursor:pointer}#cp-locker .lk-cr button:hover,#cp-locker .lk-cr button.on{background:#e3f3f9}#cp-locker .lk-cr button[disabled]{color:#8a97a0;cursor:not-allowed}#cp-locker .lk-cr small{display:block;color:#5a6b76}',
     '#cp-locker .lk-who{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;background:#eaf0ff;color:#2b4aa0;margin-right:.35rem}',
     '#cp-locker .lk-lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.7rem}',
     '#cp-locker .lk-lc{border:1px solid var(--cp-line);border-radius:12px;padding:.9rem;background:#fff}',
@@ -281,7 +282,10 @@
       h += '<div><label class="cp-lbl">Document kya hai?</label><select class="cp-in" id="lk-cat">' + typeOpts(true, S.preType || 'Other') + '</select></div>';
     } else {
       h += '<div><label class="cp-lbl">Service (engagement)</label><select class="cp-in" id="lk-eng"><option value="">Service nahi - seedha client ko</option>' + so + '</select></div>';
-      if (!preEmail) { h += '<div><label class="cp-lbl">Client ka email</label><input class="cp-in" id="lk-ce" type="email"></div><div><label class="cp-lbl">Client ka naam</label><input class="cp-in" id="lk-cn"></div>'; }
+      if (!preEmail) {
+        h += '<div style="grid-column:1/-1"><label class="cp-lbl">Client dhoondhiye (naam, client code ya mobile)</label><input class="cp-in" id="lk-cq" autocomplete="off" placeholder="kam se kam 3 akshar likhiye"><input type="hidden" id="lk-cc"><div id="lk-cr" class="lk-cr"></div></div>';
+        if (S.docs && S.docs.approver) { h += '<div><label class="cp-lbl">Ya naye client ka email (sirf admin)</label><input class="cp-in" id="lk-ce" type="email"></div><div><label class="cp-lbl">Client ka naam</label><input class="cp-in" id="lk-cn"></div>'; }
+      }
       h += '<div><label class="cp-lbl">Document type / section</label><select class="cp-in" id="lk-cat">' + typeOpts(false, S.preType || '') + '</select></div>';
       h += '<div><label class="cp-lbl">Financial year</label><select class="cp-in" id="lk-fy">' + fyOpts() + '</select></div>';
     }
@@ -566,9 +570,13 @@
         var wh = document.getElementById('lk-who'); if (wh) { base.client_email = wh.value; }
         if (role() !== 'client' && !base.eng_id) {
           if (S.sel) { base.client_email = S.sel; var cc = (S.clients || []).find(function (x) { return x.email === S.sel; }); base.client_name = cc ? cc.name : ''; }
-          else { var ce = document.getElementById('lk-ce'); base.client_email = ce ? ce.value.trim().toLowerCase() : ''; var cn = document.getElementById('lk-cn'); base.client_name = cn ? cn.value.trim() : ''; }
-          if (!base.client_email) { say('lk-m', 'Client ka email daaliye ya service chuniye.', 'e'); return; }
-          if (!/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(base.client_email || '')) { say('lk-m', 'Client ka sahi email daaliye.', 'e'); return; }
+          else {
+            var ccEl = document.getElementById('lk-cc'); base.client_code = ccEl ? ccEl.value : '';
+            var ce = document.getElementById('lk-ce'); var cn = document.getElementById('lk-cn');
+            if (!base.client_code) { base.client_email = ce ? ce.value.trim().toLowerCase() : ''; base.client_name = cn ? cn.value.trim() : ''; }
+          }
+          if (!base.client_email && !base.client_code) { say('lk-m', 'Client dhoondh kar chuniye ya service chuniye.', 'e'); return; }
+          if (base.client_email && !/^[^@ ]+@[^@ ]+\.[^@ ]+$/.test(base.client_email || '')) { say('lk-m', 'Client ka sahi email daaliye.', 'e'); return; }
         }
         var tIn = (document.getElementById('lk-t').value || '').trim();
         var total = files.length, done = 0, fail = [], types = {}, pend = false;
@@ -621,6 +629,27 @@
         }).catch(function () { b.disabled = false; b.textContent = t; });
       };
     });
+    var cq = box.querySelector('#lk-cq');
+    if (cq) {
+      var tmr = null, seq = 0;
+      cq.oninput = function () {
+        var q = cq.value.trim(), out = box.querySelector('#lk-cr'), cc = box.querySelector('#lk-cc');
+        cc.value = '';
+        clearTimeout(tmr);
+        if (q.length < 3) { out.innerHTML = ''; return; }
+        tmr = setTimeout(function () {
+          var my = ++seq;
+          out.innerHTML = '<button disabled>Dhoondh rahe hain...</button>';
+          call(DOCS, { action: 'clients', q: q }).then(function (r) {
+            if (my !== seq) { return; }
+            var L = (r && r.ok && r.clients) || [];
+            if (!L.length) { out.innerHTML = '<button disabled>' + esc((r && r.error) || 'Koi client nahi mila.') + '</button>'; return; }
+            out.innerHTML = L.map(function (c) { return '<button type="button" data-cc="' + esc(c.code) + '"' + (c.ok ? '' : ' disabled') + '><b>' + esc(c.name) + '</b> &middot; ' + esc(c.code) + '<small>' + esc(c.mob || 'mobile nahi') + (c.ok ? '' : ' &middot; mobile / email record mein nahi, pehle record update karwaiye') + '</small></button>'; }).join('');
+            each(out, '[data-cc]', function (bt) { bt.onclick = function () { cc.value = bt.getAttribute('data-cc'); cq.value = bt.querySelector('b').textContent + ' (' + cc.value + ')'; out.innerHTML = ''; }; });
+          }).catch(function () { out.innerHTML = '<button disabled>Network problem.</button>'; });
+        }, 350);
+      };
+    }
     function apCall(ids, act, btn, reason) {
       if (btn) { btn.disabled = true; }
       call(DOCS, { action: act, doc_ids: ids, reason: reason || '' }).then(function (r) { S.flash = r && r.ok ? ['k', r.msg] : ['e', (r && r.error) || 'Nahi hua.']; loadAll(); }).catch(function () { if (btn) { btn.disabled = false; } });
