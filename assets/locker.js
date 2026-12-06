@@ -80,7 +80,8 @@
     '#cp-locker .lk-ap{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;margin-right:.35rem;background:#fff4e0;color:#8a5a00}#cp-locker .lk-ap.r{background:#fde8e8;color:#b3261e}',
     '#cp-locker .lk-pend{border:2px solid #f1d29a;background:#fffaf0;border-radius:14px;padding:.8rem 1rem;margin:.9rem 0}',
     '#cp-locker .lk-pend h3{color:#8a5a00}',
-    '#cp-locker .lk-cr{margin-top:.35rem;border:1px solid #dbe5ea;border-radius:10px;max-height:260px;overflow:auto;background:#fff}#cp-locker .lk-cr:empty{display:none}#cp-locker .lk-cr button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eef3f5;background:#fff;padding:.55rem .75rem;font:inherit;cursor:pointer}#cp-locker .lk-cr button:hover,#cp-locker .lk-cr button.on{background:#e3f3f9}#cp-locker .lk-cr button[disabled]{color:#8a97a0;cursor:not-allowed}#cp-locker .lk-cr small{display:block;color:#5a6b76}',
+    '#cp-locker .lk-dir{margin-top:.9rem;border:2px solid #cfe3ee;background:#f7fbfd}#cp-locker .lk-dr{margin-top:.5rem}#cp-locker .lk-dr .lk-drow{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.55rem .7rem;border:1px solid #e3ecf1;border-radius:10px;background:#fff;margin:.35rem 0}#cp-locker .lk-drow small{display:block;color:#5a6b76}',
+    '#cp-locker .lk-srch{margin-top:.35rem;border:1px solid #dbe5ea;border-radius:10px;max-height:260px;overflow:auto;background:#fff}#cp-locker .lk-srch:empty{display:none}#cp-locker .lk-srch button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #eef3f5;background:#fff;padding:.55rem .75rem;font:inherit;cursor:pointer}#cp-locker .lk-srch button:hover,#cp-locker .lk-srch button.on{background:#e3f3f9}#cp-locker .lk-srch button[disabled]{color:#8a97a0;cursor:not-allowed}#cp-locker .lk-srch small{display:block;color:#5a6b76}',
     '#cp-locker .lk-who{display:inline-block;font-size:.7rem;font-weight:700;padding:.1rem .45rem;border-radius:6px;background:#eaf0ff;color:#2b4aa0;margin-right:.35rem}',
     '#cp-locker .lk-lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.7rem}',
     '#cp-locker .lk-lc{border:1px solid var(--cp-line);border-radius:12px;padding:.9rem;background:#fff}',
@@ -283,7 +284,8 @@
     } else {
       h += '<div><label class="cp-lbl">Service (engagement)</label><select class="cp-in" id="lk-eng"><option value="">Service nahi - seedha client ko</option>' + so + '</select></div>';
       if (!preEmail) {
-        h += '<div style="grid-column:1/-1"><label class="cp-lbl">Client dhoondhiye (naam, client code ya mobile)</label><input class="cp-in" id="lk-cq" autocomplete="off" placeholder="kam se kam 3 akshar likhiye"><input type="hidden" id="lk-cc"><div id="lk-cr" class="lk-cr"></div></div>';
+        var pc = S.preCode || null;
+        h += '<div style="grid-column:1/-1"><label class="cp-lbl">Client dhoondhiye (naam, client code ya mobile)</label><input class="cp-in" id="lk-cq" autocomplete="off" placeholder="kam se kam 3 akshar likhiye" value="' + (pc ? esc(pc.name + ' (' + pc.code + ')') : '') + '"><input type="hidden" id="lk-cc" value="' + (pc ? esc(pc.code) : '') + '"><div id="lk-cr" class="lk-srch"></div></div>';
         if (S.docs && S.docs.approver) { h += '<div><label class="cp-lbl">Ya naye client ka email (sirf admin)</label><input class="cp-in" id="lk-ce" type="email"></div><div><label class="cp-lbl">Client ka naam</label><input class="cp-in" id="lk-cn"></div>'; }
       }
       h += '<div><label class="cp-lbl">Document type / section</label><select class="cp-in" id="lk-cat">' + typeOpts(false, S.preType || '') + '</select></div>';
@@ -346,6 +348,7 @@
     if (S.flash) { h += '<p class="cp-msg ' + S.flash[0] + '">' + esc(S.flash[1]) + '</p>'; }
     if (S.upOpen) { h += uploadForm(''); }
     h += pendingBox();
+    h += '<div class="lk-up lk-dir"><h3 style="margin:0 0 .25rem">Saare CGA clients (2,600+) &mdash; koi bhi client dhoondhiye</h3><div class="cp-meta" style="margin-bottom:.5rem">Naam, client code ya mobile ke 3 akshar likhiye. Har staff kisi bhi client ki <b>services set</b> kar sakta hai, <b>engagement sign</b> karwa sakta hai aur <b>documents upload</b> kar sakta hai (documents admin approval ke baad client ko dikhenge).</div><input class="cp-in" id="lk-dq" autocomplete="off" placeholder="jaise: aadvik, CGA-1744 ya 98019" value="' + esc(S.dq || '') + '" style="max-width:460px"><div id="lk-dr" class="lk-dr"></div></div>';
     if (S.hubSum) {
       var sm = S.hubSum;
       h += '<div class="lk-sum"><div class="lk-sb"><b>' + sm.open_tickets.length + '</b><span>Sawaal - jawab baaki</span></div><div class="lk-sb"><b>' + sm.pending_docreqs + '</b><span>Documents client se pending</span></div><div class="lk-sb"><b>' + sm.renewals_due.length + '</b><span>Renewals 30 din mein</span></div></div>';
@@ -355,7 +358,7 @@
     h += '<div class="cp-row" style="margin:.9rem 0 0"><input class="cp-in cp-search" id="lk-q" placeholder="Client ka naam ya email dhoondhiye..." value="' + esc(S.q) + '" style="max-width:420px"><span class="cp-meta">' + L.length + ' clients</span></div>';
     var q = S.q.toLowerCase();
     var F = q ? L.filter(function (c) { return (c.name + ' ' + c.email).toLowerCase().indexOf(q) >= 0; }) : L;
-    if (!F.length) { return h + '<div class="lk-empty">' + (q ? 'Is naam se koi client nahi mila.' : (r === 'staff' ? 'Abhi aapko koi client allot nahi hai.' : 'Abhi koi client nahi hai.')) + '</div>'; }
+    if (!F.length) { return h + '<div class="lk-empty">' + (q ? 'Is naam se koi client nahi mila.' : (r === 'staff' ? 'Abhi aapko koi client allot nahi hai. Upar "Saare CGA clients" mein kisi bhi client ko dhoondh kar kaam kariye.' : 'Abhi koi client nahi hai.')) + '</div>'; }
     h += '<div class="lk-grid">' + F.slice(0, 200).map(function (c) {
       return '<button class="lk-cc" data-cl="' + esc(c.email) + '"><div class="lk-ct"><span class="lk-av">' + esc(initials(c.name)) + '</span><div style="min-width:0"><b>' + esc(c.name) + '</b><small>' + esc(c.email) + '</small></div></div>' +
         '<div class="lk-chips"><span class="lk-chip">' + c.docs + ' documents</span><span class="lk-chip">' + c.creds + ' logins</span>' + (c.pending_work ? '<span class="lk-chip w">' + c.pending_work + ' kaam chal raha</span>' : '') + (c.groups ? '<span class="lk-chip" style="background:#eaf0ff;color:#2b4aa0">' + esc(c.groups) + '</span>' : '') + '</div></button>';
@@ -466,7 +469,7 @@
   function wire(box) {
     var el;
     if ((el = document.getElementById('lk-open'))) { el.onclick = function () { S.upOpen = !S.upOpen; S.flash = null; paint(); }; }
-    if ((el = document.getElementById('lk-x'))) { el.onclick = function () { S.upOpen = false; paint(); }; }
+    if ((el = document.getElementById('lk-x'))) { el.onclick = function () { S.upOpen = false; S.preCode = null; paint(); }; }
     if ((el = document.getElementById('lk-back'))) { el.onclick = function () { S.sel = null; S.upOpen = false; S.credForm = null; S.flash = null; paint(); }; }
     if ((el = document.getElementById('lk-q'))) { el.oninput = function () { S.q = this.value; paint(); }; }
     if ((el = document.getElementById('vf-open'))) { el.onclick = function () { S.credForm = S.credForm ? null : { show_client: false }; S.flash = null; paint(); }; }
@@ -585,7 +588,7 @@
           if (i >= total) {
             go.disabled = false;
             var tl = Object.keys(types).map(function (k) { return k + ' (' + types[k] + ')'; }).join(', ');
-            if (!fail.length) { S.upOpen = false; S.preType = ''; S.flash = ['k', (total > 1 ? total + ' documents upload ho gaye' : 'Document upload ho gaya') + (tl ? ': ' + tl : '') + (role() === 'client' ? '. CGA team ko alert chala gaya.' : (pend ? '. Admin approval ke baad client ko dikhenge (admin ko email gaya).' : '. Client ko ek email gaya.'))]; if (S.upFor) { var q = S.upFor; S.upFor = null; call(HUB, { action: 'docreq_done', item_id: q.item_id }).then(function () { loadAll(); }); } else { loadAll(); } }
+            if (!fail.length) { S.upOpen = false; S.preType = ''; S.preCode = null; S.flash = ['k', (total > 1 ? total + ' documents upload ho gaye' : 'Document upload ho gaya') + (tl ? ': ' + tl : '') + (role() === 'client' ? '. CGA team ko alert chala gaya.' : (pend ? '. Admin approval ke baad client ko dikhenge (admin ko email gaya).' : '. Client ko ek email gaya.'))]; if (S.upFor) { var q = S.upFor; S.upFor = null; call(HUB, { action: 'docreq_done', item_id: q.item_id }).then(function () { loadAll(); }); } else { loadAll(); } }
             else { say('lk-m', done + ' upload hue, ' + fail.length + ' nahi hue: ' + fail.join('; '), 'e'); if (done) { loadAll(); } }
             return;
           }
@@ -629,6 +632,28 @@
         }).catch(function () { b.disabled = false; b.textContent = t; });
       };
     });
+    var dq = box.querySelector('#lk-dq');
+    if (dq) {
+      var dt = null, dseq = 0;
+      var drun = function () {
+        var q = dq.value.trim(), outd = box.querySelector('#lk-dr');
+        S.dq = q; clearTimeout(dt);
+        if (q.length < 3) { outd.innerHTML = ''; return; }
+        dt = setTimeout(function () {
+          var my = ++dseq;
+          outd.innerHTML = '<div class="cp-meta">Dhoondh rahe hain...</div>';
+          call(DOCS, { action: 'clients', q: q }).then(function (r) {
+            if (my !== dseq) { return; }
+            var L = (r && r.ok && r.clients) || [];
+            if (!L.length) { outd.innerHTML = '<div class="cp-meta">' + esc((r && r.error) || 'Koi client nahi mila.') + '</div>'; return; }
+            outd.innerHTML = L.map(function (c) { return '<div class="lk-drow"><div><b>' + esc(c.name) + '</b> <span class="cp-meta">' + esc(c.code) + '</span><small>' + esc(c.mob || 'mobile record mein nahi') + '</small></div><div class="cp-row" style="margin:0"><a class="cp-btn o s" style="text-decoration:none" href="/kit-staff.html?q=' + encodeURIComponent(c.code) + '">Services &amp; Sign</a>' + (c.ok ? '<button class="cp-btn s" data-dsel="' + esc(c.code) + '" data-dnm="' + esc(c.name) + '">Documents upload</button>' : '<span class="cp-meta">mobile / email record update karwaiye</span>') + '</div></div>'; }).join('');
+            each(outd, '[data-dsel]', function (bt) { bt.onclick = function () { S.preCode = { code: bt.getAttribute('data-dsel'), name: bt.getAttribute('data-dnm') }; S.upOpen = true; S.flash = null; paint(); var f = document.getElementById('lk-f'); if (f) { f.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }; });
+          }).catch(function () { outd.innerHTML = '<div class="cp-meta">Network problem.</div>'; });
+        }, 350);
+      };
+      dq.oninput = drun;
+      if ((S.dq || '').length >= 3) { drun(); }
+    }
     var cq = box.querySelector('#lk-cq');
     if (cq) {
       var tmr = null, seq = 0;
