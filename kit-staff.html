@@ -66,6 +66,12 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
   var SHORT = { itr: 'ITR', ais: 'AIS/26AS', itc: 'IT consult', gstr: 'GST returns', gstrec: 'GST-books reco', gst2b: '2B/2A reco', gst9: 'GSTR-9', tds: 'TDS', acc: 'Accounts', roc: 'ROC', audit: 'Tax audit', notice: 'Notices' };
   function fyOpts() { var y = new Date().getFullYear(), m = new Date().getMonth(), cur = m >= 3 ? y : y - 1, o = ''; for (var i = 0; i < 4; i++) { var a = cur - i; o += '<option>FY ' + a + '-' + String(a + 1).slice(2) + '</option>'; } return o + '<option>Permanent</option>'; }
   function panel(r) {
+    if (OPEN.mode === 'pay') {
+      var dsv = (r.sk || []).map(function (k) { return SHORT[k] || k; }).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(', ').slice(0, 60) || 'Professional services';
+      return '<div class="xpb"><h4>Fee payment link: ' + esc(r.n) + '</h4><div class="row" style="flex-wrap:wrap;gap:6px"><input id="pamt" inputmode="numeric" placeholder="Amount Rs (GST sahit)" style="width:170px"><input id="pinv" placeholder="Invoice no." style="width:140px"><input id="psvc" value="' + esc(dsv) + '" placeholder="Service" style="min-width:220px"></div>'
+        + '<div class="row" style="margin-top:6px"><button class="btn o s" data-pay="copy">Link copy kariye</button>' + (r.m ? '<button class="btn w s" data-pay="wa">WhatsApp par bhejiye</button>' : '') + '<button class="btn o s" data-close="1">Band kariye</button></div>'
+        + '<p class="muted">Client is link se UPI / card / net banking se pay karega; amount aur invoice pehle se bhare honge. Payment CGA ke Razorpay account mein aata hai.</p><div id="pmsg"></div></div>';
+    }
     if (OPEN.mode === 'doc') {
       return '<div class="xpb"><h4>Documents upload: ' + esc(r.n) + '</h4>'
         + (r.c ? '<div class="row"><select id="dfy">' + fyOpts() + '</select><input type="file" id="dfi" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.doc,.docx,.xls,.xlsx,.csv,.txt,.zip,.json,.xml"><button class="btn s" id="dgo">Upload kariye</button><button class="btn o s" data-close="1">Band kariye</button></div><p class="muted">Har file max 8 MB. Document type file ke naam se apne aap section mein jayega. Ye documents <b>admin approval ke baad</b> hi client ko dikhenge.</p>' : '<p class="err">Is client ka client code nahi hai, isliye yahan se upload nahi hoga. Portal ke Document Locker se upload kariye.</p>')
@@ -125,7 +131,7 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
     document.getElementById('tb').innerHTML = part.map(function (r) {
       var stx = r.st === 'SIGNED' ? 'Signed ' + esc(r.sa) + (r.d3 === 'PENDING' ? '<br><span class="muted">DSC Deed baaki</span>' : '') : r.st === 'OPENED' ? 'Khola ' + esc(r.op) : r.st === 'SENT' ? 'Bheja ' + esc(r.se) + (r.w ? '<br>WhatsApp: ' + esc(r.w) : '') : r.st === 'DRAFT' ? 'Abhi nahi bheja' : esc(r.st);
       var live = r.st !== 'SIGNED' && r.st !== 'VOID';
-      var acts = (live ? '<button class="btn o s" data-svc="' + esc(r.t) + '">Services' + (r.cf ? ' &#10003;' : '') + '</button> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-doc="' + esc(r.t) + '">Documents</button> ' : '') + (r.st !== 'SIGNED' && r.st !== 'VOID' && r.m ? '<button class="btn w s" data-was="' + esc(r.t) + '" title="CGA ke official WhatsApp (Helpline 88600 84000) se sign link jayega">WhatsApp bhejiye</button> ' : '') + (r.st !== 'SIGNED' && r.st !== 'VOID' && (r.m || r.e) ? '<button class="btn s" data-as="' + esc(r.t) + '" title="Client phone par ho to unke saath form bhar kar, unke OTP se sign karwaiye">Sign karwaiye</button> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-cp="' + esc(r.t) + '">Link copy</button>' : '');
+      var acts = (live ? '<button class="btn o s" data-svc="' + esc(r.t) + '">Services' + (r.cf ? ' &#10003;' : '') + '</button> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-doc="' + esc(r.t) + '">Documents</button> ' : '') + (r.st !== 'SIGNED' && r.st !== 'VOID' && r.m ? '<button class="btn w s" data-was="' + esc(r.t) + '" title="CGA ke official WhatsApp (Helpline 88600 84000) se sign link jayega">WhatsApp bhejiye</button> ' : '') + (r.st !== 'SIGNED' && r.st !== 'VOID' && (r.m || r.e) ? '<button class="btn s" data-as="' + esc(r.t) + '" title="Client phone par ho to unke saath form bhar kar, unke OTP se sign karwaiye">Sign karwaiye</button> ' : '') + (r.st !== 'VOID' ? '<button class="btn o s" data-cp="' + esc(r.t) + '">Link copy</button>' : '') + (r.st !== 'VOID' ? ' <button class="btn o s" data-fee="' + esc(r.t) + '">Fee link</button>' : '');
       return '<tr><td><b>' + esc(r.n) + '</b><div class="muted">' + esc(r.c || r.k) + '</div></td><td>' + esc(r.m || '-') + (r.e ? '<div class="muted">email hai</div>' : '') + '</td><td>' + (r.sk || []).map(function (k) { return '<span class="tag">' + esc(SHORT[k] || k) + '</span>'; }).join('') + (r.cf ? '' : '<div class="muted">default, confirm baaki</div>') + (r.g ? '<div class="muted">GSTIN ' + esc(r.g) + '</div>' : '') + '</td><td><span class="st ' + esc(r.st) + '">' + esc(r.st) + '</span><div class="muted">' + stx + '</div></td><td class="a">' + acts + '</td></tr>' + (OPEN.t === r.t ? '<tr class="xp"><td colspan="5">' + panel(r) + '</td></tr>' : '');
     }).join('') || '<tr><td colspan="5" class="muted">Koi client nahi mila.</td></tr>';
     document.getElementById('pg').innerHTML = '<span class="muted">' + list.length + ' clients &middot; page ' + (F.page + 1) + ' / ' + pages + '</span>' + (F.page > 0 ? '<button class="btn o s" id="pv">Pichhla</button>' : '') + (F.page < pages - 1 ? '<button class="btn o s" id="nx">Agla</button>' : '');
@@ -232,6 +238,22 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
         if (then === 'wa') { mm.className = 'muted'; mm.textContent = 'WhatsApp bhej rahe hain...'; waOfficial([rr.t], function (y) { OPEN = { t: '', mode: '' }; shell(); draw(); flash(y); }); return; }
         OPEN = { t: '', mode: '' }; shell(); draw();
       }).catch(function () { sb.disabled = false; if (waWin) { waWin.close(); } mm.className = 'err'; mm.textContent = 'Network problem.'; });
+      return;
+    }
+    var fe = ev.target.closest && ev.target.closest('[data-fee]');
+    if (fe) { openP(fe.getAttribute('data-fee'), 'pay'); return; }
+    var pb = ev.target.closest && ev.target.closest('[data-pay]');
+    if (pb) {
+      var pr = rowOf(OPEN.t), pm = document.getElementById('pmsg'), how = pb.getAttribute('data-pay');
+      var amt = Math.round(Number(document.getElementById('pamt').value.replace(/[^0-9.]/g, ''))), inv = document.getElementById('pinv').value.replace(/[^A-Za-z0-9\/_-]/g, ''), svc = document.getElementById('psvc').value.trim();
+      if (!(amt >= 1)) { pm.className = 'err'; pm.textContent = 'Amount likhiye.'; return; }
+      if (inv.length < 2) { pm.className = 'err'; pm.textContent = 'Invoice number likhiye.'; return; }
+      if (svc.length < 3) { pm.className = 'err'; pm.textContent = 'Service likhiye.'; return; }
+      var plink = 'https://cgaindia.com/pay.html?amt=' + amt + '&inv=' + encodeURIComponent(inv) + '&svc=' + encodeURIComponent(svc);
+      if (how === 'copy') { try { navigator.clipboard.writeText(plink); pm.className = 'ok'; pm.textContent = 'Link copy ho gaya: ' + plink; } catch (x) { window.prompt('Link copy kariye', plink); } return; }
+      if (!window.confirm(pr.n + ' ko Rs ' + amt.toLocaleString('en-IN') + ' (invoice ' + inv + ') ka payment link WhatsApp par bhejna hai?')) { return; }
+      pb.disabled = true; pm.className = 'muted'; pm.textContent = 'Bhej rahe hain...';
+      call({ action: 'paylink', token: pr.t, amount: amt, invoice: inv, service: svc }).then(function (y) { pb.disabled = false; pm.className = y && y.ok ? 'ok' : 'err'; pm.textContent = (y && (y.msg || y.error)) || 'Network problem.'; }).catch(function () { pb.disabled = false; pm.className = 'err'; pm.textContent = 'Network problem.'; });
       return;
     }
     if (ev.target.id === 'rm-show') { remList(); return; }
