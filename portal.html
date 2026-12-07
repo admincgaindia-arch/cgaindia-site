@@ -827,6 +827,25 @@ fbq('init','1350244116690583');fbq('track','PageView');
     return '<div class="cp-scroll"><table class="cp-tbl"><tr><th>Date</th><th>Invoice</th>' + (admin ? '<th>Client</th>' : '') + '<th>Service</th><th style="text-align:right">Amount</th></tr>' + rows.map(function (r) { return '<tr><td>' + esc(r.date) + '</td><td>' + esc(r.doc_no) + '</td>' + (admin ? '<td>' + esc(r.name) + '<div class="cp-meta">' + esc(r.email) + '</div></td>' : '') + '<td>' + esc(r.service) + '</td><td style="text-align:right">' + rs(r.amount) + '</td></tr>'; }).join('') + '</table></div>';
   }
   function filtered() { var q = filt.toLowerCase(); return (D.engagements || []).filter(function (e) { return !q || JSON.stringify([e.eng_id, e.service, e.client, e.email, e.mobile, e.assigned_to, e.status]).toLowerCase().indexOf(q) >= 0; }); }
+  var perfP = 1, perfD = null, perfAt = 0;
+  function perfDraw() {
+    var box = document.getElementById('perf-box'); if (!box || !perfD) { return; }
+    if (!perfD.ok) { box.innerHTML = '<p class="cp-msg e">' + esc(perfD.error || 'Report nahi khula.') + '</p>'; return; }
+    var i = perfP, F = perfD.firm || {}, lbl = ['aaj', 'pichhle 7 din', 'pichhle 30 din'][i];
+    var signedP = [F.signedT, F.signed7, F.signed30][i];
+    var pct = F.kits ? Math.round(F.signed * 1000 / F.kits) / 10 : 0;
+    var L = (perfD.staff || []).slice().sort(function (a, c) { return c.score[i] - a.score[i] || a.name.localeCompare(c.name); });
+    var top = L.length && L[0].score[i] > 0 ? L[0] : null;
+    var h = '<div class="cp-kpis" style="margin-bottom:.8rem"><div class="cp-kpi"><small>Sign hue (' + lbl + ')</small><b>' + (signedP || 0) + '</b></div><div class="cp-kpi"><small>Kul signed</small><b>' + (F.signed || 0) + ' / ' + (F.kits || 0) + ' (' + pct + '%)</b></div><div class="cp-kpi"><small>Khola, sign baaki</small><b>' + (F.opened || 0) + '</b></div><div class="cp-kpi"><small>Abhi nahi bheja</small><b>' + (F.draft || 0) + '</b></div><div class="cp-kpi"><small>Docs approval baaki</small><b>' + (F.pendingDocs || 0) + '</b></div></div>';
+    if (top) { h += '<p style="margin:0 0 .6rem;background:#fff7e0;border:1px solid #f1d58a;border-radius:8px;padding:.5rem .7rem">&#127942; <b>' + esc(top.name) + '</b> ' + lbl + ' mein sabse aage (' + top.score[i] + ' points).</p>'; }
+    h += '<div class="cp-scroll"><table class="cp-tbl"><tr><th>#</th><th>Staff</th><th>Services set</th><th>Sign karwaye</th><th>WhatsApp bheje</th><th>Docs upload</th><th>Points</th><th>Last login</th></tr>' + L.map(function (s, n) { var z = s.score[i] === 0; return '<tr' + (z ? ' style="color:#8a97a0"' : '') + '><td>' + (n + 1) + '</td><td><b>' + esc(s.name) + '</b></td><td>' + s.svc[i] + '</td><td>' + s.sign[i] + '</td><td>' + s.wa[i] + '</td><td>' + s.up[i] + '</td><td><b>' + s.score[i] + '</b></td><td>' + esc(s.last || '-') + '</td></tr>'; }).join('') + '</table></div>';
+    h += '<p class="cp-meta" style="margin-top:.6rem">Points: services confirm = 1, staff ki madad se sign = 3, WhatsApp sign link = 1, document upload = 1. Grey naam = is period mein koi kaam nahi.</p>';
+    box.innerHTML = h;
+  }
+  function perfLoad() {
+    if (perfD && Date.now() - perfAt < 60000) { perfDraw(); return; }
+    fetch('https://cga.app.n8n.cloud/webhook/cga-portal-perf', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token: S.token }) }).then(function (x) { return x.json(); }).then(function (x) { perfD = x; perfAt = Date.now(); perfDraw(); }).catch(function () { var box = document.getElementById('perf-box'); if (box) { box.innerHTML = '<p class="cp-msg e">Network error. Refresh kariye.</p>'; } });
+  }
   function render() {
     var r = D.role, t = D.totals || {}, h = header();
     if (r === 'client') {
@@ -840,6 +859,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
       if (r === 'admin') { k = [['Clients', t.clients], ['Engagements', t.engagements], ['Active', t.active], ['Unassigned', t.unassigned, t.unassigned > 0], ['This month', rs(t.revenue_month)], ['Pending dues', rs(t.pending), t.pending > 0]]; }
       h += kpis(k);
       var tabs = [['work', (r === 'admin' || r === 'senior') ? 'All engagements' : 'Mera kaam']];
+      if (r === 'admin' || r === 'senior') { tabs.push(['perf', 'Staff ka kaam']); }
       if (r === 'admin') { tabs.push(['pay', 'Payments']); tabs.push(['team', 'Team']); tabs.push(['viewas', 'Kisi ka dashboard']); }
       h += '<div class="cp-tabs">' + tabs.map(function (x) { return '<button class="cp-tab' + (tab === x[0] ? ' on' : '') + '" data-tab="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
       if (tab === 'work') {
@@ -848,6 +868,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
         h += L.length ? L.map(function (e) { return engCard(e, r); }).join('') : '<div class="cp-card"><p class="cp-meta">' + (r === 'staff' ? 'Abhi aapko koi kaam allot nahi hai.' : 'Koi record nahi.') + '</p></div>';
       } else if (tab === 'pay') {
         h += '<div class="cp-card"><div class="cp-kpis" style="margin-bottom:.6rem"><div class="cp-kpi"><small>Is mahine</small><b>' + rs(t.revenue_month) + '</b></div><div class="cp-kpi"><small>Total online</small><b>' + rs(t.revenue_all) + '</b></div></div>' + payTable(D.payments, true) + '</div>';
+      } else if (tab === 'perf') {
+        h += '<div class="cp-card"><div class="cp-row" style="justify-content:space-between"><h2 style="margin:0;font-size:1.15rem">Staff ka kaam (Client Documentation &amp; Documents)</h2><div class="cp-row" style="gap:.3rem">' + [['0', 'Aaj'], ['1', '7 din'], ['2', '30 din']].map(function (x) { return '<button class="cp-btn ' + (String(perfP) === x[0] ? '' : 'o ') + 's" data-pp="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div></div><div id="perf-box" style="margin-top:.8rem"><p class="cp-meta">Load ho raha hai...</p></div></div>';
       } else if (tab === 'viewas') {
         var SL = (D.staff || []).filter(function (s) { return String(s.name || '').indexOf('(temp)') < 0 && String(s.active || '') !== 'no' && String(s.role || '') !== 'admin'; });
         h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Kisi ka bhi dashboard dekhiye (admin)</h2><p class="cp-meta">Staff ya client ka dashboard bilkul waisa hi khulega jaisa unhe dikhta hai. Wahan aap kaam ka status, documents, services, sign &mdash; sab kuch dekh aur badal sakte hain. Upar peeli patti se wapas admin par aa jayenge. Har baar ka record admin audit mein rehta hai.</p>'
@@ -884,6 +906,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
       };
     }
     document.getElementById('cp-ref').onclick = dash;
+    if (document.getElementById('perf-box')) { perfLoad(); }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-pp]'), function (b) { b.onclick = function () { perfP = Number(b.getAttribute('data-pp')); render(); }; });
     Array.prototype.forEach.call(document.querySelectorAll('[data-tab]'), function (b) { b.onclick = function () { tab = b.getAttribute('data-tab'); render(); }; });
     var q = document.getElementById('cp-q');
     if (q) { q.oninput = function () { filt = q.value; var pos = q.selectionStart; render(); var q2 = document.getElementById('cp-q'); q2.focus(); q2.setSelectionRange(pos, pos); }; }
