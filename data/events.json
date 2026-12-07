@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T01:13:33.960Z",
- "today": "2026-12-06",
+ "updated": "2026-12-07T01:13:32.031Z",
+ "today": "2026-12-07",
  "count": 59,
  "events": [
   {
@@ -32,7 +32,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "CA firm owners ke liye log aur growth manage karne par webinar hai.",
+   "about": "CA firms ke liye growth aur team management par webinar hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -100,13 +100,13 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "GST case law par monthly webinar series professionals ke liye.",
+   "about": "GST case laws par monthly webinar series professionals ke liye.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
   },
   {
-   "title": "PDC's DNA Webinar #22 - “Understanding ICAI’s Guidelines on Tenders: The Ethical and Regulatory Framework”",
+   "title": "PDC's DNA Webinar #22 – Understanding ICAI’s Guidelines on Tenders: The Ethical and Regulatory Framework",
    "org": "ICAI - Professional Development Committee (PDC)",
    "start": "2026-12-08",
    "end": "",
@@ -202,7 +202,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "AOC-4 aur MGT-7 forms par stakeholder consultation webinar professionals ke liye.",
+   "about": "AOC-4 aur MGT-7 forms par stakeholder consultation webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -219,7 +219,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Foreign assets disclosure scheme par professionals ke liye awareness webinar.",
+   "about": "Foreign assets disclosure scheme par professionals ke liye webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -253,7 +253,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Audit opinion aur key matters communicate karne par professionals ke liye webinar.",
+   "about": "Audit opinion aur key audit matters par professionals ke liye webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -270,13 +270,13 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "PLI 2.0 policy awareness aur industry readiness par Kanpur mein event.",
+   "about": "PLI 2.0 policy awareness aur industry readiness par Kanpur me event.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
   },
   {
-   "title": "Webinar on \"Unlocking Public Assets: Asset Monetisation and the Future of Public Finance in India\"",
+   "title": "Webinar on 'Unlocking Public Assets: Asset Monetisation and the Future of Public Finance in India'",
    "org": "ICAI - Public & Government Financial Management Committee (PGFMC)",
    "start": "2026-12-10",
    "end": "",
@@ -355,7 +355,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Insolvency resolution process mein information utilities ka role par webinar.",
+   "about": "Insolvency resolution process par information utilities ka role webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -379,7 +379,7 @@
   },
   {
    "title": "Machma Expo 2026 Chandigarh",
-   "org": "Allevents Chandigarh Business",
+   "org": "Allevents",
    "start": "2026-12-11",
    "end": "",
    "time": "11:00 PM onwards",
@@ -389,7 +389,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Chandigarh mein Machma Expo manufacturing aur trade ke liye.",
+   "about": "Machma Expo Chandigarh me manufacturing aur trade ke liye hai.",
    "link": "https://allevents.in/chandigarh/business",
    "source_name": "Allevents Chandigarh Business",
    "src": "auto"
@@ -474,7 +474,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "PLI 2.0 policy awareness aur industry readiness par Vizag mein event.",
+   "about": "PLI 2.0 policy awareness aur industry readiness par Vizag me event.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -491,7 +491,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "PLI 2.0 policy awareness aur industry readiness par Chennai mein event.",
+   "about": "PLI 2.0 policy awareness aur industry readiness par Chennai me event.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -525,7 +525,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Audit mein AI ke use par professionals ke liye webinar.",
+   "about": "Audit me AI ke use par professionals ke liye webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -542,7 +542,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Industry 5.0 aur technology par business owners ke liye summit.",
+   "about": "Industry 5.0 aur technology innovation par summit New Delhi me.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -554,12 +554,12 @@
    "end": "",
    "time": "",
    "mode": "Offline",
-   "city": "Bangalore",
+   "city": "Bengaluru",
    "topic": "Export & Trade",
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "PLI 2.0 policy awareness aur industry readiness par Bangalore mein event.",
+   "about": "PLI 2.0 policy awareness aur industry readiness par Bangalore me event.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -593,7 +593,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Audit mein modified opinions aur emphasis of matter par webinar.",
+   "about": "Audit reports me modified opinions aur emphasis of matter par webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -610,7 +610,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "SMEs ke liye IPO aur equity financing par event.",
+   "about": "SMEs ke liye IPO aur equity financing par event New Delhi me.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -627,7 +627,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "FEMA aur global transaction practice par CAs ke liye webinar.",
+   "about": "FEMA aur global transactions par CAs ke liye learning opportunity.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -644,7 +644,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Corporate restructuring aur succession planning par business owners ke liye seminar.",
+   "about": "Corporate restructuring aur succession planning par seminar New Delhi me.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -661,7 +661,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "PLI 2.0 policy awareness aur industry readiness par Chandigarh mein event.",
+   "about": "PLI 2.0 policy awareness aur industry readiness par Chandigarh me event.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -695,14 +695,14 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "CIRP mein interim finance aur risk assessment par professionals ke liye webinar.",
+   "about": "CIRP me interim finance aur risk assessment par professionals ke liye webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
   },
   {
    "title": "The GSI Expo 2026",
-   "org": "Allevents Noida Business",
+   "org": "Allevents",
    "start": "2026-12-18",
    "end": "",
    "time": "09:00 AM onwards",
@@ -712,7 +712,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Noida mein GSI Expo manufacturing aur trade ke liye.",
+   "about": "GSI Expo me trade aur business networking Noida me.",
    "link": "https://allevents.in/noida/business",
    "source_name": "Allevents Noida Business",
    "src": "auto"
@@ -804,7 +804,7 @@
   },
   {
    "title": "EV EXPO DELHI 2026",
-   "org": "Allevents Delhi Business",
+   "org": "Allevents",
    "start": "2026-12-23",
    "end": "",
    "time": "10:00 AM onwards",
@@ -814,7 +814,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "EV industry aur technology par Delhi mein expo business owners ke liye.",
+   "about": "EV industry aur technology par expo New Delhi me business ke liye.",
    "link": "https://allevents.in/new%20delhi/business",
    "source_name": "Allevents Delhi Business",
    "src": "auto"
@@ -916,7 +916,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Liquidation mein asset monetisation aur creditor recovery par webinar.",
+   "about": "Liquidation me asset monetisation aur creditor recoveries par webinar.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
