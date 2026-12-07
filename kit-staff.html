@@ -98,9 +98,12 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
       + '<div class="card" style="margin-top:14px"><div class="filters"><input id="q" type="search" placeholder="Naam, client code ya mobile se dhoondhiye" value="' + esc(F.q) + '"><select id="sv"><option value="">Saari services</option><option value="itr">Income Tax</option><option value="gst">GST</option><option value="tds">TDS</option><option value="acc">Accounts</option><option value="roc">ROC</option></select></div>'
       + '<p class="muted" style="margin:10px 0 0"><b>Kaise kaam karein:</b> client dhoondhiye &rarr; <b>Services</b> kholiye (Income Tax sabko default, GST wale ko GST bhi; client se poochh kar sahi kariye) &rarr; "Save karke Sign karwaiye" ya "Save karke WhatsApp link bhejiye". <b>Documents</b> se us client ke papers upload kariye (admin approval ke baad client ko dikhenge).</p><p class="muted" style="margin:6px 0 0"><b>Sign karwaiye:</b> client phone par ho ya office mein aaye to us client ke saamne "Sign karwaiye" dabaiye, details bhariye, OTP client ke registered WhatsApp / email par jayega; client se OTP poochh kar sign kariye. Aapka naam (aapke login se) signed copy mein "assisted by" ke roop mein apne aap aayega.</p><p class="muted" style="margin:6px 0 0">Pehle un clients ko bhejiye jinka DSC ya portal login CGA ke paas hai (GST / ROC / TDS wale). "WhatsApp bhejiye" dabane par CGA ke official WhatsApp (Helpline 88600 84000) se client ko sign link chala jayega aur status "Bheja" ho jayega, aapke naam ke saath. Email wale clients ko form se bhejiye, unhe 3 reminder apne aap jayenge.</p></div>'
       + ((SS && String(SS.role || '').toLowerCase() === 'admin') ? '<div class="card"><b>Admin:</b> <button class="btn w s" id="wa50">Is list ke agle 50 clients ko WhatsApp bhejiye</button> <span class="muted">Sirf woh DRAFT clients jinki services confirm hain, mobile hai aur pehle WhatsApp nahi gaya. Bhejne se pehle poochha jayega.</span></div>' : '')
+      + ((SS && String(SS.role || '').toLowerCase() === 'admin') ? remCard() : '')
       + '<div class="card" id="flash" style="display:none"></div>'
       + '<div class="card"><table><thead><tr><th>Client</th><th>Mobile</th><th>Services</th><th>Status</th><th></th></tr></thead><tbody id="tb"></tbody></table><div class="pager" id="pg"></div></div>';
     document.getElementById('sv').value = F.sv;
+    var rp = document.getElementById('rm-pick');
+    if (rp) { rp.onchange = function () { var L = dues(), x = L[Number(rp.value)]; if (rp.value === 'c' || rp.value === '') { document.getElementById('rm-l').value = ''; document.getElementById('rm-d').value = ''; return; } if (x) { document.getElementById('rm-l').value = x.label; document.getElementById('rm-d').value = x.due; document.getElementById('rm-a').value = x.aud; document.getElementById('rm-list').innerHTML = ''; } }; }
     document.getElementById('q').oninput = function () { F.q = this.value; F.page = 0; draw(); };
     document.getElementById('sv').onchange = function () { F.sv = this.value; F.page = 0; draw(); };
     Array.prototype.forEach.call(document.querySelectorAll('.stat'), function (el) { el.onclick = function () { F.st = el.getAttribute('data-st'); F.page = 0; shell(); draw(); }; });
@@ -133,6 +136,51 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
   function waSend(r) {
     window.open('https://wa.me/91' + encodeURIComponent(r.m) + '?text=' + encodeURIComponent(waText(r)), '_blank', 'noopener');
     if (r.st === 'DRAFT') { r.st = 'SENT'; r.se = new Date().toISOString().slice(0, 10); call({ action: 'sent', token: r.t }).catch(function () {}); }
+  }
+  var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var REM = { i: -1, aud: '', sel: {} };
+  function fmtD(d) { return d.getDate() + ' ' + MON[d.getMonth()].slice(0, 3) + ' ' + d.getFullYear(); }
+  function dues() {
+    var t = new Date(); t.setHours(0, 0, 0, 0); var L = [];
+    function push(d, label, aud) { if (d >= t && d - t <= 62 * 86400000) { L.push({ d: d, label: label, due: fmtD(d), aud: aud }); } }
+    for (var k = 0; k < 3; k++) {
+      var y = t.getFullYear(), m = t.getMonth() + k, pm = new Date(y, m - 1, 1), pn = MON[pm.getMonth()] + ' ' + pm.getFullYear();
+      push(new Date(y, m, pm.getMonth() === 2 ? 30 : 7), 'TDS / TCS jama karna (' + pn + ')', 'tds');
+      push(new Date(y, m, 11), 'GSTR-1 (' + pn + ')', 'gst');
+      push(new Date(y, m, 20), 'GSTR-3B (' + pn + ')', 'gst');
+      var mm = new Date(y, m, 1).getMonth(), yy = new Date(y, m, 1).getFullYear();
+      if ([0, 3, 6, 9].indexOf(mm) >= 0) { var q = ['Oct-Dec ' + (yy - 1), 'Jan-Mar ' + yy, 'Apr-Jun ' + yy, 'Jul-Sep ' + yy][[0, 3, 6, 9].indexOf(mm)]; push(new Date(yy, mm, 13), 'GSTR-1 QRMP (' + q + ')', 'gst'); push(new Date(yy, mm, 24), 'GSTR-3B QRMP (' + q + ')', 'gst'); }
+      if ([0, 4, 6, 9].indexOf(mm) >= 0) { var tq = { 0: 'Q3 Oct-Dec ' + (yy - 1), 4: 'Q4 Jan-Mar ' + yy, 6: 'Q1 Apr-Jun ' + yy, 9: 'Q2 Jul-Sep ' + yy }[mm]; push(new Date(yy, mm + 1, 0), 'TDS / TCS return ' + tq, 'tds'); }
+      if ([2, 5, 8, 11].indexOf(mm) >= 0) { push(new Date(yy, mm, 15), 'Advance tax kist (' + { 2: '4th, 100%', 5: '1st, 15%', 8: '2nd, 45%', 11: '3rd, 75%' }[mm] + ')', 'itr'); }
+      if (mm === 6) { push(new Date(yy, 6, 31), 'ITR (salary / non-business) AY ' + yy + '-' + String(yy + 1).slice(2), 'itr'); }
+      if (mm === 7) { push(new Date(yy, 7, 31), 'ITR (non-audit business) AY ' + yy + '-' + String(yy + 1).slice(2), 'itr'); }
+      if (mm === 9) { push(new Date(yy, 9, 31), 'ITR (audit cases) AY ' + yy + '-' + String(yy + 1).slice(2), 'itr'); }
+      if (mm === 11) { push(new Date(yy, 11, 31), 'GSTR-9 / 9C annual return FY ' + (yy - 1) + '-' + String(yy).slice(2), 'gst'); }
+    }
+    L.sort(function (a, b) { return a.d - b.d; });
+    return L.filter(function (x, i) { return L.findIndex(function (z) { return z.label === x.label && z.due === x.due; }) === i; });
+  }
+  function remAud(r, aud) { var k = (r.sk || []).join(' '); return aud === 'all' ? true : aud === 'gst' ? (/gst/.test(k) || !!r.g) : aud === 'tds' ? /tds/.test(k) : /itr/.test(k); }
+  function remCard() {
+    var L = dues();
+    return '<div class="card" id="remc"><b>Compliance reminder (admin):</b> <span class="muted">Due date se pehle clients ko CGA ke official WhatsApp par reminder. Aap compliance chuniye, list check kariye, phir bhejiye.</span>'
+      + '<div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px"><select id="rm-pick" style="min-width:260px"><option value="">Compliance chuniye</option>' + L.map(function (x, i) { return '<option value="' + i + '">' + esc(x.due + ' : ' + x.label) + '</option>'; }).join('') + '<option value="c">Apna likhiye...</option></select>'
+      + '<input id="rm-l" placeholder="Compliance ka naam" style="min-width:220px"><input id="rm-d" placeholder="Due date (jaise 20 Dec 2026)" style="width:170px">'
+      + '<select id="rm-a"><option value="gst">GST clients</option><option value="tds">TDS clients</option><option value="itr">Income Tax clients</option><option value="all">Sabhi clients</option></select>'
+      + '<select id="rm-s"><option value="">Sabhi status</option><option value="SIGNED">Sirf signed clients</option></select>'
+      + '<button class="btn o s" id="rm-show">Clients dikhaiye</button></div><div id="rm-list"></div></div>';
+  }
+  function remList() {
+    var lab = document.getElementById('rm-l').value.trim(), due = document.getElementById('rm-d').value.trim(), aud = document.getElementById('rm-a').value, sst = document.getElementById('rm-s').value, box = document.getElementById('rm-list');
+    if (lab.length < 4 || due.length < 4) { box.innerHTML = '<p class="err">Compliance ka naam aur due date likhiye.</p>'; return; }
+    var key = (lab + '@' + due).toLowerCase();
+    var all = ROWS.filter(function (r) { return r.st !== 'VOID' && r.m && (!sst || r.st === sst) && remAud(r, aud); });
+    var done = all.filter(function (r) { return String(r.dr || '').toLowerCase().indexOf(key) >= 0; }).length;
+    var L = all.filter(function (r) { return String(r.dr || '').toLowerCase().indexOf(key) < 0; });
+    REM.list = L; REM.sel = {}; L.slice(0, 100).forEach(function (r) { REM.sel[r.t] = 1; });
+    box.innerHTML = '<p class="muted" style="margin:8px 0 4px"><b>' + L.length + '</b> clients bache hain' + (done ? ' (' + done + ' ko pehle hi bhej chuke)' : '') + '. Ek baar mein 100 tak jayenge; pehle 100 chune hue hain, jinhe nahi bhejna unka tick hataiye.</p>'
+      + '<div style="max-height:260px;overflow:auto;border:1px solid #e3eaef;border-radius:8px;padding:6px">' + L.slice(0, 300).map(function (r, i) { return '<label style="display:block;padding:2px 0"><input type="checkbox" data-rt="' + esc(r.t) + '"' + (i < 100 ? ' checked' : '') + '> ' + esc(r.n) + ' <span class="muted">' + esc(r.c || '') + ' &middot; ' + esc(r.st) + '</span></label>'; }).join('') + (L.length > 300 ? '<p class="muted">... aur ' + (L.length - 300) + ' (agle round mein)</p>' : '') + '</div>'
+      + '<div class="row" style="margin-top:8px"><button class="btn w s" id="rm-go">Chune hue clients ko reminder bhejiye</button></div>';
   }
   function flash(y) { var el = document.getElementById('flash'); if (!el) { return; } el.className = y && y.ok ? 'card ok' : 'card err'; el.style.display = 'block'; el.textContent = (y && (y.msg || y.error)) || 'Network problem. Dobara try kariye.'; el.scrollIntoView({ block: 'nearest' }); }
   function waOfficial(toks, cb) {
@@ -184,6 +232,20 @@ tr.xp td{background:#f7fbfd;border-bottom:2px solid #cfe3ee}
         if (then === 'wa') { mm.className = 'muted'; mm.textContent = 'WhatsApp bhej rahe hain...'; waOfficial([rr.t], function (y) { OPEN = { t: '', mode: '' }; shell(); draw(); flash(y); }); return; }
         OPEN = { t: '', mode: '' }; shell(); draw();
       }).catch(function () { sb.disabled = false; if (waWin) { waWin.close(); } mm.className = 'err'; mm.textContent = 'Network problem.'; });
+      return;
+    }
+    if (ev.target.id === 'rm-show') { remList(); return; }
+    if (ev.target.getAttribute && ev.target.getAttribute('data-rt')) { var tt = ev.target.getAttribute('data-rt'); if (ev.target.checked) { REM.sel[tt] = 1; } else { delete REM.sel[tt]; } return; }
+    if (ev.target.id === 'rm-go') {
+      var toks = Object.keys(REM.sel), lab2 = document.getElementById('rm-l').value.trim(), due2 = document.getElementById('rm-d').value.trim();
+      if (!toks.length) { flash({ ok: false, error: 'Koi client nahi chuna.' }); return; }
+      if (toks.length > 100) { flash({ ok: false, error: 'Ek baar mein 100 se zyada nahi. Kuch tick hataiye.' }); return; }
+      if (!window.confirm(toks.length + ' clients ko WhatsApp reminder jayega:\n\n"' + lab2 + '" ki aakhri tareekh ' + due2 + '\n\nBhejein?')) { return; }
+      var gb = ev.target; gb.disabled = true; gb.textContent = 'Bhej rahe hain (' + toks.length + ')...';
+      call({ action: 'remind', tokens: toks, label: lab2, due: due2 }).then(function (y) {
+        if (y && y.sent) { var tag = lab2 + '@' + due2; toks.forEach(function (t) { var r = rowOf(t); if (r) { r.dr = tag + ' | ' + (r.dr || ''); } }); }
+        flash(y); remList();
+      }).catch(function () { flash(null); gb.disabled = false; });
       return;
     }
     var ws = ev.target.closest && ev.target.closest('[data-was]');
