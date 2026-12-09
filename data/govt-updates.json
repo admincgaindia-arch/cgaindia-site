@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-08T02:31:21.155Z",
+  "last_updated": "2026-12-09T02:31:14.752Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "MSME & Scheme",
+          "authority": "PMEGP",
+          "ref": "",
+          "headline": "₹1,000 crore PMEGP subsidy for 11,333 micro enterprises",
+          "what": "Sarkar ne ₹1,000 crore PMEGP subsidy release ki hai taaki 11,333 naye micro enterprises ko support ho sake.",
+          "who": "Naye micro enterprises jo PMEGP scheme ke under registered hain.",
+          "action": "PMEGP portal par apni subsidy release ki detail check karo. Subsidy amount use business mein lagao.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTBPdFRaSGRQTEdBMFRtUTY5NWZyS3Vtb2ZrSFhYYnZxd0tLS3V0NTNBX2NmS2lvc3lzVEpGSGxVVWdyaDNVUHBPazVtdVRUUDhQa0xaVG5paVhnR1BtLWZqbjFmeG9NN1FSMlJnUW01TVdnVnZaSnJybVVETFlFQVpvel90aVpLcTllX2M3Ukp6TXpqdTRPVnQxUV9aZ1pSOXdOLWRFYnNENHo3bkhpVVVpYjU0aGt2T2stVFFlQUFndw?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "",
+          "ref": "",
+          "headline": "GST RCM e-invoice & 14-digit e-way bill rules update",
+          "what": "December 2026 GST update: Mandatory RCM self-invoice IRN, Metro Rail transport, 14-digit e-way bills aur ERP compliance 2027 se lagu honge.",
+          "who": "Jo GST mein RCM follow karte hain, Metro Rail transport wale, e-way bill generate karne wale businesses.",
+          "action": "RCM self-invoice IRN, ERP system, aur nayi e-way bill rules ki compliance January 2027 tak setup karo.",
+          "deadline": "January 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-update-december-2026-rcm-invoicing-bill-rules.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "MSME & Scheme",
+          "authority": "Delhi Govt",
+          "ref": "",
+          "headline": "Vehicle Scrapping Policy 2026: ₹10,000 tak incentive milega",
+          "what": "Delhi ki Vehicle Scrapping Policy 2026 ke tahat purane gaadiyon ko scrap karne par ₹10,000 tak ka incentive milega.",
+          "who": "Delhi ke wo vehicle owners jo apni old vehicle scrap karna chahte hain.",
+          "action": "Policy ke rules check karo aur scrap certificate lekar incentive claim karo.",
+          "deadline": "",
+          "source_name": "The Impressive Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFOdFVCNjVKMGFvY2ZBV0pWd3NEQ0V5Qk5Qc1Q3VndlZ2pMN3hLa1owTm1tU3BHNHA4WkRSSnNIaHJvTlc1dnNqTE9GUWlEWHFTZFMtYTVwZklmU1dHWnl3VTEwbU8tczJPMWhxQlJBbXpJcjlOR042M1p5ZFpoc2hGZWxzbWw1WXc?oc=5"
+        },
+        {
+          "jur": "Jammu and Kashmir",
+          "cat": "Other",
+          "authority": "J&K Govt",
+          "ref": "",
+          "headline": "Ease of Doing Business rules: J&K mein major relaxations",
+          "what": "J&K sarkar ne nayi Ease of Doing Business rules notify kiye hain, jinmein bade regulatory relaxations diye gaye hain.",
+          "who": "Jammu & Kashmir ke sabhi businesses aur entrepreneurs.",
+          "action": "Naye rules aur relaxations ka benefit lene ke liye notification ka detail study karo.",
+          "deadline": "",
+          "source_name": "Greater Kashmir",
+          "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdUcxeHA1VW5UR0gwQmMyaElsWFBVcWZTQTQ5SUo4VjNpUVBNU0NZTzlHNWs3US1DRGRKXzlGeGZXSlhnNk9Tc3RkTG15ZzdfY05WMnZaZW5FeVZOWDl4Yi1qQU5neTBIVlpTbVMtX2VaY0ZWNlpQeDFKc3pRT3RoVVpXRWNYaGthZ3QzYWNHdGxQYjdtR2lCMGNGSHlIekMzOHg5czFnV254ZlhZLUFZWlNNVHlaWFlZU0ZtOXgwU1VDTUtINnN0MnppV3EyODjSAdQBQVVfeXFMT2tLVzhhUnJyQzdYV29XY0g0eUJ2NjFTLW94S2R6UFBYRWVqbmZRVmlVdTIyaUVidGNCa0xhQ0FXeXVPSWdfaGRwdGNLT3ZqY3R1X1ZZTlR3MW56ZHQwWUhOMGJFdklOaDRvYVQ4RWlicmo0b1VlM3JvMlZjc2ZHYUxyXzlRUmJyMG9Sbk9Bb1lSZnphUG91WTFkaWRNTUhkblIxNWJHMVRBX1p5ZmVfLVdVVUc5S1lhby0zbjc0Qy1xWXFFRV9QR0pkV0lUWEZzTXUydEI?oc=5"
+        },
+        {
+          "jur": "Rajasthan",
+          "cat": "GST",
+          "authority": "Rajasthan AAR",
+          "ref": "",
+          "headline": "18% GST on imported dog food & chaff cutter blades",
+          "what": "Rajasthan AAR ne decide kiya: imported dog food par 18% GST lagega, chahe branding kuch bhi ho. Chaff cutter blades par bhi 18% GST hai (HSN 82084000).",
+          "who": "Dog food importers/suppliers aur chaff cutter blades bechne wale.",
+          "action": "Apni billing mein 18% GST ka rate correct lagayein. Input/output GST calculation accordingly karein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/imported-dog-food-attracts-18-percent-gst-domestic-supply-irrespective-branding-rajasthan-aar.html"
+        },
+        {
+          "jur": "Tamil Nadu",
+          "cat": "MSME & Scheme",
+          "authority": "Tamil Nadu Govt",
+          "ref": "",
+          "headline": "TN: Electric auto lene par ₹75,000 subsidy announced",
+          "what": "Tamil Nadu sarkar ne electric auto purchases par ₹75,000 ki subsidy announce ki hai.",
+          "who": "Tamil Nadu mein electric auto kharidne wale buyers.",
+          "action": "Subsidy ka labh lene ke liye state EV scheme ki details check karo aur purchase ke time apply karo.",
+          "deadline": "",
+          "source_name": "DT Next",
+          "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWZVZUhsc2JDVE1EcFRVcE1kTExMb0dFU1o4TldkNnlHV2V5QTlCQThrZzNFbHZkaG5FTE9oRjlDV0drNFoxSXIxWWVqUWctNkpXNm56NVVKc09GX1VUbFE3NVhtYnhMa3NsVE9kWTZYSjVoNmVMRExPdS12a29USHN2ZjJqOG5qWms5dl9UT1VMaWtOenR6UVBPYm1XQWQ5SjJXOdIBsgFBVV95cUxNU25VWUt4V3hzLWdETEx5WjZZUVRTYXlHanhfYVotZ1ZCdjltR1pPMnpTT3l1Z09PQVl4NkgtR3lWSi03YjhTT3dlLVl6ZnFuVHhUcVVQaHhlWHhoR3hWRFBLOV8yTGJGR1EycUk0THJCeWJBV1BDQW5KQ0lwZmZKOXF0Qm1vWFFHVmhoYUJ4dzAyZzh3RDlfaVAxNWMtMTJvbHBQU1VfRnNCWFpza1h0eTF3?oc=5"
+        },
+        {
+          "jur": "Telangana",
+          "cat": "MSME & Scheme",
+          "authority": "Telangana Govt",
+          "ref": "",
+          "headline": "Telangana: New industrial policy, 25% subsidy & data centre perks",
+          "what": "Telangana sarkar ne nayi industrial policy launch ki hai, jisme mega manufacturing projects ke liye 25% capital subsidy aur 2027-31 tak Green Data Centres Policy ke under ₹0.50 paise se ₹1/unit incentive milega.",
+          "who": "Telangana mein investment laane wale industries, mega projects aur data centre operators.",
+          "action": "Subsidy aur incentive guidelines detail mein study karo, eligible applicants application window ka wait karein.",
+          "deadline": "",
+          "source_name": "Hyderabad Mail",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTlowSWIzNGdmeVhQcWlxYjRWUVF3LXNEQkthbktocVNEM1dPNFY5dVVhdUM5OU9nRHl6RW9oMlFHeEd0N1Noc2hSLXk0a3FoUzlTY2VTLXY5T25ORVYzTlhsMUMwUzB3clhXamllOG51YWthNWVzWTU3c0QyQ1BGd1RFdlA0czR3TlFQX1pXNFZUQVprX1E?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -4339,115 +4435,6 @@
           "deadline": "",
           "source_name": "digitalgoa",
           "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXhEcWhVTXNER1U3RzJMRE0xNktxYXlqQkRFbUJoRFVDUGd4TU9yLUI3NU9CRWpqdzVtNDhGeElhNzZxTUhudElacTlnWUJGeUd4NVlqVmg4SVMyV0NGdWQ3Ni1xUUJnY0wyb2NaRlZwNTYxdkdXRi1FcEVQSjY5NVRFNm95ZzVYSUZoSG4wdV82clpKWmdYbFZWTnpfZGhheHZJ"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-25",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "MCA / ROC",
-          "authority": "MCA",
-          "ref": "05/2026",
-          "headline": "AOC-4 and MGT-7 filing date badhi FY26 ke liye",
-          "what": "MCA ne FY 2025-26 ke liye AOC-4 filing ki last date 31 December 2026 aur MGT-7/MGT-7A ki last date 31 January 2027 kar di hai. Extra fees nahi lagengi.",
-          "who": "Sabhi companies jo FY 2025-26 ki ROC filings karti hain.",
-          "action": "AOC-4 ko 31 December 2026 tak aur MGT-7/MGT-7A ko 31 January 2027 tak bina late fees ke file karein.",
-          "deadline": "31 December 2026 (AOC-4) / 31 January 2027 (MGT-7/MGT-7A)",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "26/2026-Customs (ADD)",
-          "headline": "Chinese Titanium Dioxide par anti-dumping duty lagi",
-          "what": "India ne Chinese origin Titanium Dioxide par USD 460–681 per MT anti-dumping duty lagayi hai. Duty paanch saal tak rahegi.",
-          "who": "Titanium Dioxide import karne wale traders aur manufacturers.",
-          "action": "Import order karte waqt duty cost ka hisaab laga lein aur applicable duty pay karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/custom-duty/india-imposes-anti-dumping-duty-usd-460-681-mt-chinese-titanium-dioxide-years.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "25/2026-Customs (ADD)",
-          "headline": "Notification 12/2025-Customs (ADD) ab khatam",
-          "what": "Sarkar ne Notification 12/2025-Customs (ADD) ko ab rescind kar diya hai. Jo kaam pehle ho chuke hain unpe farq nahi padega.",
-          "who": "Jo log Customs (ADD) notification ka compliance kar rahe hain.",
-          "action": "Ab se Notification 12/2025-Customs (ADD) ka istemal na karein. Naye rules dekhein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/custom-duty/notification-no-25-2026-customs-add-rescinds-notification-no-12-2025-customs-add.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "Chemical products ke liye naye SION norms notify hue",
-          "what": "DGFT ne chemical aur allied products ke liye 4 naye Standard Input-Output Norms (SION) notify kiye hain. Isse advance authorisations process tez hoga.",
-          "who": "Exporters jo chemical & allied products export karte hain.",
-          "action": "Exporters apne advance authorisation applications mein naye SION norms ka reference dein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNODAtZkwzeVBSUjlkbkpVT21tUGxwcFZXMFA3VlRtcWNjby1RUldMWkhPTFhnd0lZckZRT0RzNTB6eXg0aXUzR3ZUWmtvSkJ0YVAyd3BUaWdhQTMxX1dOb1E2b2QzeHpwaktqajZHTXVyMGs4V0U5bW4yLVlzcGRUOXRpbS13ZjU3N29NM2UxLXlMRjIxcV9ZdzRrNVFiNVNDRU9ycE5WNlFXdHB4d3pLUlMwaDhxM3JYYUZlNXlyWVhMR0FsN1ZDcHVRVV9LUklXcXhnb0Z5RGZhdw"
-        },
-        {
-          "jur": "Tamil Nadu",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "State Government",
-          "ref": "",
-          "headline": "TN airports par ATF VAT rate ab sirf 1%",
-          "what": "Tamizh Nadu mein Chennai airport par ATF VAT rate 16% aur dusre TN airports par sirf 1% kar diya gaya hai.",
-          "who": "ATF (aviation turbine fuel) kharidne wale airlines ya fuel suppliers Tamil Nadu ke airports par.",
-          "action": "1 November 2026 se nayi VAT rates applicable hain; fuel procurement ki costing accordingly karein.",
-          "deadline": "1 November 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3pYYnhPbmsyVEs1aTZVRzYxMHhJaWZsVlhkY3Q0NHNFbFptazlnQU8wbzVqQVBka3RoeThvSVdvblVHNkJaQlJ4S1FLTE54eGZXY0k0UzRtTkl1MGNLMEZycG9vdFlLQVU5QWJHSDYyekFmMVBPaEd6dHJsZElnYnRYb3Q1OUNna1Bhek9ldTF4VmhpMXBmR0ZhdFdCekpwdS0xei1oVVk?oc=5"
-        },
-        {
-          "jur": "Goa",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "State Government",
-          "ref": "",
-          "headline": "Goa mein ATF VAT rate ab 7% hua",
-          "what": "Goa sarkar ne aviation turbine fuel par VAT rate 7% kar diya hai jo 24 October 2026 se lagu hua.",
-          "who": "Airlines aur jet fuel sellers jo Goa se fuel proc ure karte hain.",
-          "action": "Fuel billing mein naya VAT rate adjust karein for Goa airport supplies.",
-          "deadline": "24 October 2026",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNkp1Qy1wTnZBZEdSaDhtTTRHcFp2ejlLQjg0Q2Z6Z05feUY3ZEdzcVJ3dW9iU0hXNnZBLTNSZmFhaGp3SzBJNHI3dDkyZ1RvNDV4WkZtWHk0c3JCdGw0NU9yNEk2cHFVVXdUSkIxdlRiRE1qNEY1djdvR3VtYk94dURuaVJ3RkdxQUpjemtnSHpOdXRVRzVCMUNVbkQ3MFNIV1h1QWFXcjZfdXU1czF6eW91U2VPVnYxQTkyalNRZ1F1M3BYRGtOMWlWaGEyeUtweF9ET1IteXZNN3hsQUdIUVRiRUhOT2hXT1VhUlE3UndOVnpYV2E4OGgzckdaUDlPR3I3dU1kdkxvZFc2aGtQcEZwVWzSAZQCQVVfeXFMUDZKdUMtcE52QWRHUmg4bU00R3Badno5S0I4NENmemdOX3lGN2RHc3FSd3VvYlNIVzZ2QS0zUmZhYWhqd0swSTRyN3Q5MmdUbzQ1eFpGbVh5NHNyQnRsNDVPcjRJNnBxVVV3VEpCMXZUYkRNajRGNXY3b0d1bWJPeHVEbmlSd0ZHcUFKY3prZ0h6TnV0VUc1QjFDVW5ENzBTSFdYdUFhV3I2X3V1NXMxenlvdVNlT1Z2MUE5MmpTUWdRdTNwWERrTjFpVmhhMnlLcHhfRE9SLXl2TTd4bEFHSFFUYkVITk9oV09VYVJRN1J3TlZ6WFdhODhoM3JHWlA5T0dyN3VNZHZMb2RXNmhrUHBGcFVs"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "Duty-Free Raw Sugar Import ki last date ab 31 Dec 2026",
-          "what": "Sarkar ne 10 lakh MT Tariff Rate Quota scheme mein raw sugar ka duty-free import karne ki deadline 31 December 2026 tak badha di hai.",
-          "who": "Raw sugar importers jo is scheme ka use karte hain.",
-          "action": "Duty-free raw sugar import scheme ka benefit 31 December 2026 tak le sakte hain.",
-          "deadline": "31 December 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbHpwWUZUcFJ6UUx4NzZvdzNHbGUxYWJiSkdsZkx3QUhaLXFPVFU0Y2ltMnp5anZxNTVxenpuRXVKUnRvME45NEw0SDlkeWk5c3djYkxzXzVjbThwOU85WjNWbHdRaVdJeUV1TDA2NDZYMi03TG0yT19vMjVkNzF5S0dTTTZnMUhUcDNZRkxVbGVheVMzTlZqdDF2ckR0dUMwVk5mMmhjQktGN19GWEkxMUJRVnpTMExsbUJ5TVg4ekdwdVl4MjZXeDNOeHlEUDRHVTg3Ng"
-        },
-        {
-          "jur": "Goa",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "State Government",
-          "ref": "",
-          "headline": "Goa: draft shops & establishments rules pe feedback invite hua",
-          "what": "Goa sarkar ne draft shops and establishments rules notify kiye hain. 15 din ke andar feedback manga gaya hai.",
-          "who": "Shop owners aur businesses Goa mein.",
-          "action": "Rules ko padhein aur 15 din ke andar feedback submit karein agar koi sujhav ya objection ho.",
-          "deadline": "",
-          "source_name": "digitalgoa",
-          "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXhEcWhVTXNER1U3RzJMRE0xNktxYXlqQkRFbUJoRFVDUGd4TU9yLUI3NU9CRWpqdzVtNDhGeElhNzZxTUhudElacTlnWUJGeUd4NVlqVmg4SVMyV0NGdWQ3Ni1xUUJnY0wyb2NaRlZwNTYxdkdXRi1FcEVQSjY5NVRFNm95ZzVYSUZoSG4wdV82clpKWmdYbFZWTnpfZGhheHZJ?"
         }
       ]
     }
