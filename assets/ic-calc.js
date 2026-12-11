@@ -14,7 +14,7 @@
     var late = days(due, paid), interest = tax * rate / 100 * late / 365;
     var perDay = nil ? 20 : 50, cap = nil ? 500 : ({ a: 2000, b: 5000, c: 10000 })[slab];
     var fee = Math.min(late * perDay, cap);
-    $('gOut').innerHTML = '<table class="ic-t">' + row('Kitne din late', late + ' din') + row('Byaj (' + rate + '% saalana, ' + late + ' din par)', inr(interest)) + row('Late fee (' + type + ', Rs ' + perDay + '/din, max Rs ' + cap.toLocaleString('en-IN') + ')', inr(fee) + ' <small>(CGST ' + inr(fee / 2) + ' + SGST ' + inr(fee / 2) + ')</small>') + row('Kul', inr(interest + fee), true) + '</table><p class="ic-m">Byaj sirf cash mein dene wale (net) tax par lagta hai. 24% byaj galat ITC lene aur use karne par. Late fee ki seemayein Notification 19/2021 aur 20/2021 (CGST) ke anusaar; IGST-only maamlon aur naye notifications ke liye CGA se confirm kariye.</p>';
+    $('gOut').innerHTML = '<table class="ic-t">' + row('Kitne din late', late + ' din') + row('Byaj (' + rate + '% saalana, ' + late + ' din par)', inr(interest)) + row('Late fee (' + type + ', Rs ' + perDay + '/din, max Rs ' + cap.toLocaleString('en-IN') + ')', inr(fee) + ' <small>(CGST ' + inr(fee / 2) + ' + SGST ' + inr(fee / 2) + ')</small>') + row('Kul', inr(interest + fee), true) + '</table><p class="ic-m">Byaj sirf cash mein dene wale (net) tax par lagta hai. Galat ITC lekar use karne par bhi 18% (Section 50(3), Notification 9/2022). Late fee ki seemayein Notification 19/2021 aur 20/2021 (CGST) ke anusaar; IGST-only maamlon aur naye notifications ke liye CGA se confirm kariye.</p>';
   }
   function tds() {
     var amt = Number($('tAmt').value) || 0, ded = d('tDed'), act = d('tAct'), pay = d('tPay'), due = d('tDue'), filed = d('tFiled');
