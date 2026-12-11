@@ -189,6 +189,7 @@
               notes: { service: d.service, tier: d.tier, invoice: d.invoice, page: d.page },
               theme: { color: '#005176' },
               handler: function (resp) {
+                try { if (window.gtag) { window.gtag('event', 'purchase', { transaction_id: resp.razorpay_payment_id, currency: 'INR', value: Math.round(Number(o.amount || d.amount)) || 0, items: [{ item_name: String(d.service || 'CGA service').slice(0, 90), price: Math.round(Number(o.amount || d.amount)) || 0, quantity: 1 }] }); } } catch (x) {}
                 f.style.display = 'none';
                 say('ok', '<b>Payment ho gaya, shukriya!</b><br>Payment ID: ' + esc(resp.razorpay_payment_id) + '<br>Receipt aapke email par aa rahi hai. CGA team jaldi confirm karegi.');
               },

@@ -12,10 +12,6 @@
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
   (document.head || document.documentElement).appendChild(s);
-  document.addEventListener('submit', function (e) {
-    var f = e.target;
-    if (f && f.id === 'cglForm') { window.gtag('event', 'generate_lead', { form_id: 'cglForm' }); }
-  }, true);
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) { return; }
@@ -23,6 +19,64 @@
     if (h.indexOf('wa.me') > -1 || h.indexOf('whatsapp.com') > -1) { window.gtag('event', 'whatsapp_click', { link_url: h }); }
     else if (h.indexOf('tel:') === 0) { window.gtag('event', 'phone_click', { link_url: h }); }
   }, true);
+})();
+
+/* CGA lead tracking: one place that tells GA4 when a form really reached our server.
+   Watches fetch() calls to the n8n webhooks; fires generate_lead / sign_up / begin_checkout / tool_use
+   only after a successful reply, never twice for the same submit, and not if the page already sent it. */
+(function () {
+  if (window.__cgaLeadHook || !window.fetch) { return; }
+  window.__cgaLeadHook = 1;
+  var g0 = window.gtag;
+  if (typeof g0 === 'function' && !g0.__cga) {
+    window.gtag = function () { if (arguments[0] === 'event' && arguments[1] === 'generate_lead') { window.__cgaLastLead = Date.now(); } return g0.apply(this, arguments); };
+    window.gtag.__cga = 1;
+  }
+  var LEAD = { 'lead': 'form', 'cga-enquiry': 'enquiry', 'cga-booking': 'booking', 'cga-helpdesk': 'tax_help_desk', 'cga-coupon': 'coupon', 'cga-coupon-x': 'coupon', 'cga-associate-apply': 'associate_apply' };
+  var SIGN = { 'cga-samvaad': 'newsletter', 'cga-onboard': 'client_onboard', 'cga-signup': 'portal_signup' };
+  var SKIP = /^(slots|check|status|list|get|seats|otp|verify|unsubscribe|login|dashboard)$/;
+  var last = {};
+  function send(name, p) { try { if (window.gtag) { window.gtag('event', name, p); } } catch (x) {} }
+  var f0 = window.fetch;
+  window.fetch = function (input, init) {
+    var url = '', body = {}, hook = '';
+    try {
+      url = typeof input === 'string' ? input : (input && input.url) || '';
+      var m = /cga\.app\.n8n\.cloud\/webhook\/([a-z0-9-]+)/.exec(url);
+      hook = m ? m[1] : '';
+      if (hook && init && typeof init.body === 'string') { try { body = JSON.parse(init.body) || {}; } catch (x) { body = {}; } }
+    } catch (x) { hook = ''; }
+    var p = f0.apply(this, arguments);
+    if (!hook || !(LEAD[hook] || SIGN[hook] || hook === 'cga-pay-order' || hook === 'cga-notice-decoder')) { return p; }
+    var act = String(body.action || '');
+    if (act && SKIP.test(act) && !(hook === 'cga-samvaad' && act === 'subscribe')) { return p; }
+    if (hook === 'cga-samvaad' && act !== 'subscribe') { return p; }
+    if (hook === 'cga-onboard' && act !== 'submit') { return p; }
+    if (hook === 'cga-booking' && act !== 'book') { return p; }
+    var t0 = Date.now();
+    var page = location.pathname.replace(/^\//, '').replace(/\.html$/, '') || 'home';
+    p.then(function (r) {
+      if (!r || !r.ok) { return; }
+      if (last[hook] && Date.now() - last[hook] < 10000) { return; }
+      last[hook] = Date.now();
+      if (LEAD[hook]) {
+        setTimeout(function () {
+          if (window.__cgaLastLead && window.__cgaLastLead >= t0) { return; }
+          send('generate_lead', { method: LEAD[hook], service: String(body.service || body.plan || '').slice(0, 90), form_page: page });
+        }, 1500);
+        try { if (window.__cgaAdLead) { window.__cgaAdLead(LEAD[hook] + ':' + page); } } catch (x) {}
+      } else if (SIGN[hook]) {
+        send('sign_up', { method: SIGN[hook], form_page: page });
+      } else if (hook === 'cga-pay-order') {
+        var v = Math.round(Number(body.amount || 0)) || 0;
+        send('begin_checkout', { currency: 'INR', value: v, items: [{ item_name: String(body.service || 'CGA service').slice(0, 90), price: v, quantity: 1 }] });
+      } else if (hook === 'cga-notice-decoder' && !window.__cgaNdSent) {
+        window.__cgaNdSent = 1;
+        send('tool_use', { tool: 'notice_decoder', form_page: page });
+      }
+    }, function () {});
+    return p;
+  };
 })();
 
 /* CGA India — PWA runtime.
