@@ -10,13 +10,23 @@
   },
   "items": [
     {
+      "id": "gstr9-fy2526",
+      "title": "GSTR-9 / 9C (FY 2025-26) ki last date 31 December 2026",
+      "detail": "FY 2022-23 ka pending GSTR-9 bhi 31 Dec ke baad kabhi file nahi ho payega. Aaj hi shuru kariye.",
+      "type": "deadline",
+      "due": "2026-12-31",
+      "expires": "2026-12-31",
+      "url": "gst-annual-return.html",
+      "strip": true
+    },
+    {
       "id": "retainer-launch-2026",
       "title": "Naya: Monthly Compliance Retainer",
       "detail": "Har chhote kaam ke liye alag baat nahi — GST, ITR, TDS aur ROC sab ek fixed monthly fee mein. ₹2,500/month se shuru.",
       "type": "info",
       "url": "retainers.html",
       "expires": "2026-09-30",
-      "strip": true
+      "strip": false
     },
     {
       "id": "gst-notice-sos-2026",
@@ -24,7 +34,8 @@
       "detail": "Notice ki photo WhatsApp kar dijiye. Form number padh kar batayenge kitna serious hai, phir reply draft aur portal filing.",
       "type": "urgent",
       "url": "gst-notice-sos.html",
-      "expires": "2026-12-31"
+      "expires": "2026-12-31",
+      "strip": false
     },
     {
       "id": "itr-season-2026",
@@ -32,7 +43,8 @@
       "detail": "Salaried filers ka return ab belated maana jaata hai — late fee lagti hai aur us saal ke liye regime badalne ka option nahi rehta. Business, professional aur audit cases ki timeline alag hai. Apne case ki due date confirm karne ke liye message kijiye.",
       "type": "urgent",
       "url": "services.html",
-      "expires": "2026-12-31"
+      "expires": "2026-12-31",
+      "strip": false
     }
   ]
 }

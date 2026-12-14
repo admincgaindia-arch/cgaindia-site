@@ -539,6 +539,59 @@ fbq('init','1350244116690583');fbq('track','PageView');
 <div><b>Tax + legal</b> ek hi desk par</div>
 <div><b>Har state</b> — PAN India</div>
 </div>
+<div class="sos-qf" id="sosQuick">
+<p class="sos-qf-h">2 minute mein callback lijiye</p>
+<p class="sos-qf-s">Notice Review &#8377;2,500 &middot; Reply draft + portal filing &#8377;7,500 (+ GST). 2,500+ clients ka kaam CGA dekhti hai.</p>
+<form id="sosForm" novalidate>
+<input name="name" type="text" autocomplete="name" placeholder="Aapka naam" aria-label="Aapka naam" maxlength="80">
+<input name="mobile" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 digit mobile" aria-label="Mobile number" maxlength="14">
+<select name="form" aria-label="Notice ka type">
+<option value="">Notice ka type (pata ho to)</option>
+<option>ASMT-10 (scrutiny / mismatch)</option>
+<option>DRC-01 / DRC-01A (demand / SCN)</option>
+<option>REG-17 / REG-31 (registration cancel / suspend)</option>
+<option>REG-03 (registration clarification)</option>
+<option>Order / appeal (DRC-07, APL)</option>
+<option>Pata nahi</option>
+</select>
+<input class="sos-hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit" class="btn btn-gold">Call back mangwaiye</button>
+<p class="sos-err" role="alert"></p>
+</form>
+<div class="sos-ok" hidden><b>Shukriya!</b> Team jald hi call karegi. Tab tak notice ki photo WhatsApp kar dijiye &mdash; time bachega.<br><a class="btn btn-gold" data-wa href="https://wa.me/918860084000?text=SOS%20notice" target="_blank" rel="noopener" style="margin-top:10px">&#128196; Notice WhatsApp kariye</a></div>
+</div>
+<style>
+.sos-qf{margin-top:24px;max-width:44rem;background:rgba(255,255,255,.96);color:#1d2a33;border-radius:16px;padding:16px 16px 14px;box-shadow:0 16px 40px -18px rgba(0,0,0,.55)}
+.sos-qf-h{margin:0;font-weight:800;font-size:1.08rem;color:#00293d}
+.sos-qf-s{margin:4px 0 12px;font-size:.9rem;color:#3a4b56}
+.sos-qf form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sos-qf input,.sos-qf select{width:100%;box-sizing:border-box;padding:12px 12px;border:1.5px solid #c9d6de;border-radius:10px;font:inherit;font-size:16px;background:#fff;color:#1d2a33}
+.sos-qf select{grid-column:1/-1}
+.sos-qf button{grid-column:1/-1;width:100%;justify-content:center}
+.sos-qf .sos-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sos-err{grid-column:1/-1;margin:0;color:#b3261e;font-size:.88rem;min-height:0}
+.sos-ok{font-size:.95rem;line-height:1.55}
+@media(max-width:560px){.sos-qf form{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+  var f=document.getElementById('sosForm'); if(!f){return;}
+  var box=document.getElementById('sosQuick');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(n){return (f.elements[n].value||'').trim();};
+    var err=f.querySelector('.sos-err');
+    var name=v('name'), mob=v('mobile').replace(/\D/g,'').slice(-10);
+    if(name.length<2||!/^[6-9]\d{9}$/.test(mob)){err.textContent='Naam aur sahi 10 digit mobile number daaliye.';return;}
+    err.textContent='';
+    if(v('company')){return;}
+    var btn=f.querySelector('button'); btn.disabled=true; btn.textContent='Bhej rahe hain...';
+    var lead={name:name,mobile:mob,email:'',city:'',service:'GST Notice SOS',message:'GST notice: '+(v('form')||'type nahi bataya'),page:location.pathname,at:new Date().toISOString()};
+    var done=function(){f.hidden=true;box.querySelector('.sos-ok').hidden=false;};
+    try{fetch('https://cga.app.n8n.cloud/webhook/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)}).then(done,function(){btn.disabled=false;btn.textContent='Call back mangwaiye';err.textContent='Network issue. Seedha WhatsApp kar dijiye: 88600 84000.';});}catch(x){done();}
+  });
+})();
+</script>
 </div></header>
 <section class="wrap" style="margin-top:1rem"><a href="templates.html" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;background:#fff8e6;border:1px solid #f0d9a8;color:#1d2a33;border-radius:16px;padding:.9rem 1.2rem;text-decoration:none"><span><b style="color:#8a5a00">Khud karna hai? GST ASMT-10 reply format (T-03)</b><br><span style="color:#4a5a64;font-size:.92rem">Sabse common GST notice ka point-wise reply format, ITC reconciliation table ke saath.</span></span><span style="background:#00293d;color:#fff;font-weight:800;border-radius:999px;padding:.5rem 1rem;white-space:nowrap">&#8377;499 &rarr;</span></a></section>
 <section class="wrap" style="margin-top:1.2rem"><a href="notice-decoder.html" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;background:linear-gradient(135deg,#00293d,#005176);color:#fff;border-radius:16px;padding:1rem 1.3rem;text-decoration:none"><span><b style="font-size:1.08rem">Naya: AI Notice Decoder</b><br><span style="color:#cfe8f2">Apne GST notice ki photo / PDF upload kijiye &mdash; 30 second mein jaaniye kya hai, deadline kab hai aur kya karna hai. Free.</span></span><span style="background:#f5b301;color:#00293d;font-weight:800;border-radius:999px;padding:.55rem 1.1rem">Notice samjhiye &rarr;</span></a></section>
