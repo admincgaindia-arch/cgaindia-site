@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-15T02:31:18.855Z",
+  "last_updated": "2026-12-16T02:31:27.510Z",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "Instruction 30/2026",
+          "headline": "Customs notices/orders now on ICEGATE",
+          "what": "CBIC ne Customs notices, orders aur official communication ko ICEGATE portal par upload karna mandatory kiya hai under Section 153(1)(ca), jahan applicable hai.",
+          "who": "Importers, exporters, CHA, aur Customs practitioners jo notices/orders se jude hain.",
+          "action": "Notices aur orders dekhne aur respond karne ke liye ab ICEGATE par login karein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cbic-mandates-icegate-upload-customs-notices-orders-instruction-30-2026.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi mein circle rates 20% tak badhe",
+          "what": "12 saal baad Delhi sarkar ne residential, commercial aur agricultural circle rates 10-20% tak badha diye hain. Naye rates turant lagu ho gaye hain.",
+          "who": "Delhi ke property buyers, sellers, aur developers par asar.",
+          "action": "Property registry, stamp duty ya land deal, toh naye rates check karen pehle.",
+          "deadline": "",
+          "source_name": "ETV Bharat",
+          "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWGhMY2RFVVp0c1BDbDJwa2ROXzJwSEg3TEJpNHlJMW9zdlI5M0hhZUJJa3dYdWVycGdaWFFDUG0zalBQOVFwMW51enY5amlaNG5wTnZvRmFIQTc0aHU3alRiSXpENnRGZ09ISko1bkdmUWxEdTQxWFJ1LXp0dDVWdzRQTjlWSDc1dHVpRkE0Tk52NkJRbU1Nak5xcmw4UEJkcmxWOEh1UWFDTjhmUEhiclh2TWdWd3piQUh3UFhPNWZxRC1IZzJiZGlkbFJmUHM2SlFib29NUHQ2ejZWN254b29zRjNjSXk5R0llTGFqQjIwZl9J0gH6AUFVX3lxTE1OSXh3N0Ytb2dIdkVjNThXZXdvYkM0YlljOTdOcE56ZElteG1TSmJDeUFWYm5MV3RhTVJZU3duTEdOOFhndi1leDdkbW1YYk1pVzg5bjlFQW1OV21GR2lLMmtVWnQzWE1UQTJSX1VGWWxsYVBuVVQzelNtQjhMZHlKZEJJWmVRWFNvV0ZDYzhhclFubUhmWFpLbWNONnNKb2hickNJNFljTFNCMTZkOXlmUG45ZWlibEtiZXRTSXVJdmJ5RnhmX3ZWWkNmRi01ZHVvODR0VWxWY2FmM3RXNDVPZmxpT3plMmF1WVFOSkpMSkNsNERXTEw0TkE"
+        },
+        {
+          "jur": "Bihar",
+          "cat": "MSME & Scheme",
+          "authority": "Bihar Government",
+          "ref": "",
+          "headline": "Bihar: Balika PhD Fellowship Scheme approved",
+          "what": "Bihar sarkar ne Mukhyamantri Balika PhD Fellowship Scheme ko approve kiya. Ismein female students ke liye fellowship support hai.",
+          "who": "PhD kar rahi female students (Bihar mein) eligible hain.",
+          "action": "Jo yogya hain, nayi scheme ke liye official announcement ka intezar karein, uske baad apply karen.",
+          "deadline": "",
+          "source_name": "Indian Masterminds",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzl5NG1jcVBwVkxYbmJpZEx0MGhOcHNpYjlvMl94T0QwSlJMUndtRUx0UGxJTEtybWYxTlJIRFlpR0s0RHdWY29hbmZxWVV2ZnpBaUZpVzlzVkhlSC1aWllaQnR0ZDJxTW12NTNIby00UEE5NzlSWEJiaUNQVE13cGF5dTdHMThobDJiM25EbVlLNFJTR2l4UGRYRFdzbkk5WXc?oc=5"
+        },
+        {
+          "jur": "Uttar Pradesh",
+          "cat": "MSME & Scheme",
+          "authority": "Uttar Pradesh Government",
+          "ref": "",
+          "headline": "UP: CM Kamal Yojana launch, women ko Rs 20,000",
+          "what": "Uttar Pradesh sarkar ne Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana) launch ki. Yojana mein eligible mahilaon ko Rs 20,000 ki sahayata milegi.",
+          "who": "UP ki women jo scheme ki eligibility meet karti hain.",
+          "action": "Yogi portal par online application bharein aur scheme ki eligibility aur process check karein.",
+          "deadline": "",
+          "source_name": "ANI News",
+          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMU5TZEF0SUNMS1Q2dDFmUHdvN21hYTFoemo5MF9pdlJ4bEFsNDNyUE8zZFlpbk1RQkZIemFDYkhybFFHRXRLTVVESjl6WDN6aHpZZ0hRbFFjaDlyaFBpVUdxcm16NzRLVTdQX2RrSHk1YkVCU0tsWGdsODNzNXROWUtwWC1LaEhoTnNuc184bTBQVEpxOXFXQ2J6OTRWdGthRXRIdmdGWGE1MGczV3FTdkw0R3lOeHNRREFYLVRwQmI4SXpvWjdQOU5KS2xTNFIwbVNRRFZKdW1GS2VQcWt3dg?"
+        },
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPFO interest rate 2025-26: 8.25% retain hua",
+          "what": "EPFO ne 2025-26 ke liye PF deposit par 8.25% interest rate retain kiya hai.",
+          "who": "Sare EPF members aur employers par lagu.",
+          "action": "Future PF calculations/returns ke liye 8.25% rate consider karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTFnVmFyMnlVQ2IxS3E3SEpDTUJDbzU5bXU0NUhMNzlxcDBSVllEdmNWVlE5TDNFM3BvRHJEN0NuZU0zbE5xN0tSN2hEcUV4SHV4RzBIUVI4SmZYeW4tYkhJdFcxRm01R2tVUlZvWktTV3hjMkZ2V0Z2b1lOby1lZWVuMjRPZVVINncwOA?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "",
+          "headline": "IFSC aircraft lease dividend par naya TDS exemption",
+          "what": "CBDT ne IFSC aircraft-leasing companies ko dividend par naye TDS exemption ka notification jaari kiya hai. Income Tax ke key updates mein shamil hai.",
+          "who": "Jo aircraft leasing activities IFSC mein karte hain aur unko dividend milta hai.",
+          "action": "IFSC aircraft-leasing se judi company/CA naya exemption check karein, compliance mein include karein.",
+          "deadline": "",
+          "source_name": "LiveChennai",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95UUhrOVhXcmlWc253SGJZdjFyaFBUbkl2UzNFTGIyU2QwbTJ0dklNT3phaU5tdTZQR2dNT2NjSDR5YVRSSFFnXzZlal9TcG4yM0VCUXJOZjFuOEVmYS1IQTZ6UnFhWGQ3RzZ6ZG54QXdoek1RQXE2VGNB?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPFO: Employers response ke liye new online portal",
+          "what": "EPFO ne employers ke liye online portal launch kiya hai jahan wo non-compliance alerts ka jawaab de sakte hain.",
+          "who": "EPFO registered employers jinko compliance alert mile hain.",
+          "action": "Non-compliance alert ka response dene ke liye nayi portal ka use karein.",
+          "deadline": "",
+          "source_name": "Legal 500",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXc0N1NSX3B5N2cyeFdKekl0ZGh1WjJidzNrS0ZtelJwNVhBLVFhdmdPMnR4ZkN6YWFoekluQ2hXb0JYOXhlNkRjRTZLLTZFVmlxbWNsUDFuUUp4b3dMMmd6Rmd0WVV6eFRUU3pjeVlXQTdTd2pkUXBNakFCcjQ4bGVrSTQ0YUFrajYyU29nYzg4UmlqSEFXd0FUeFQzQmJ0VUhoR2RvOEg3SU1sNlFhem1xeEVOMlRfY0lhTjlXd3F0LUxfWndwUE01dVNvcmVCRk5NbVlR?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
@@ -4261,102 +4357,6 @@
           "deadline": "",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbTBPdFRaSGRQTEdBMFRtUTY5NWZyS3Vtb2ZrSFhYYnZxd0tLS3V0NTNBX2NmS2lvc3lzVEpGSGxVVWdyaDNVUHBPazVtdVRUUDhQa0xaVG5paVhnR1BtLWZqbjFmeG9NN1FSMlJnUW01TVdnVnZaSnJybVVETFlFQVpvel90aVpLcTllX2M3Ukp6TXpqdTRPVnQxUV9aZ1pSOXdOLWRFYnNENHo3bkhpVVVpYjU0aGt2T2stVFFlQUFndw?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "Central Government",
-          "ref": "",
-          "headline": "Textile PLI Scheme: Turnover Limit 50% Giri, Scheme Badegi",
-          "what": "Textile PLI Scheme mein major changes aaye hain: turnover limit aadhi ho gayi hai aur scheme ki duration FY 2033-34 tak badha di gayi hai.",
-          "who": "Textile industry ke manufacturers aur investors jo PLI Scheme mein interested hain.",
-          "action": "Latest PLI Scheme norms check karo. Nai turnover limit aur extended duration ke hisaab se application ya planning karo.",
-          "deadline": "",
-          "source_name": "Loktej English",
-          "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTlPdGExVVptWENRYlhkOTBrREQxZFVZYkRXS2p1eHZNUEl5ZG9sOTlJS255Q1lQbERxVzN6SHA2ZkpkSFhFb3BwdWlxd0FmSUlUc0taeVZ4ZzdrbTM5T3RXTHlOQV9PVFFKdlFtby1xa0dYX3EzRk1yc2RkdmZGaWlTbjdxWmRibnpfLVBHa2M4Ym0zZ05XUHZ3c3VLVXlSc242TFpmRU1FalJoc0dVbC1Gck5YUFhwcHBnT3o2aVNQT1E2OHV5dWJjVDgzanNmT3NudkIwTlZHSzctbDZfa1U4UHlGODJPcWc?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "Agarwood Export: Ab Guwahati Airport Se Allowed",
-          "what": "DGFT ne Agarwood oil, chips & allied products ke export facilities expand kiye hain. Ab Guwahati International Airport se inka export possible hai.",
-          "who": "Agarwood traders, exporters aur manufacturers jo products export karte hain.",
-          "action": "Agarwood export ke liye ab Guwahati Airport ka option use karo. Nayi facility apne clients ko bhi batao.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOFB0QlZySHRYQWItQkZvV21Oc0RJc1VUcVBMTGVYbUhUbERCZFhmTDA4TDMxYlJZQ2ZVNHhKaFNfc1pXUldkWHl0ZGxOQWpia2ltWU5kZGdBYlFVSDJPUEN1SGNrclppQzhVRFVUVURtSWtiSll6QnFhMF9KQjZ2SVVnY3RvRlQzWFZWVWFELVlhZ0pBNE9rVlI3VzRKQUhBRHRrNGxORWlBcDR4NDcySHE1WVowbktTVmlqSzNaaS1CMUk2MXpyOVA4UlVpeXRPMFpYNjZYd2tITkx0dndZcUw4MElLMWtHWWdUTjlyekZQTGM?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "Raw Sugar: 10 Lakh MT Duty-Free Import TRQ 31 Oct 2026 Tak",
-          "what": "Government ne TRQ ke through 10 lakh MT raw sugar duty-free import ki permission di hai. Validity 31 October 2026 tak hai.",
-          "who": "Sugar importers aur traders jo raw sugar import karna chahte hain.",
-          "action": "Agar raw sugar import kar rahe ho to TRQ facility ka use karo. Duty-free benefit ki terms check karo.",
-          "deadline": "31 October 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkh6dmloUEk5QlF3dnEwWUVTN1FFdk5hal9rb2pZcmc5T0wwejBsUzVUa0VPLWZBYjE0UmRpWmI1VnZJZUdETmpPdWRQdWh0QXFxV0pTbDZuanRmOFR0YlBNWUhjS0IwYl9EY0dYR0YwbmhfZVRmckxCWW9nV2ZsVWpIMVhsVUduVERyOW9rUG41bzRoU0c3Ukh2Slh6U0RTeFAzWERKZm1lR3BDYWRNVGdsRQ?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "",
-          "headline": "GST Portal: Amendment Mein OTP Verification 3 Din Mein Compulsory",
-          "what": "GST registration amendment ke liye ab OTP verification zaroori hai. 3 din ke andar authentication nahi hua to ARN generate nahi hoga.",
-          "who": "GST registered taxpayers jo registration mein koi bhi amendment karte hain.",
-          "action": "Registration amendment karte waqt 3 din ke andar OTP se authentication complete karo. Nahin to ARN milega nahi.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVFl5UHVYeXEyVm5FbU5XaWFUX1ZGeGVkZWtYeGllMUdncTFYQWNSVTF2VF9EazVkVjNGVEJCUUVNelFfME9wWjhDMUM0SXJ4VUoweE5JUW9Cbi1waUFrVnpnSkJHaU9uS3NISGVkbnRMODM5U05aVHp0bjBMamFlaU4xdlRYTDBkOWRIeDk4azhyVzF2Y25BS0d0OTNUYTA4TTBBbjhiVllJT2pvQUJMel83ejJtcm5aRlJYdzR6d1RBZmZxaUI0dHNhZE80T19uTmhSVC1jdTJBenFRcHZIYUJ3SWVKVEl6TFhpUDd2NUVxcVllZG1PRy1Pa01HbnllWERDZlZ3?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "Central Government",
-          "ref": "",
-          "headline": "Export Duty Change: Petrol Duty Nil, Diesel-ATF Badh Gayi",
-          "what": "Sarkar ne export duty revise ki hai – Petrol ki duty zero kar di, par Diesel aur Aviation Turbine Fuel (ATF) ki rates badh gayi hain.",
-          "who": "Petrol, diesel, ATF exporters ko impact padega.",
-          "action": "Petrol export par ab duty nahi lagegi. Diesel aur ATF export pe revised duty rate dekho.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQalVlQXd4MjZQYlRhaGVWSmtoRWJWeXp3U1J6cFNlWTRzcmlsVzREMFlZQ0o0VlV5RUljWVFMWVVQRUdBb0hUZTFCX3JibTd0TEo3UG9tQmY2YmR1eUZsLXY2NDMxVHRzdkktWmE3S0ZaZE9PWk5UdDJwSGFrb0JzTEwwZlNBSHFLcXBRaExSQ1hMS2RsMmFaUnhXLVYwQ2NTcnRMYjdDMVpCZllvM0QweUNJcWgwMmd1cGpYTXVKQjNSWVNpcDFaZ1lPalVxWXRENF81dWpBU1VaMlV0a2gwM3YwdlN4WnM2QUJNajhOWjg?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "Central Board of Indirect Taxes and Customs (CBIC)",
-          "ref": "",
-          "headline": "GST Changes Notify Hue, Nov 1 Se Lagu Honge",
-          "what": "Government ne pehla set GST changes ka notification jaari kiya hai, jo 1 November se lagu honge.",
-          "who": "Har GST registered business aur professionals.",
-          "action": "Jo bhi latest GST changes notify hue hain, unko implement karo. Compliance check karo before 1 Nov.",
-          "deadline": "01 November 2026",
-          "source_name": "Nagaland Post",
-          "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHZFcXBkMUN4c193eEFYR213b3kwSkFpODlLMzZwVDE4enduMl9rZTR3U0NnNWJhUVhnZlhhSkFMVWgxVkhza0VjZUNzeldCUWJTZXpSUUhoa1dEMUtQakZVQ19TQ0dfTG1oTE9vbi05WUs1bEJEeGNOc2hiTWZTa0tfZFBoT3VZRjRtbi0xM2g1bktoX09jMTk5cV9ZM2lN?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "RELIEF Scheme Par High-Level Sub-Committee Banai",
-          "what": "DGFT ne Export Promotion Mission ke tahat RELIEF Scheme ko mazboot karne aur fund utilization sudharne ke liye high-level sub-committee banai hai.",
-          "who": "Exporters aur businesses jo RELIEF Scheme ka labh uthate hain.",
-          "action": "RELIEF Scheme ki nayi implementation aur guidelines closely follow karo. Policy changes ka asar dekh lo.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM3pGcDRtR1F1SEtuTm5BWTVfZlVmbkpjTk5ZZWhiTWZvNzBpWnlrOUt6akhuNEFUNWRPOFNnTk52MTBpWUJxaGFpUjI3N3E0SWdwdmFxV3RnQ05sb0RjbHRHOTJVODVmRkZBNDkzV3pKTHhPeGoyY1VmWlN3Yl9MQzFhSi11SHVhSjFhQ1Exd2JjRmFraThZcUMzeG5sNS04TDhVYlp4bDctYjlzWDNqSkZqeGNKMmtxVW9XMEljTlczX2pjZHNzZldkekI4ajF1UUl5Tkpad0NQSlQxdHc5SmZZSVUzQ1VmV1ZrMDhZYm5rZlpHVnZ0M3FZam0?oc=5"
         }
       ]
     }
