@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GSTR-9 / 9C Work Allocation FY 2025-26 | CGA Team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Noto Sans",Arial,sans-serif;background:#f4f1ea;color:#1b2333}
+.top{background:#14284b;color:#fff;padding:16px 20px;border-bottom:4px solid #c9a24a}
+.top h1{font-family:"Noto Serif",Georgia,serif;font-size:20px;margin:0}
+.top p{margin:4px 0 0;font-size:13px;color:#e6dcc2}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:#fff8e6;border:1px solid #e3cf9b;border-left:4px solid #c9a24a;padding:10px 14px;font-size:14px;margin-bottom:14px;line-height:1.5}
+.msg{display:none;padding:10px 14px;margin-bottom:12px;font-size:14px;border-radius:3px}
+.msg.err{display:block;background:#fde8e8;color:#9b1c1c;border:1px solid #f2b8b8}
+.msg.ok{display:block;background:#e3f4e3;color:#1d6b2a;border:1px solid #b6dfb6}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+th{background:#14284b;color:#fff;text-align:left;padding:8px;font-weight:600}
+td{border-bottom:1px solid #e2ddd0;padding:8px;vertical-align:top}
+tr.mine td{background:#eef6ee}
+.tag{display:inline-block;padding:2px 8px;border-radius:3px;font-size:12px;font-weight:600}
+.un{background:#fde8e8;color:#9b1c1c}.as{background:#e7eefb;color:#14284b}.dn{background:#e3f4e3;color:#1d6b2a}
+button{background:#14284b;color:#fff;border:0;padding:7px 11px;border-radius:3px;cursor:pointer;font-size:13px;font-family:inherit}
+button.alt{background:#fff;color:#14284b;border:1px solid #14284b}
+button:disabled{opacity:.5;cursor:wait}
+select{font-family:inherit;font-size:13px;padding:5px}
+.sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sum div{background:#fff;border:1px solid #e2ddd0;padding:8px 12px;font-size:13px;min-width:110px}
+.sum b{font-size:20px;display:block;color:#14284b}
+.sub{font-size:12px;color:#6b6b6b}
+.foot{font-size:12px;color:#6b6b6b;margin-top:14px;line-height:1.5}
+.filt{margin:0 0 10px;font-size:13px}
+@media(max-width:760px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{margin-bottom:10px;border:1px solid #e2ddd0;background:#fff}td{border:0;padding:4px 10px}td:before{content:attr(data-l);font-weight:600;color:#6b6b6b;display:block;font-size:11px}}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>CGA — GSTR-9 / 9C Work Allocation · FY 2025-26</h1>
+  <p>Canjain Global Advisors Pvt. Ltd. · Antim tithi: 31 December 2026 · <span id="hi">Loading…</span></p>
+</div>
+<div class="wrap">
+  <div class="note">Jo party aap kar rahe hain, uske saamne <b>“Ye party main karunga”</b> dabaiye — yahi aapka confirmation hai. Phir kaam aage badhne par <b>Status</b> update karte rahiye. Ek party ek hi staff le sakta hai. Galti se le li ho to “Chhod do” dabaiye.</div>
+  <div id="msg" class="msg"></div>
+  <div class="sum" id="sum"></div>
+  <label class="filt"><input type="checkbox" id="onlyMine"> Sirf meri parties dikhao</label>
+  <table>
+    <thead><tr><th>Sr.</th><th>Party</th><th>GSTR-9</th><th>GSTR-9C</th><th>Kaun kar raha hai</th><th>Status</th><th>Action</th></tr></thead>
+    <tbody id="tb"><tr><td colspan="7">Loading…</td></tr></tbody>
+  </table>
+  <div class="foot">P = Pending · NA = Not applicable · PASS? = check karna hai ki filing banti hai ya nahi.<br>Ye link sirf aapke liye hai — kisi aur ko forward na karein. Sawal ho to Naveen ya Neeraj Sir se baat kariye.</div>
+</div>
+<script>
+(function(){
+  var API = 'https://cga.app.n8n.cloud/webhook/cga-gstr9-api';
+  var K = new URLSearchParams(location.search).get('k') || '';
+  var D = null;
+  function $(id){return document.getElementById(id);}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function msg(t,ok){var m=$('msg');m.className='msg '+(ok?'ok':'err');m.textContent=t;}
+  function post(d){d.k=K;return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json();});}
+  function draw(){
+    if(!D)return;
+    var only=$('onlyMine').checked, un=0, mine=0, done=0, h='';
+    D.rows.forEach(function(r){if(!r.staff)un++;if(r.mine)mine++;if(r.status==='Filed')done++;});
+    $('sum').innerHTML='<div><b>'+D.rows.length+'</b>Kul parties</div><div><b>'+un+'</b>Abhi kisi ne nahi li</div><div><b>'+mine+'</b>Aapki parties</div><div><b>'+done+'</b>Filed</div>';
+    D.rows.forEach(function(r){
+      if(only&&!r.mine)return;
+      var who=r.staff?'<span class="tag '+(r.status==='Filed'?'dn':'as')+'">'+esc(r.staff)+'</span>':'<span class="tag un">Kisi ne nahi liya</span>';
+      var act;
+      if(!r.staff) act='<button data-a="claim" data-id="'+r.id+'">Ye party main karunga</button>';
+      else if(r.mine||D.admin){
+        act='<select data-id="'+r.id+'"><option value="">Status badlein…</option>'+D.statuses.map(function(s){return '<option'+(s===r.status?' selected':'')+'>'+esc(s)+'</option>';}).join('')+'</select> <button class="alt" data-a="release" data-id="'+r.id+'">Chhod do</button>';
+      } else act='<span class="sub">'+esc(r.staff)+' kar rahe hain</span>';
+      h+='<tr class="'+(r.mine?'mine':'')+'"><td data-l="Sr.">'+esc(r.sr)+'</td><td data-l="Party"><b>'+esc(r.client)+'</b><br><span class="sub">'+esc(r.ptype)+(r.key_person?' · '+esc(r.key_person):'')+(r.ca_name?' · CA: '+esc(r.ca_name):'')+'</span></td><td data-l="GSTR-9">'+esc(r.gstr9)+'</td><td data-l="GSTR-9C">'+esc(r.gstr9c)+'</td><td data-l="Kaun kar raha hai">'+who+'</td><td data-l="Status">'+esc(r.status)+(r.updated_at?'<br><span class="sub">'+esc(r.updated_at)+'</span>':'')+'</td><td data-l="Action">'+act+'</td></tr>';
+    });
+    $('tb').innerHTML=h||'<tr><td colspan="7">Aapne abhi koi party nahi li.</td></tr>';
+  }
+  function load(){
+    return post({action:'list'}).then(function(j){
+      if(!j.ok){$('hi').textContent='';$('tb').innerHTML='<tr><td colspan="7">'+esc(j.error||'Link galat hai. Email mein aaya hua apna personal link hi kholiye.')+'</td></tr>';return;}
+      D=j;$('hi').textContent='Namaste '+j.me;draw();
+    }).catch(function(){$('tb').innerHTML='<tr><td colspan="7">Network error — page dobara kholiye.</td></tr>';});
+  }
+  function act(d,el){
+    if(el)el.disabled=true;
+    post(d).then(function(j){
+      if(!j.ok)msg(j.error||'Kuch galat hua, dobara try kariye.',false);
+      else msg(d.action==='claim'?'Done — ye party aapke naam ho gayi.':d.action==='release'?'Party chhod di gayi.':'Status update ho gaya.',true);
+      return load();
+    }).catch(function(){msg('Network error, dobara try kariye.',false);if(el)el.disabled=false;});
+  }
+  $('tb').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-a]');if(!b)return;
+    if(b.getAttribute('data-a')==='release'&&!window.confirm('Ye party chhod dein?'))return;
+    act({action:b.getAttribute('data-a'),id:Number(b.getAttribute('data-id'))},b);
+  });
+  $('tb').addEventListener('change',function(e){
+    var s=e.target;if(s.tagName!=='SELECT'||!s.value)return;
+    act({action:'status',id:Number(s.getAttribute('data-id')),status:s.value},s);
+  });
+  $('onlyMine').addEventListener('change',draw);
+  if(!K){$('tb').innerHTML='<tr><td colspan="7">Link adhoora hai. Email mein aaya hua apna personal link hi kholiye.</td></tr>';$('hi').textContent='';}
+  else load();
+})();
+</script>
+</body>
+</html>
