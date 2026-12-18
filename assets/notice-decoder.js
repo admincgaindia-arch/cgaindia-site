@@ -32,6 +32,28 @@
   });
   var SEV = { low: ['Kam jokhim', '#17773f', '#e6f6ec'], medium: ['Dhyan dijiye', '#8a5a00', '#fff4e0'], high: ['Gambhir', '#b3261e', '#fdecea'], urgent: ['Turant kaarwai', '#ffffff', '#b3261e'] };
   function list(a) { return Array.isArray(a) && a.length ? '<ul>' + a.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '<p class="nd-muted">-</p>'; }
+  var lastR = null;
+  function offer(r) {
+    lastR = r;
+    var t = esc(r.notice_type || 'notice');
+    var card = function (k, amt, title, pts, tag) { return '<div class="nd-plan' + (tag ? ' hot' : '') + '">' + (tag ? '<span class="nd-tag">' + tag + '</span>' : '') + '<b class="nd-amt">&#8377;' + amt.toLocaleString('en-IN') + ' <small>+ GST</small></b><h5>' + title + '</h5><ul>' + pts.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul><button type="button" class="btn ' + (tag ? 'btn-gold' : 'nd-ghost') + '" data-nd-pay="' + k + '">Abhi book kariye</button></div>'; };
+    return '<div class="nd-offer"><h4>Ye notice CGA team se handle karwaiye</h4><p class="nd-muted">' + t + ' &mdash; payment ke baad CGA expert working hours mein aapko call karke notice aur documents WhatsApp par le lega.</p><div class="nd-plans">' +
+      card('review', 2500, 'Expert review + reply plan', ['Notice aur aapke documents ki jaanch', 'Point-wise reply strategy aur risk', 'Deadline aur documents ki list', '30 minute call'], '') +
+      card('full', 7500, 'Poora reply draft + filing', ['Professional reply draft, annexures ke saath', 'Portal par filing aur acknowledgement', 'Personal hearing / adjournment tak support', 'Review fee isme adjust'], 'Recommended') +
+      '</div><p class="nd-muted" style="font-size:.82rem">Bade demand, appeal, search / summons ya multi-year matters ki fees case dekh kar alag batayi jaati hai. <a href="refund.html">Refund policy</a></p></div>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-nd-pay]') : null;
+    if (!b) { return; }
+    var k = b.getAttribute('data-nd-pay'), r = lastR || {};
+    var amt = k === 'full' ? 7500 : 2500;
+    var svc = (k === 'full' ? 'Notice Reply - Draft + Filing' : 'Notice Reply - Expert Review') + (r.notice_type ? ': ' + String(r.notice_type).slice(0, 60) : '');
+    if (window.CGAPay && window.CGAPay.open) {
+      window.CGAPay.open({ service: svc, amount: amt, invoice: 'NR-' + Date.now().toString(36).toUpperCase(), lockService: true });
+    } else {
+      location.href = 'https://wa.me/918860084000?text=' + encodeURIComponent('Mujhe ' + svc + ' (Rs ' + amt + ') chahiye');
+    }
+  });
   function render(r) {
     if (r.is_notice === false) { $('ndRes').innerHTML = '<div class="nd-card"><h3>Ye notice jaisa nahi lag raha</h3><p>' + esc(r.summary) + '</p><p>Saaf photo (poora page, roshni mein) ya PDF dobara bhejiye, ya <a href="https://wa.me/918860084000" target="_blank" rel="noopener">WhatsApp par bhejiye</a>.</p></div>'; return; }
     var sv = SEV[String(r.severity || '').toLowerCase()] || ['Jaanch zaroori', '#005176', '#e3f3f9'];
@@ -46,7 +68,8 @@
       (r.severity_reason ? '<p class="nd-muted">' + esc(r.severity_reason) + '</p>' : '') +
       '<h4>Kya karna chahiye</h4>' + list(r.what_to_do) + '<h4>Ye documents taiyar rakhiye</h4>' + list(r.documents_needed) +
       (r.if_ignored ? '<h4>Reply na dene par</h4><p>' + esc(r.if_ignored) + '</p>' : '') +
-      '<div class="nd-cta"><a class="btn btn-gold" href="' + wa + '" target="_blank" rel="noopener">CGA se reply karwaiye</a><a class="btn nd-ghost" href="contact.html">Free consultation</a></div>' +
+      offer(r) +
+      '<div class="nd-cta"><a class="btn btn-gold" href="' + wa + '" target="_blank" rel="noopener">WhatsApp par baat kariye</a><a class="btn nd-ghost" href="book-consultation.html">Free 15-min consultation</a></div>' +
       '<p class="nd-disc">Ye AI dwara banayi gayi general samajh hai, legal opinion nahi. Dates aur amount original notice se zaroor milaiye. Har case alag hota hai.</p></div>';
     $('ndRes').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
