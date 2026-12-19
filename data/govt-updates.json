@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-18T02:31:18.969Z",
+  "last_updated": "2026-12-19T02:31:16.937Z",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "",
+          "headline": "New TDS exemption for IFSC aircraft-leasing dividend",
+          "what": "CBDT ne IFSC aircraft-leasing dividends par nayi TDS exemption jaari ki hai. Income Tax 2026 ke kuch mahatvapurn update diye gaye hain.",
+          "who": "Aircraft-leasing IFSC entities aur dividend pane wale vyakti/paristhitiyon par lagu.",
+          "action": "Naye TDS exemption rules check karein jab IFSC aircraft-leasing se dividend mile.",
+          "deadline": "",
+          "source_name": "LiveChennai",
+          "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rcTNDc0xmWjF4dDdWenFSa3RHMWU2UXNIaFQxODVySHRmTFl0NE5NNlRTS2VMNzRnN201aDZYbWlpckExdkQwUXo3cjdHSmZGckY1bkdQUi1PbXl1V0RNYWJ3aHN1OGJaNS1Ma1RvaGY0aFc1OEJja3Bn?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "",
+          "headline": "Provident Fund exemption details ab EPFO ko milenge",
+          "what": "CBDT ne DGIT (Systems) ko adhikar diya hai ki Section 10(25)(ii) ke tehat Provident Fund exemption lene wali entities ki details EPFO ke saath share karein (AY 2024-25 aur 2025-26 ke liye).",
+          "who": "Wo entities jo Section 10(25)(ii) ke tehat Provident Fund exemption claim karti hain.",
+          "action": "Entities apne Provident Fund exemption ki details ready rakhein, kyunki ab EPFO ke pass info jayegi.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cbdt-authorises-dgit-systems-share-provident-fund-exemption-details-epfo.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "-",
+          "ref": "",
+          "headline": "GSTR-9 aur 9C ke turnover limit ki jankari",
+          "what": "GSTR-9 aur GSTR-9C return filing ki applicability, turnover limit aur PAN-based threshold ki guidelines samjhai gayi hain. ₹2 crore par exemption, ₹5 crore par audit threshold ki baat ki gayi hai.",
+          "who": "Sare GST registered taxpayers jinki turnover ₹2 crore ya ₹5 crore ke aas-paas hai.",
+          "action": "Apni annual GST return filing aur audit obligations ko verify karein turnover ke hisab se.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gstr-9-gstr-9c-applicability-turnover-limits-pan-based-thresholds-faqs.html"
+        },
+        {
+          "jur": "Tamil Nadu",
+          "cat": "MSME & Scheme",
+          "authority": "-",
+          "ref": "",
+          "headline": "TN: Rs 1.78 crore driver training subsidy approved",
+          "what": "Tamil Nadu ne 3,000 driver trainees ke liye Rs 1.78 crore annual subsidy scheme approve ki hai. Driver training ke liye yeh scheme lagu hogi.",
+          "who": "Tamil Nadu ke aspiring driver trainees jo training program join karenge.",
+          "action": "Eligible candidates driver training mein bhag lene ke liye apply karein, subsidy ka fayda utha sakte hain.",
+          "deadline": "",
+          "source_name": "DT Next",
+          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXEtRTZSakRCLU5ueC1kSDJCZUZTb0JUMklmLWVUTGJOMTh3T3BVNEN2NlRRVWFMLWppb2draEtSRDRIQ3FHWHNwZE0wRkw2Umt6QV9wOVZ4V3E1RnR5bWdfeEwxT2ppQVlCYkZiTkJGUDBNeXpBSmo4Y1ZBaW5aNU4wQlhvUmJITGlKck00Tm90VThjSlQyZUhsQ1hDQUpTc3NGdS1mbHl3eFRQbEFldldrQ0Qwd9IBwwFBVV95cUxNa0R1LUJGempSNzR2X29yS3g4eDJZTUU4UXRXYmRvV1NBLWI3RXBJR0hUR3JjczFXbjVmX19iQ3Y2RDI3OGpHS1BmRW5JUkxIM08tZW9rbFBzUGszcU1JU3VTZ1FaQXBOMzUyUElUMkRlU1RiRWxKQVVLdXlWNTVtVDJ2RGxtWWpOX2E3LWVSbjRIa2N2MWQyZUd5bjVFVHNxXzU4MkZmUktIUmxWeHNXWEpPSGtUelZXdWR2YXRJNWlCZ0k?oc=5"
+        },
+        {
+          "jur": "Gujarat",
+          "cat": "GST",
+          "authority": "Gujarat AAR",
+          "ref": "",
+          "headline": "Retail potato flakes par 5% GST, industry supply exempt",
+          "what": "Gujarat AAR ne faisla diya ki retail potato flakes par 5% GST lagega. Industrial supplies isse exempt hain.",
+          "who": "Potato flakes bechne wale dealers aur manufacturers, khaaskar Gujarat mein.",
+          "action": "Retail aur industrial supply ka classification check karein aur GST rate accordingly lagayen.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/5-percent-gst-retail-potato-flakes-qualifying-industrial-supplies-exempt-gujarat-aar.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "-",
+          "ref": "",
+          "headline": "Delhi circle rates revised, land value Rs 2 cr/acre tak",
+          "what": "Delhi sarkar ne 12 saal baad agricultural land ke circle rates revise kiye hain. Naye rate kuch jagahon par Rs 2 crore per acre tak pahuch gaye hain.",
+          "who": "Delhi ke agricultural land buyers, sellers aur property dealers.",
+          "action": "Agricultural land ki valuation aur deed registration se pehle naye circle rates dekhen.",
+          "deadline": "",
+          "source_name": "Indian Masterminds",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3Z1SnJSMXpkbi1Fd1dEem9ydlJkVGlIeXZQazlUeE5yamZkaGJBNWNjNlR3eXItTmM4alRuVU4yVmFpSHJTNlpBM3doMXVxNG5ZQXE5ZGdmckFDQ2E5VkY5T0VsV2JyWHdKZU9zSU03dFZBb1ZJamt2dEk5Vm1GZnoyZlZlR0NsN25MUXJHUU1KdXJFeUlxQUNuWlpfXy1ndldzd0hSUWlibVFza0RqOHlQLWF5dEU?oc=5"
+        },
+        {
+          "jur": "Maharashtra",
+          "cat": "Customs / DGFT",
+          "authority": "CAAR Mumbai",
+          "ref": "",
+          "headline": "Cellular, GPS modules par nil basic customs duty",
+          "what": "CAAR Mumbai ke mutabik, CTH 85177990 ke under aane wale cellular communication aur GPS modules par nil basic customs duty lagegi.",
+          "who": "Customs/imports karne wale log aur companies, khaaskar electronics sector mein.",
+          "action": "Import plan karte waqt CTH 85177990 ki eligibility verify karein, duty benefits ka claim karein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cellular-communication-gps-modules-classifiable-cth-85177990-eligible-nil-bcd-caar-mumbai.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
@@ -4235,89 +4331,6 @@
           "deadline": "",
           "source_name": "www.pib.gov.in",
           "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jaUFkNXdVNzFGWGFwLUlVeTRMR1dmZUdMWmZVbDh5UDFWb1U5U0NkN1Fsc3Rtd25YM2EzT3BaQWNEbmNrcTNBQ242bDRGM09GeGhMODJEckxieURqYWl2TmEyR09xc0pyeXNSUjRuYUg4TDJsNG8xY05jZUM?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "Ministry of Commerce/Export Promotion",
-          "ref": "",
-          "headline": "'RELIEF' scheme exporters ke liye launch",
-          "what": "Sarkar ne 'RELIEF' Scheme launch ki hai taaki exporters ko West Asia mein ho rahe logistics disruptions se bachaya ja sake. Scheme ka focus supply chain support par hai.",
-          "who": "India ke sabhi exporters jo West Asia mein logistics disruption se impacted hain.",
-          "action": "Agar aap exporter hain aur aapki export chain disrupt hui hai, to scheme details check karein aur apply karein.",
-          "deadline": "",
-          "source_name": "DD News",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmZqanZTdE1NUG1KY1lUeTFXUGVvR2NCWDQybHhnM3N3cGlTVFpVbnBwUm11TjRKQmtHcWRqb1pTMnlZbWhiRXE0T1luOVlza2hBNnA2MTMyVmg2MzFtWDVHZVA4Zjhpdm9ERm1TcUExTW5sVkJOSkpGN1lHSXRGM3czQzZRRHRkeS1IWDgtcjduRURyeTVTQzkxYnktSUNhVjdDblF2SndsajJEYVRVXw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Labour",
-          "authority": "Ministry of Labour and Employment",
-          "ref": "",
-          "headline": "Labour Code Rules final ho gaye, April se lagu target",
-          "what": "Sarkar ne new Labour Code Rules final kar diye hain, jinka implementation April se target hai. Isse existing labour laws mein badlav aayenge.",
-          "who": "Sabhi employers, industries, HR professionals aur workers.",
-          "action": "Employers apne HR policies aur systems ko nayi Labour Code Rules ke hisaab se update karen.",
-          "deadline": "",
-          "source_name": "illustrated Daily News",
-          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHFTT1BhY25jSTk0ZlZPOEloSUxuMGVIdWNTaXRjZGZRUzhPMVRfU2hCMk1YVW0zcUF6RVhWcnZkWGxGdGJKc1pEUFo1Q25qSG5LNnN5ZEQtdF8yYzRmUEdhY0RmLTlmMEt6Q19zNGdqNDl2QTRQZmQxMXp2NEQ1dzBESFYzb1EySnhoSFRlZkdiY0tEeGJrTC01QzYyemNVOVRSdmhFRXNqeTdQUld0UDNKWXVGU0NyVEltaEp3WQ?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "",
-          "headline": "GST Amendment Verification Process updated",
-          "what": "GSTN ne GST registration/amendment process ke verification rules update kiye hain. Yeh changes portal par lagu ho gaye hain.",
-          "who": "Sabhi GST registered businesses aur nai applicants.",
-          "action": "Jo log registration/amendment filing kar rahe hain, naye verification process ki details GSTN portal se check karen.",
-          "deadline": "",
-          "source_name": "Taxscan",
-          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhXMDAyZjhBZXp6UUFWX1M4XzZXZmc0SGR0RXpFUGYxU0RJeUxTdmZSQzFiVDdMLVpzaEhWSHdqWXowSGNCaVN4bzVDVi1MWkZlNVlZeThGRlNxcVotNHBFRkxEZnl4OEtzelgwY0o5b0MxNVVTTlFtTGIwd25JbXcwTmg4N05pVkp1cS1SekxNZXpiU25BLWZyVDQ5Wm1KQnJiR0xYSGx6TUJRc3I2WjJ5aXE5Q3BHLTNrVw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GST Council",
-          "ref": "",
-          "headline": "57th GST Council ki recommendations",
-          "what": "GST Council ki 57th baithak hui, jismein naye GST rules aur recommendations par faisla hua.",
-          "who": "Sabhi GST taxpayers, businesses aur consultants.",
-          "action": "Council ke orders/jari ki gayi notification ka intazaar karen aur updates follow karen.",
-          "deadline": "",
-          "source_name": "www.pib.gov.in",
-          "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yZmk2bGhmSWd6QmZWRlFtSDJqVy0tZVkxQ25TaVU0dC11UURXRUFXaTJpSDBJNDktbldJYnZ2eno5LW9FakNyMGlzSW81ZlR4cnRkSWUwdFJBNllHTVNpb0d4T3FPRkVKcFNr?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "Central Government",
-          "ref": "",
-          "headline": "Drugs-medical device import clearance gateways badhenge",
-          "what": "Centre ne announce kiya hai ki drugs aur medical devices ke import clearance ke liye naye gateways banaye jayenge. Isse clearance process tezi se hoga.",
-          "who": "Drug aur medical device importers.",
-          "action": "Importers naye clearance gateways ke sarkari update ka intezar karein aur process mein changes ki jaankari rakhein.",
-          "deadline": "",
-          "source_name": "Business Standard",
-          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSzQxc0ZkZDJvVlZkejJORU5nWGdFZWNoN3BwaUk3SmJoeXhJV3FubjhHcHlVcHNTaXdkellZMTBGSVZmWXZiMm96Zm1HTDZBT3VLQXk0d1FoaU9zR1ZPMGEwUkpKTU9kVDJ5NFFQcHF4dHFOakVUVzBFVWJtSUlGMVBkNkx0eDQ3NjFMYmZyanlyeWpGTmhGN0tyTHVuLXFtZnY4YXFDMmo5OVFVcFFMNGRrODczcHZCbkh6UzEyVWxBWHNLcGdSc29lR3AzMXoyTFVlRzlKd1HSAd4BQVVfeXFMTko3alF6dzV2bnBSWWZnaEowMVhfYU5YLUFveGlSVkU0bDJISEF2SUNNTjcxdFFXaEt3LVdWaHAyRXllcHNVa3Vwa1VjLWo2eTJ2b1BhTnRvMURISzBqeW9QT0wxM2ZJeFB6WFdVcmloQ1JlbzN0d29GdVpDcHZJZElSRkJHUFdUWU96dkU0Z3NFbk43SXF0M2d3am1TTkhwRjk4b0Q1NUhUWDBzRnVSU2xJZ1AxU1BkYTYtYUNmemduQ1lXYmM4U0tETzBCaG1uZFIwSXRremJaQTRxQ25R?oc=5"
-        },
-        {
-          "jur": "Uttar Pradesh",
-          "cat": "MSME & Scheme",
-          "authority": "Uttar Pradesh Government",
-          "ref": "",
-          "headline": "UP: ₹1,725 Cr Skill Scheme 75 districts ke liye",
-          "what": "Uttar Pradesh Govt ne ₹1,725 crore ki skill development scheme launch ki hai. Iska target rajya ke sabhi 75 districts ke yuva hain.",
-          "who": "Uttar Pradesh ke 75 districts ke youth, jo skill training aur rozgaar chahte hain.",
-          "action": "Interested youth state government portal ya designated centers par scheme details check karen aur apply karen.",
-          "deadline": "",
-          "source_name": "Indian Masterminds",
-          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzh0T0xwTVU3UkxZa2FITUVjTW1jVUt3QVM1QVhSV2lMc2NIUGVuZlAtenVMNmQ3VEFxRmg4dUZTbmdZYklXNjMxV2ZZRDBzc2ZSaVRITzR4SDF4NEdKOGdEYkJ5ZmROQ1lRclM2T1dWVVplR2VmRDFDV3hFYU8yNGwteWFzc253RU5CZHUyTzJjTDlhWmF6Rjc5bVJoUUVPUTVxS1dKMnM5cTVVWDNPOFI5QVFnZUU1?oc=5"
         }
       ]
     }
