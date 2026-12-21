@@ -9,7 +9,7 @@
   window.__cgaBoost = 1;
 
   var path = (location.pathname || '/').toLowerCase();
-  if (/portal|client-kit|kit-staff|engagement|pay\.html|contact|book-consultation|draft|careers|associate|attendance|partner-dash|404/.test(path)) { return; }
+  if (/portal|client-kit|kit-staff|engagement|pay\.html|contact|book-consultation|draft|careers|associate|attendance|partner-dash|ibsea-agm-2026|\/lp-|404/.test(path)) { return; }
 
   var ENDPOINT = 'https://cga.app.n8n.cloud/webhook/lead';
   var WA = 'https://wa.me/918860084000?text=';
