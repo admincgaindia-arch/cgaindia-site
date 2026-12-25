@@ -3,6 +3,7 @@
 (function () {
   var app = document.getElementById('cp-app');
   if (!app) { return; }
+  app.setAttribute('data-noinl', '');
 
   var css = [
     /* page chrome while a dashboard is open */
@@ -66,8 +67,8 @@
     '#cps-nav .cps-brand,#cps-nav .cps-cap,#cps-nav .cps-help{display:none}',
     '#cps-nav a{white-space:nowrap;padding:7px 11px;font-size:.84rem;margin:0;flex:none}',
     '#cps-nav .cps-ic{width:22px;height:22px}',
-    '#cps-quick{grid-template-columns:repeat(2,minmax(0,1fr))}',
-    'body.cp-dash .cp-card{padding:1.05rem 1rem}}'
+    '#cps-quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}','#cps-quick a{flex-direction:column;align-items:flex-start;gap:8px;padding:12px}','#cps-quick span{display:none}','#cps-quick b{font-size:.88rem}',
+    'body.cp-dash .cp-card{padding:1.05rem 1rem}','body.cp-dash .cp-hero{padding:16px}','body.cp-dash .cp-hero h2{font-size:1.15rem}','body.cp-dash .cp-hero-sub{font-size:.82rem}','body.cp-dash .cp-when{display:none}','body.cp-dash .cp-hero-r{width:100%;flex-direction:row;justify-content:flex-start}}'
   ].join('\n');
   var st = document.createElement('style'); st.id = 'cps-css'; st.textContent = css; document.head.appendChild(st);
 
@@ -153,7 +154,15 @@
       ensureShell();
       quick();
       var r = role();
-      var kids = Array.prototype.slice.call(app.children);
+      if (r === 'client') {
+        Array.prototype.forEach.call(app.children, function (el) {
+          if (el.classList.contains('cp-hero') || el.id === 'cps-quick' || el.classList.contains('cp-kpis')) { return; }
+          var h = el.querySelector('h2'), t = h ? h.textContent : '';
+          var o = /Meri services/i.test(t) ? 1 : (/sign karna baaki/i.test(t) ? 0 : (el.id === 'cv-box' ? 2 : (el.id === 'cp-locker' ? 3 : 4)));
+          el.style.order = o;
+        });
+      }
+      var kids = Array.prototype.slice.call(app.children).sort(function (a, b) { return (Number(a.style.order) || 0) - (Number(b.style.order) || 0); });
       var items = [];
       var k = app.querySelector('.cp-kpis');
       if (k) { k.id = k.id || 'cps-overview'; items.push(['#' + k.id, 'Overview', 'chart']); }
