@@ -35,11 +35,11 @@
     'body.cp-dash #cp-app>.cp-kpis{order:-2}',
     'body.cp-dash .cp-hero{border-radius:18px;padding:22px 24px;background:linear-gradient(115deg,#082236 0%,#0b2d4a 45%,#005176 100%);box-shadow:0 10px 30px -18px rgba(8,34,54,.7)}',
     'body.cp-dash .cp-hero:after{background:radial-gradient(circle,rgba(75,189,216,.28),rgba(75,189,216,0) 70%)}',
-    'body.cp-dash .cp-hero-av{background:#fff;color:#0b2d4a;border-radius:14px}',
+    
     'body.cp-dash .cp-hero h2{font-size:1.45rem;letter-spacing:.2px}',
     'body.cp-dash .cp-card{border:1px solid #e1e8ee;border-radius:16px;box-shadow:0 1px 2px rgba(16,42,67,.04);padding:1.35rem 1.5rem;scroll-margin-top:96px}',
     'body.cp-dash .cp-card>h2,body.cp-dash .lk-h h2{font-size:1.12rem!important;color:#0b2d4a;letter-spacing:.1px}',
-    'body.cp-dash .cp-kpis{gap:14px;scroll-margin-top:96px}',
+    'body.cp-dash .cp-kpis{gap:12px;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));scroll-margin-top:96px}',
     'body.cp-dash .cp-kpi{border-radius:14px;border:1px solid #e1e8ee;box-shadow:0 1px 2px rgba(16,42,67,.04)}',
     'body.cp-dash .cp-tabs{background:#fff;border:1px solid #e1e8ee;border-radius:14px;padding:6px;gap:4px;scroll-margin-top:96px}',
     'body.cp-dash .cp-tab{border:0;border-radius:10px;padding:.55rem 1rem;color:#4b5d6b}',
@@ -161,8 +161,10 @@
         if (el.classList.contains('cp-hero') || el.classList.contains('cp-kpis') || el.id === 'cps-quick') { return; }
         var label = '';
         if (el.classList.contains('cp-tabs')) { label = r === 'admin' || r === 'senior' ? 'Kaam aur tools' : 'Mera kaam'; }
+        else if (el.id === 'atWrap') { label = 'Aaj ki attendance'; }
         else {
-          var h = el.querySelector('h2, h3');
+          if (el.classList.contains('cp-eng')) { return; }
+          var h = el.querySelector('h2');
           if (!h) { return; }
           label = h.textContent;
         }
