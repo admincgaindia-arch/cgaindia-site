@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-24T02:31:16.040Z",
+  "last_updated": "2026-12-25T02:31:21.361Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "PF Amnesty Scheme ab 6 mahine aur badh gaya",
+          "what": "Sarkar ne PF trusts ko regularise karne ki amnesty scheme ki deadline 6 mahine aur badha di hai.",
+          "who": "PF trusts aur unke employers jinhe compliance mein dikat aayi thi.",
+          "action": "Agar ab tak registration/procedure pending tha to 6 mahine ka extra samay mila hai, jaldi kaam poora karein.",
+          "deadline": "",
+          "source_name": "The Economic Times",
+          "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXZUc28tZ0FaeEwyOUEtTklHVzRnZXdNWHhxSEdnMXpjSXdzV3BKaGRGOW1VTF9uZlVEYzBhTmRORGc5Nm5iV2tQekV1QVozZkthQTk4Sm94UWhjeTRpZW1abDZLSUhVVjE5NU5YX05oRGozN1EyeUtHQnZUYUtxU0p0SzNXa2hkMktvcHN0amNObEh2WFVjMU1Hdk16dW4wVFctX194MmhmMG91SGRRb0ctSFBNSGlJVFcyQlAwUGNoVEhFUTBSZlV0R1N3TTk2RmtpSzVXNEVLVDhrQmNhOC1HVDHSAeoBQVVfeXFMT25yY1gtVlJnNW84eV9LMzVqQ1paeFR1Q24zRUc5T0pBRU5DUHI0dTc2TTAyTDE4bHBfX0EzZzdXSkwzQ2hGYklPbEQwdWFkMmFXSGN5OFMtSlNTbC10OXNMa2p3alZvRTZEWlJyVFlKWkJkRjl3ZEw2ZW0yQnVYdGNXaGFRamlKWlQ4VVp6ZC1qYmJIN1ZZRHRPc1phczdfdnVnMmRiXzlHTnBTdkRiU3E5czlHQ3BpYWFQVUt1SG5MdXhHdE1wTm01dlk1OHJpUThQUGNXLXFoNTUweDdnTTFMMmJYOUZpeGp3?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi Excise Policy mein liquor retail margin 5-15% ho sakta hai",
+          "what": "Delhi ki nayi excise policy mein liquor brands par 5-15% tak retail margins propose hua hai.",
+          "who": "Liquor shop owners aur distributors Delhi mein.",
+          "action": "Nayi policy aane par margins, pricing aur stock planning par nazar rakhein.",
+          "deadline": "",
+          "source_name": "Aabkari Times",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFpQc1QwOThtSURucjdmNm9EZ1BtWGIwUFFCbkF0T3FoakdwUTg2MjhqbnNIMXNNV2RkWVlEUVJ1RVhSai01OGZIeS1GOEF6aThFc0djZDFiVWlLN0J2VHhNRkwtMUdmTC1rSVk3bV9FNklXVnRmdFdaLW42VmpFb3Q5WEp2TjVScXJSdXRYWGFDRl9yN2lDb2dSR2c5d0dDajYzb01Mcw?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "GST",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi GST Bill: Small businesses ke liye compliance aasan hoga",
+          "what": "Delhi ki GST Bill se compliance process aasan aur traders/small businesses ko fayda hoga, aisa CM ne kaha hai.",
+          "who": "Delhi ke small businesses, traders aur GST taxpayers.",
+          "action": "Nayi Bill ki compliance guidelines ko samjhein aur relevant provisions par amal karein.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2pyX25oT1FpT1BDTnAtTm80NHFtWndwWTB4M2NuUy1KREdaX1lJVjduZU1pWXQ0dGhOSFBHSUNfNE96ZWFLckpaVU4tQ09jVWlaWWJRYnJmMTliSFd1OTZDUzVnak9TdmNEdzFCMElwb2ZFcC1SUmFuZlZHWFZvSl9heUxDbUNlTEFvUWo4QzJWaWpfeEo0ZmpMNUlHSVMxd3JMM3FZNmJUaUFWLUZv?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPFO ne 2025-26 PF deposit interest rate 8.25% rakha",
+          "what": "EPFO ne PF deposits par 2025-26 ke liye 8.25% interest rate continue rakha hai.",
+          "who": "Saare employees aur employers jin ka PF account hai.",
+          "action": "Naye financial year ke liye budgeting aur payroll calculations mein is rate ka istemal karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTFnVmFyMnlVQ2IxS3E3SEpDTUJDbzU5bXU0NUhMNzlxcDBSVllEdmNWVlE5TDNFM3BvRHJEN0NuZU0zbE5xN0tSN2hEcUV4SHV4RzBIUVI4SmZYeW4tYkhJdFcxRm01R2tVUlZvWktTV3hjMkZ2V0Z2b1lOby1lZWVuMjRPZVVINncwOA?oc=5"
+        },
+        {
+          "jur": "Andhra Pradesh",
+          "cat": "MSME & Scheme",
+          "authority": "Not specified",
+          "ref": "",
+          "headline": "Andhra Pradesh mein MSMEs ko 94,626 crore ke loan mile",
+          "what": "State ke MSMEs ko ₹94,626 crore ke loans provide kiye gaye hain.",
+          "who": "Andhra Pradesh ke MSME businesses.",
+          "action": "Agar aap eligible MSME hain to loan scheme details aur process ko check karein.",
+          "deadline": "",
+          "source_name": "The New Indian Express",
+          "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmdVNkZuemhrTGJKNFRiQldmcjY4TE1hMmdQNFMxR09fVWt0RVhvZVpTeGQ0Zl82RFk4R0pZVVBFU21mQU5xYTNWLUU4a193QmtDMUtuS3gxbE0weTZ0WGtUMkJRNkl4RGZkakVzU09MRGRKbGxIWkIzWTlCN25jSU05Mm80YlBsbXRuOGdfQXE5djM0eFNoLWprTUdBckpTeERfM3JwNWRqZHpvQkY5OHFtNjNGWWRCc1ZDRDFFSjTSAc4BQVVfeXFMUDNHa2NrV2hpX1ZleHlwM3VGeVhteFc1eG5xYWRvM3otQWsyaml4dE4tUFdtRDV6aF9oWFZUOC1jTG1QekZaRnB0Y19OZzMySkFnc1pacHpjOEpWa2VMbjY2ak5UOEZseExta0owcTNsMHJtdmN6Zzh0R2hLOXlad2dXY2dFVXlGUjRqTTZqUURTcXJYS05RMVNfR3NwczVRSTN6MVlqeUVpN09TN001Tm5WaTBhM3RXTlJtdi01SjBZcHQzczJPYkNJV3V1SEE?oc=5"
+        },
+        {
+          "jur": "Goa",
+          "cat": "Other",
+          "authority": "Government of India",
+          "ref": "",
+          "headline": "Goa mein STs ki 2001 Census ke hisaab se sankhya notified",
+          "what": "Sarkar ne Goa mein STs ki 2001 Census ki sankhya 9.9% notify ki hai.",
+          "who": "Goa government departments aur policy makers jinko census data ki zarurat hai.",
+          "action": "Aapne kisi policy ya survey mein ST ki definition/data use karna hai to nayi notification follow karein.",
+          "deadline": "",
+          "source_name": "Business Standard",
+          "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT25TZzAxaHpxMlJ3R2EteFJNS1BDTVZDV1lheXFaNWZ4OXA1MG1Td2tzUFIxUFl4clVyejRNelhtYjhXN1hyYTNSNDlTSk1BUVZtUi1RYXlURTR6Wkx5eHJyRjE4bjJZaXJqNjVHOW01MVFWNXBxZUZYMzJwLS1nSHJ6ZjVTUzd6eG1HY2s5TVFtVzExWTd0SkFicTV3c1h4UjFqYVRkRXl3QnkzbmxqREZzQ1NDbGhPejJEMC1aMkRqWS1weFJPSUljU0ZpSFRFYmpXU29B0gHbAUFVX3lxTE05NTZJdC1naGlTREQtbmNLVWd3akd3TXNRcFJXUXE2YjBlVU9keTFHQlJWTk5NLWJhMVFrcEFpYjZlU0M5ZkNvMVVWdUVnV3J0NHNvR3lVcXVBdkRCaHdyaGVrcjN6eTkzdl9jS3JZTld6WnhmTTVQWEtmWDBhWmJTYTZEM245MjBBYXFzU2ZIRDFUaGxYTGEtZFlNcmFrYnBpM2NFTTZ6bWd1dDBKa05oWTB0VjlrUTNEWDI0NlJUSXgzTE54S3lpSUpfbm5FX3FwNEg5RXFjUGpFOA?oc=5"
+        },
+        {
+          "jur": "Odisha",
+          "cat": "MSME & Scheme",
+          "authority": "Not specified",
+          "ref": "",
+          "headline": "Odisha PMFME scheme mein aage, global food processing focus",
+          "what": "2026 Food Processing Conclave mein Odisha ne PMFME scheme ka global impact highlight kiya.",
+          "who": "Odisha ke food processing sector, MSMEs aur nayi industry stakeholders.",
+          "action": "PMFME scheme ke benefits, support aur conclave outcomes ka review karein agar sector se jude hain.",
+          "deadline": "",
+          "source_name": "Pragativadi",
+          "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3NJRGJqQmVXalk1ajlTZF85YUpITkFFSTl4dkFnVDc0ZnNzbTBhbE5QaHRaR3JsM3FoSnhiTGo1amx0WjhWZmN2ejFaU2NMTWZuTC1BX0VqWHNxcnVsYmRSX3BoX1lCYmpKSmtLXzBPQVZCZzBxMGJTWWFNeTNmM0pMbmhWc3UyQWtySmQ0TEExdXlGUjdCQXh3bVczb3FrcHBYWkc0N3pKZw?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -4157,128 +4253,6 @@
           "deadline": "",
           "source_name": "taxguru.in",
           "source_url": "https://taxguru.in/goods-and-service-tax/gst-rwa-maintenance-rs-7-500-taxable-full-18-percent-telangana-aar.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "items": [
-        {
-          "jur": "Delhi",
-          "cat": "Other",
-          "authority": "Delhi government",
-          "ref": "",
-          "headline": "Delhi govt notifies 2026 Act for public services",
-          "what": "Delhi sarkar ne 2026 ka Act notify kiya hai, jismein public services ki time-bound delivery ka provision hai.",
-          "who": "Delhi mein public services lene wale sabhi nagrik aur businesses.",
-          "action": "Aapko public services ke liye apply karte waqt naye Act ke rules ka dhyan rakhna hoga.",
-          "deadline": "",
-          "source_name": "Hindustan Times",
-          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVmRyN1FiRUt5OFdyVm4tbXlqVDIzemNrTVJjZVp2OExud2pQNGtJLXhnXzY5SmZLUW5GSXpJUnBmX0lzLXhsdWNpTkJKQ1loNXRHZUZUZHdKekdTQnVNRktfcEZMVzdLR0t1X1l2MFlTa2E0dUVLVzN2eTIzM0NvOU1URDhURTlZUm9XcDBoLTRLbjByZjFJd3RRMk9aVTBOQzJsRXdQUHNqVUpkX3ZibERHX01BTGJYeVlHMk9RQXpjUkc5cXJQYV9HakZLajZMR2htX2JvX1NpZUduY0VIUtIB5gFBVV95cUxQR1FDMDlqcXlsaDQzcEVFR3ZCbVl0UnBtNXhHSDU2ZUYzUjlUN0RERkdWUUpsWXFFaDRYblJKSUlOb3hYMkxyc01Xd2hhZTlqVTZFMlh1TkswUkZoY0Q3cGtKMDFFSGd4Q1FFc3I5b0lZSmlFeUJaMW9SS19PMVYxWXVsMFBOQVpYYkp3R2psclJtRmZvRThCWnRNaWFVRFdMUVV3aG9HUVZnS0ZxMlU2b2JRMlpHcFpQZzIzcFMtRGhGYy0ybU45d1VTcVdrZHA2aGp4RkxjWTVONmw1ZkdueGhBQzlFUQ?oc=5"
-        },
-        {
-          "jur": "Odisha",
-          "cat": "MSME & Scheme",
-          "authority": "Odisha government",
-          "ref": "",
-          "headline": "Odisha approves ₹394 Cr free Wi-Fi scheme in colleges",
-          "what": "Odisha sarkar ne ₹394 crore ki scheme approve ki hai, jo 601 state colleges mein free Wi-Fi degi.",
-          "who": "Odisha ke 601 sarkari colleges aur unn mein padhne wale students/staff.",
-          "action": "College admin ko scheme ke implementation ki guidelines ka intezaar karna hoga.",
-          "deadline": "",
-          "source_name": "Business Standard",
-          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGd6N2VMQTZScEdvUmR5MmNYcTJMc21KSWFuMnViYVlmV2NocUFJN3hpRjYya0V2T1pYRUZ2aWFnT3dRMlYyNVMxelFISnFOYkQ5R1RPRjg0YUF1NkI1dlFQY1VwV1g2YmFpb3YwdkNtRVlYWHR3MkpoWGVVT19CaGdhSldCQUczNEx5OXJHTFFtdzVLbGQ4aVNES1V0Uks4NUVvQTZqazE3Ti0zU1VpNkgwRHB3OXJ3LVA0VG91VHJyWE5yeWlXS3VINXRTRDNHN1EtZ9IB2gFBVV95cUxPbDFLZHNKd2JFeklXcGw1MFEzOWE0WUNwbUdDRjJPSDB1cnlncEpsT3lFZWszcmZMdTY0dVlNVERUWFp4d1dnQnhxb01tOUFGUzkxNmNoY25TX2drbWVsdmxRenViaXprVzlhdDBqV2JBNFRxYVRxUmtqNWVEX0E3YXBnRzBpUVVxcnA1aWhwcThXNWlxOVYzSTVwNkZLdmowSDZOUUZrWVg4djU1U2ZQV2VtdC1OMzdPLTl3SnM3aHd2REFRUlZzMXJ3a19oT0NKZk5ubzJEenZIZw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "Central government",
-          "ref": "",
-          "headline": "India extends Halal cert for Egypt meat exports",
-          "what": "Bharat ne Egypt ko hone wale meat exports ke liye Halal certification ki facility extend ki hai.",
-          "who": "Meat export businesses jo Egypt ko export karte hain.",
-          "action": "Exporters ko Halal certification process ko follow karna padega jab Egypt ko export karein.",
-          "deadline": "",
-          "source_name": "The Economic Times",
-          "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmdfcEZCbVRpMjN3Q2JDUkJ3S0E2Nms2Ui1OdTR0U005YU9CWERJQVllTXZMQmtnVXdiNDdmeTZRZWFzLXc1TWQ4ZncwSEZlejNmeXlfMlQ1VWZrVjV2eDY2NE55UGlvM1Vfc2g3TnJFU1k3aEtBU2xocEhObU0wWG9KWmU0XzRMZTlYT1lJQnduWndsYU0zRnRKUUJBS3g5Q3JBOXRXQU9sMGV4NDF4Q2NtUHN0Z0ptNHhsYXg0Z0o1MVVPLWg3ckRBMEJ3MkRlcV9tT1NET0hLZnZaM1VITXVHdw?oc=5"
-        },
-        {
-          "jur": "Kerala",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "Kerala Excise Dept",
-          "ref": "",
-          "headline": "Kerala Excise bans new liquor licences",
-          "what": "Keralam Excise dept ne naye liquor licences dena temporarily rok diye hain jab tak nayi state liquor policy nahi aati.",
-          "who": "Kerala mein nayi liquor licences lene wale restaurants, hotels aur clubs.",
-          "action": "Naye applicants ko final liquor policy aane tak wait karna padega.",
-          "deadline": "",
-          "source_name": "The Hindu",
-          "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWtoRDZYbEYxeFZDWVJJYl8yZ0hpNEo2c0d1bmNLZ2xtY3ByUk9xdHNPY3Fab2RNb2tqZkU3TEluSXNkOFZRSXo2cXNIaWJIQ0JPNmpzWmktZWQ4bVZSdE5td09Jb1Yxb3NnOHpUMFNLdVlQNjMwdURaVEsxWDlwVVBaS2tTdWFDbkdHNGpDZEJkc05VdDR5MFdMd1ZXQWFCYmt3TkFRMzlxQl9uMnNJNFdhOTRiVjVxQ0s1Wk02c3ZjUGtsV0JiTFA5aTZLVmZLSmh6Sk5XclM4QnhBRlhYZzdUcExNUmFzTmE2YjBVTjk0YzBiUGZSWkg1ZUtiT1JlMmfSAYgCQVVfeXFMTXlVNVpZZjFldzM0eTE1cnVtQnBEWHd3dkUxUzFLMGdVM1g2R2FiQWJiOU1ZZEVjTWFXV2xqT3NqZnNSVG9CNFhJWTJsd25CcHg2UXROS2JWT28tWGY1MjlKZ2FrdkJTVnpBeWVXZDUxQmlLbm5KQ2tGdC1xSF9UYUtEU3pKS2hJNkp4XzdLd3JQeWlqdzRLUEZ1OXdrVDZjbENaTjNwd0JsZzZMak5GX2VwaFlWTk0tQ2FlanVfeEpuYXo4RlpQdTh3MEVZMkVmSXJrYjVReUdyeXVtQUQyMU1ZejB5SHdaWWhzV3ZxODRuNXBvRjJEd0hITndMaE9MM1NPcGUxYnVL?oc=5"
-        },
-        {
-          "jur": "Gujarat",
-          "cat": "GST",
-          "authority": "Gujarat AAR",
-          "ref": "",
-          "headline": "Bio packing bags HSN 39269099 at 5% GST: Gujarat AAR",
-          "what": "Biodegradable packing bags ki supply HSN 39269099 ke under 5% GST se taxable hai. Ye Gujarat AAR ka ruling hai.",
-          "who": "Packing bag manufacturers aur traders jo Gujarat mein GST mein registered hain.",
-          "action": "Aapko is product par 5% GST lagaana padega, HSN code 39269099 use karke.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/biodegradable-packing-bags-classified-hsn-39269099-5-percent-gst-gujarat-aar.html"
-        },
-        {
-          "jur": "Telangana",
-          "cat": "GST",
-          "authority": "Telangana AAR",
-          "ref": "",
-          "headline": "RWA Maintenance above ₹7,500 full 18% GST: Telangana",
-          "what": "Telangana AAR ke hisaab se agar RWA maintenance charges ₹7,500 se zyada hain, to poori amount par 18% GST lagega.",
-          "who": "Residential Welfare Associations aur unke members jinke monthly charges ₹7,500 se upar hain.",
-          "action": "RWA ko ₹7,500 ke upar poore amount par 18% GST collect karna hoga.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-rwa-maintenance-rs-7-500-taxable-full-18-percent-telangana-aar.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Labour",
-          "authority": "Central govt/Ministry/Agency (as per programme)",
-          "ref": "",
-          "headline": "Dewas, MP: Labour Codes awareness, capacity-building",
-          "what": "Madhya Pradesh ke Dewas mein district level par Labour Codes par awareness aur capacity-building programme hua.",
-          "who": "Kshetra ke industrial establishments, business owners aur workers.",
-          "action": "Aap apne HR/legal team se Labour Codes ki latest compliance check karwaen.",
-          "deadline": "",
-          "source_name": "TRIPURA STAR NEWS",
-          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1N3Q0pJSTMtamVhZXhhazl5UFJfaGR0dENVNjIzQW5rN3VsNTV5amZTWFVMNGp5QnJvdFVxUjFJUG9nMmMtNmhEc2lBNGhzMm93dXRNelpfUGc0aVFISjh6Q2s2VXJlQ3dGNkZXeUtFQTgyQlM1NUpUT2R0emtsZ1cwMmdkN2xEZHJJMlJ3U1VzeVJvUnJMVjhaRGJyQjRwel9DMUFNS2oxNzFMblJ2eGZJUDhXYVRqNzJDWGUxTi10a0VVZkxDYXJ3VzZxU3N1MFRRb3ZYby1Zd09JUUVsZA?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "MCA / ROC",
-          "authority": "MCA",
-          "ref": "",
-          "headline": "MCA portal glitches, repeated filing troubles continue",
-          "what": "MCA portal mein glitches ki wajah se corporate filings baar-baar ho rahi hain aur operations disrupt ho rahe hain.",
-          "who": "Sabhi companies, LLPs, professionals jo MCA portal par filings karte hain.",
-          "action": "Filing duplicate na ho, iske liye filings ki receipts ko check karein. Further update ke liye MCA ki website dekhein.",
-          "deadline": "",
-          "source_name": "Business Standard",
-          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVV5SzBxREEwck1QMmdQdXp1M2ZxZVZHWXNXSFdXa1lCYmJJMEVDaERBcDhyR2Z6Ri1hSjRVU28tam9NOXN4TmQ0Szl6QTFHLTZPb0Vaa2FDMl93MzNzZXV1dk1jWDB1VEJYT0lUUGl2Z3FaS1FZQnBWNURDMmg5TFBVYTFrZ2lTak5rR2NEZ2s0Wk5QMTRKaDA2cExnUU1nRU9VSzYwSlZSdU1acFl1UDFlR3hpLXdtajhsV0FQSnpFd0xVTnlsSjd2NmRUbWZMLW1IbVoyS0k3OWhq0gHcAUFVX3lxTE1xVXlLMHFEQTByTVAyZ1B1enUzZnFlVkdZc1dIV1drWUJiYkkwRUNoREFwOHJHZnpGLWFKNFVTby1qb005c3hOZDRLOXpBMUctNk9vRVprYUMyX3czM3NldXV2TWNYMHVUQlhPSVRQaXZncVpLUVlCcFY1REMyaDlMUFVhMWtnaVNqTmtHY0RnazRaTlAxNEpoMDZwTGdRTWdFT1VLNjBKVlJ1TVpwWXVQMWVHeGktd21qOGxXQVBKekV3TFVOeWxKN3Y2ZFRtZkwtbUhtWjJLSTc5aGo?oc=5"
-        },
-        {
-          "jur": "Jammu and Kashmir",
-          "cat": "MSME & Scheme",
-          "authority": "J&K government",
-          "ref": "",
-          "headline": "J&K notifies biz reforms, enterprises can start on self-declaration",
-          "what": "Jammu & Kashmir sarkar ne naye business reforms notify kiye hain jisme self-declaration par hi business start ho sakta hai.",
-          "who": "J&K mein naye business aur enterprise shuru karne wale log aur firms.",
-          "action": "Naye applicants ab self-declaration basis par apna business shuru kar sakte hain, detailed rules sarkari website par dekhein.",
-          "deadline": "",
-          "source_name": "Greater Kashmir",
-          "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYnpUMXdDVHZYc2RDVDU5bEJKTExJN3NIRWVzQWUzV19LQzlCWDBQR0c1M2pBZ0FmTDVLTlNOZ3FtYnhLNm5xaHR6SVRmTmhabHhhU0drZ1NyMkl3a0FTbHFVR0tLSGRHenMwU0M5RFNhc0dqenljSGhqVno5aUQtYTYtbThQWXVienktSFh4WkYxa2lKVUdLT3hkeWU0cDdYY3VLd1I3X3dFT2J3NXl5bDV5VFFpQTBMOHZvaTVySldkV1lYblpQWDRJbkM5OW9zNkxjZTdtOUhoZXJYODNqdDdud9IB4wFBVV95cUxNYnpUMXdDVHZYc2RDVDU5bEJKTExJN3NIRWVzQWUzV19LQzlCWDBQR0c1M2pBZ0FmTDVLTlNOZ3FtYnhLNm5xaHR6SVRmTmhabHhhU0drZ1NyMkl3a0FTbHFVR0tLSGRHenMwU0M5RFNhc0dqenljSGhqVno5aUQtYTYtbThQWXVienktSFh4WkYxa2lKVUdLT3hkeWU0cDdYY3VLd1I3X3dFT2J3NXl5bDV5VFFpQTBMOHZvaTVySldkV1lYblpQWDRJbkM5OW9zNkxjZTdtOUhoZXJYODNqdDdudw?oc=5"
         }
       ]
     }
