@@ -6,7 +6,7 @@
 
   var css = [
     /* page chrome while a dashboard is open */
-    'body.cp-dash .page-hero{display:none}',
+    'body.cp-dash .page-hero,body.cp-dash .tm-hero{display:none}',
     'body.cp-dash{background:#f3f6f9}',
     'body.cp-dash main,body.cp-dash .cp-wrap{background:transparent}',
     '#cps-shell{display:block}','body.cp-dash .cp-sec{max-width:1340px;padding-top:18px!important}',
