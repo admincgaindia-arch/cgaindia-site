@@ -620,6 +620,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
 
 <style>
 #cp-app{--cp-navy:#0b4a6e;--cp-sky:#4fb8d8;--cp-line:#dfe7ec;--cp-mute:#5a6b76}
+.cv-big{font-size:2rem;font-weight:800;color:#17773f;margin:.2rem 0 .8rem;line-height:1.1}.cv-big small{display:block;font-size:.82rem;font-weight:500;color:var(--cp-slate,#5a6b75)}.cv-sav{border-left:4px solid #17773f}.cv-ref{border-left:4px solid var(--cp-sky,#4bbdd8)}.cv-steps{list-style:none;display:flex;gap:0;margin:.7rem 0 .2rem;padding:0;overflow-x:auto}.cv-steps li{flex:1;min-width:74px;text-align:center;position:relative;font-size:.72rem;color:#7a8a94}.cv-steps li:before{content:'';position:absolute;top:11px;left:-50%;width:100%;height:2px;background:#dbe4ea;z-index:0}.cv-steps li:first-child:before{display:none}.cv-steps li i{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#e6edf1;color:#5a6b75;font-style:normal;font-weight:700;font-size:.72rem;position:relative;z-index:1}.cv-steps li span{display:block;margin-top:.25rem;line-height:1.2}.cv-steps li.done i{background:#17773f;color:#fff}.cv-steps li.done:before,.cv-steps li.now:before{background:#17773f}.cv-steps li.now i{background:var(--cp-navy,#0b4a6e);color:#fff;box-shadow:0 0 0 4px rgba(11,74,110,.15)}.cv-steps li.now span{color:var(--cp-navy,#0b4a6e);font-weight:700}
 .cp-card{background:#fff;border:1px solid var(--cp-line);border-radius:14px;padding:1.3rem 1.4rem;margin:0 0 1.1rem;box-shadow:0 2px 14px rgba(11,74,110,.06)}
 .cp-grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:1.1rem}
 .cp-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:0 0 1.1rem}
@@ -800,8 +801,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
   function engCard(e, mode) {
     var pct = Math.round(e.stage / 6 * 100);
     var h = '<div class="cp-eng"><div class="cp-eng-h"><div><h3>' + esc(e.service) + (e.tier ? ' <span class="cp-meta">(' + esc(e.tier) + ')</span>' : '') + '</h3><div class="cp-meta">' + esc(e.eng_id) + ' &middot; ' + esc(e.created) + (mode !== 'client' && e.client ? ' &middot; <b style="color:#1d2a33">' + esc(e.client) + '</b>' : '') + '</div></div><div><span class="cp-badge ' + stCls(e) + '">' + esc(stTxt(e)) + '</span></div></div>' +
-      '<div class="cp-bar"><i style="width:' + pct + '%"></i></div><div class="cp-meta">' + pct + '% complete' + (e.eta ? ' &middot; Expected: <b>' + esc(e.eta) + '</b>' : '') + (e.stage_note ? ' &middot; ' + esc(e.stage_note) : '') + '</div>' +
-      '<div class="cp-money"><span>Fee: <b>' + rs(e.fee) + '</b></span><span>Paid: <b>' + rs(e.paid) + '</b></span><span>Pending: <b class="' + (e.pending > 0 ? 'cp-due' : '') + '">' + rs(e.pending) + '</b></span>' + (mode !== 'client' ? '<span>Staff: <b>' + esc(e.assigned_to || 'Not assigned') + '</b></span>' : '') + '</div>';
+      (mode === 'client' ? steps(e) : '') + '<div class="cp-bar"><i style="width:' + pct + '%"></i></div><div class="cp-meta">' + pct + '% complete' + (e.eta ? ' &middot; Expected: <b>' + esc(e.eta) + '</b>' : '') + (e.stage_note ? ' &middot; ' + esc(e.stage_note) : '') + '</div>' +
+      '<div class="cp-money"><span>Fee: <b>' + rs(e.fee) + '</b></span><span>Paid: <b>' + rs(e.paid) + '</b></span><span>Pending: <b class="' + (e.pending > 0 ? 'cp-due' : '') + '">' + rs(e.pending) + '</b></span>' + (mode !== 'client' ? '<span>Staff: <b>' + esc(e.assigned_to || 'Not assigned') + '</b></span>' : (e.assigned_to ? '<span>Aapka kaam dekh rahe: <b>' + esc(e.assigned_to) + '</b></span>' : '')) + '</div>';
     if (mode !== 'client' && (e.mobile || e.email)) { h += '<div class="cp-meta" style="margin-top:.35rem">' + (e.mobile ? '<a href="tel:' + esc(e.mobile) + '">' + esc(e.mobile) + '</a> &middot; <a href="https://wa.me/' + esc(String(e.mobile).replace(/[^0-9]/g, '').replace(/^(\d{10})$/, '91$1')) + '" target="_blank" rel="noopener">WhatsApp</a> &middot; ' : '') + esc(e.email || '') + (e.gstin ? ' &middot; GSTIN ' + esc(e.gstin) : '') + '</div>'; }
     if (mode !== 'client' && e.notes) { h += '<div class="cp-meta" style="margin-top:.35rem;background:#fffbe8;padding:.4rem .6rem;border-radius:6px">Internal: ' + esc(e.notes) + '</div>'; }
     h += '<div class="cp-row"><a class="cp-btn o s" href="' + esc(e.link) + '" target="_blank" rel="noopener">Tracker &amp; letter</a>';
@@ -859,11 +860,68 @@ fbq('init','1350244116690583');fbq('track','PageView');
     if (perfD && Date.now() - perfAt < 60000) { perfDraw(); return; }
     fetch('https://cga.app.n8n.cloud/webhook/cga-portal-perf', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token: S.token }) }).then(function (x) { return x.json(); }).then(function (x) { perfD = x; perfAt = Date.now(); perfDraw(); }).catch(function () { var box = document.getElementById('perf-box'); if (box) { box.innerHTML = '<p class="cp-msg e">Network error. Refresh kariye.</p>'; } });
   }
+
+  var VAPI = 'https://cga.app.n8n.cloud/webhook/cga-portal-value';
+  var SAV_KINDS = ['GST refund mila', 'Income tax refund mila', 'Penalty / late fee bachi', 'Tax bachaya (sahi planning)', 'Notice / demand khatam karwayi', 'Interest bachaya', 'Doosra'];
+  var REF_ST = ['New', 'Contacted', 'Client', 'Not interested'];
+  function vcall(body) { if (S && S.token) { body.token = S.token; } return fetch(VAPI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }); }
+  function cvDraw(R) {
+    var box = document.getElementById('cv-box'); if (!box) { return; }
+    if (!R || !R.ok) { box.innerHTML = ''; return; }
+    var SV = R.savings || { total: 0, list: [] }, RF = R.referral || {};
+    var h = '<div class="cp-card cv-sav"><h2 style="margin-top:0;font-size:1.15rem">CGA ne aapke liye kya bachaya</h2>';
+    if (SV.total > 0) {
+      h += '<div class="cv-big">' + rs(SV.total) + '<small>refund, penalty aur tax mein aapki kul bachat</small></div>';
+      h += '<div class="cp-scroll"><table class="cp-tbl"><tr><th>Tareekh</th><th>FY</th><th>Kya hua</th><th>Rakam</th><th>Detail</th></tr>' + SV.list.map(function (x) { return '<tr><td>' + esc(x.date) + '</td><td>' + esc(x.fy) + '</td><td>' + esc(x.kind) + '</td><td><b>' + rs(x.amount) + '</b></td><td>' + esc(x.note || '') + '</td></tr>'; }).join('') + '</table></div>';
+    } else {
+      h += '<p class="cp-meta">Jaise hi CGA aapke liye koi refund dilwayegi, penalty bachayegi ya tax bachayegi, uska hisaab yahan judta jayega.</p>';
+    }
+    h += '</div>';
+    var link = RF.link || '', wa = 'https://wa.me/?text=' + encodeURIComponent('Main apna Tax, GST aur company ka kaam CGA (Canjain Global Advisors) se karwata hoon. Bharosemand team hai. Aap bhi baat kariye: ' + link);
+    h += '<div class="cp-card cv-ref"><h2 style="margin-top:0;font-size:1.15rem">Apne jaan-pehchaan walon ko CGA se jodiye</h2>'
+      + '<p class="cp-meta">Aapke refer kiye har vyakti ke CGA client banne par aapki agli fees mein <b>' + rs(RF.credit_per_client || 500) + ' ka credit</b>. Aapka link:</p>'
+      + '<div class="cp-row"><input class="cp-in" id="cv-link" readonly value="' + esc(link) + '" style="max-width:360px"><button class="cp-btn o s" id="cv-copy">Copy</button><a class="cp-btn s" href="' + wa + '" target="_blank" rel="noopener">WhatsApp par bhejiye</a></div>'
+      + '<div class="cp-kpis" style="margin:.8rem 0"><div class="cp-kpi"><small>Refer kiye</small><b>' + (RF.total || 0) + '</b></div><div class="cp-kpi"><small>Client bane</small><b>' + (RF.joined || 0) + '</b></div><div class="cp-kpi"><small>Aapka credit</small><b>' + rs(RF.credit || 0) + '</b></div></div>'
+      + '<details' + ((RF.total || 0) ? '' : ' open') + '><summary style="cursor:pointer;font-weight:600">Seedha naam aur number bhejiye</summary><div class="cp-act on" style="display:block;margin-top:.5rem"><div class="g"><div><label class="cp-lbl">Naam</label><input class="cp-in" id="cv-n" maxlength="80"></div><div><label class="cp-lbl">Mobile</label><input class="cp-in" id="cv-m" inputmode="numeric" maxlength="13"></div><div><label class="cp-lbl">Kaam (jaise GST, ITR, company)</label><input class="cp-in" id="cv-s" maxlength="80"></div><div><label class="cp-lbl">Shehar</label><input class="cp-in" id="cv-c" maxlength="40"></div></div><div class="cp-row"><button class="cp-btn" id="cv-go">Refer kariye</button></div><p class="cp-msg" id="cv-msg"></p></div></details>';
+    if ((RF.list || []).length) { h += '<div class="cp-scroll" style="margin-top:.6rem"><table class="cp-tbl"><tr><th>Tareekh</th><th>Naam</th><th>Kaam</th><th>Status</th><th>Credit</th></tr>' + RF.list.map(function (x) { return '<tr><td>' + esc(x.date) + '</td><td>' + esc(x.name) + '</td><td>' + esc(x.service || '') + '</td><td>' + esc(x.status) + '</td><td>' + (x.credit ? rs(x.credit) : '-') + '</td></tr>'; }).join('') + '</table></div>'; }
+    h += '</div>';
+    box.innerHTML = h;
+    var cp = document.getElementById('cv-copy'); if (cp) { cp.onclick = function () { var i = document.getElementById('cv-link'); i.select(); try { navigator.clipboard.writeText(i.value); } catch (e) { document.execCommand('copy'); } cp.textContent = 'Copied'; }; }
+    var go = document.getElementById('cv-go');
+    if (go) { go.onclick = function () { var m = document.getElementById('cv-msg'); go.disabled = true; m.className = 'cp-msg'; m.textContent = 'Bhej rahe hain...';
+      vcall({ action: 'refer', name: document.getElementById('cv-n').value, mobile: document.getElementById('cv-m').value, service: document.getElementById('cv-s').value, city: document.getElementById('cv-c').value }).then(function (r) {
+        go.disabled = false; if (r && r.ok) { m.className = 'cp-msg ok'; m.textContent = r.msg; setTimeout(cvLoad, 1200); } else { m.className = 'cp-msg e'; m.textContent = (r && r.error) || 'Dobara try kariye.'; } }).catch(function () { go.disabled = false; m.className = 'cp-msg e'; m.textContent = 'Network error.'; }); }; }
+  }
+  function cvLoad() { vcall({ action: 'get' }).then(cvDraw).catch(function () { var b = document.getElementById('cv-box'); if (b) { b.innerHTML = ''; } }); }
+  function tvLoad() {
+    var box = document.getElementById('tv-box'); if (!box) { return; }
+    vcall({ action: 'staff_get' }).then(function (R) {
+      if (!R || !R.ok) { box.innerHTML = '<p class="cp-meta">' + esc((R && R.error) || 'Load nahi hua.') + '</p>'; return; }
+      var h = '<h3 style="font-size:1rem;margin:.2rem 0 .4rem">Client ki bachat jodiye</h3><p class="cp-meta">Jab bhi refund mile, penalty bache ya notice khatam ho, yahan entry kariye. Client ko portal par "CGA ne aapke liye kya bachaya" mein dikhega.</p>'
+        + '<div class="cp-act on" style="display:block"><div class="g"><div><label class="cp-lbl">Client ka portal email ya mobile</label><input class="cp-in" id="tv-c"></div><div><label class="cp-lbl">Kya hua</label><select class="cp-in" id="tv-k">' + SAV_KINDS.map(function (k) { return '<option>' + esc(k) + '</option>'; }).join('') + '</select></div><div><label class="cp-lbl">Rakam (Rs)</label><input class="cp-in" id="tv-a" inputmode="numeric"></div><div><label class="cp-lbl">FY</label><input class="cp-in" id="tv-f" value="2026-27"></div><div style="grid-column:1/-1"><label class="cp-lbl">Detail (client ko dikhega)</label><input class="cp-in" id="tv-n" maxlength="200" placeholder="Jaise: FY 2024-25 inverted duty refund, RFD-06 dt 21.12.2026"></div></div><div class="cp-row"><button class="cp-btn" id="tv-go">Save kariye</button></div><p class="cp-msg" id="tv-msg"></p></div>'
+        + '<p class="cp-meta" style="margin-top:.6rem">Sab clients ki kul bachat: <b>' + rs(R.savings_total) + '</b></p>';
+      if ((R.savings || []).length) { h += '<div class="cp-scroll"><table class="cp-tbl"><tr><th>Tareekh</th><th>Client</th><th>Kya hua</th><th>Rakam</th><th>Detail</th><th>By</th></tr>' + R.savings.map(function (x) { return '<tr><td>' + esc(x.date) + '</td><td>' + esc(x.client) + '</td><td>' + esc(x.kind) + '</td><td>' + rs(x.amount) + '</td><td>' + esc(x.note || '') + '</td><td>' + esc(x.by || '') + '</td></tr>'; }).join('') + '</table></div>'; }
+      h += '<h3 style="font-size:1rem;margin:1.4rem 0 .4rem">Referrals (' + (R.referrals || []).length + ')</h3><p class="cp-meta">Naye referral ko 1 working day mein call kariye. Client ban jaye to status "Client" kariye: refer karne wale ko ' + rs(R.credit_per_client) + ' credit apne aap judega.</p>';
+      h += (R.referrals || []).length ? '<div class="cp-scroll"><table class="cp-tbl"><tr><th>Tareekh</th><th>Naam</th><th>Mobile</th><th>Kaam / shehar</th><th>Refer kiya</th><th>Status</th></tr>' + R.referrals.map(function (x) { return '<tr><td>' + esc(x.date) + '</td><td>' + esc(x.name) + (x.note ? '<br><span class="cp-meta">' + esc(x.note) + '</span>' : '') + '</td><td><a href="tel:' + esc(x.mobile) + '">' + esc(x.mobile) + '</a></td><td>' + esc(x.service || '') + (x.city ? ' / ' + esc(x.city) : '') + '</td><td>' + esc(x.referrer) + '</td><td><select class="cp-in" data-rs="' + esc(x.ref_id) + '" style="min-width:130px">' + REF_ST.map(function (st) { return '<option' + (st === x.status ? ' selected' : '') + '>' + st + '</option>'; }).join('') + '</select></td></tr>'; }).join('') + '</table></div>' : '<p class="cp-meta">Abhi koi referral nahi.</p>';
+      box.innerHTML = h;
+      document.getElementById('tv-go').onclick = function () { var b = this, m = document.getElementById('tv-msg'); b.disabled = true; m.className = 'cp-msg'; m.textContent = 'Save ho raha hai...';
+        vcall({ action: 'save_add', client: document.getElementById('tv-c').value, kind: document.getElementById('tv-k').value, amount: document.getElementById('tv-a').value, fy: document.getElementById('tv-f').value, note: document.getElementById('tv-n').value }).then(function (r) {
+          b.disabled = false; if (r && r.ok) { m.className = 'cp-msg ok'; m.textContent = r.msg; setTimeout(tvLoad, 1500); } else { m.className = 'cp-msg e'; m.textContent = (r && r.error) || 'Save nahi hua.'; } }).catch(function () { b.disabled = false; m.className = 'cp-msg e'; m.textContent = 'Network error.'; }); };
+      Array.prototype.forEach.call(box.querySelectorAll('[data-rs]'), function (sel) { sel.onchange = function () { sel.disabled = true; vcall({ action: 'ref_status', ref_id: sel.getAttribute('data-rs'), status: sel.value }).then(function (r) { sel.disabled = false; if (!r || !r.ok) { alertBox((r && r.error) || 'Update nahi hua.'); } }).catch(function () { sel.disabled = false; }); }; });
+    }).catch(function () { box.innerHTML = '<p class="cp-meta">Network error.</p>'; });
+  }
+  function alertBox(t) { var m = document.getElementById('tv-msg'); if (m) { m.className = 'cp-msg e'; m.textContent = t; } }
+  var STEP_DEF = ['Kaam mila', 'Documents mile', 'Taiyaari', 'Review', 'Aapki approval', 'File / submit', 'Poora'];
+  function steps(e) {
+    var L = (D.stages && D.stages.length) ? D.stages : STEP_DEF, cur = Math.max(0, Math.min(L.length - 1, Number(e.stage) || 0));
+    return '<ol class="cv-steps">' + L.map(function (s, i) { return '<li class="' + (i < cur ? 'done' : (i === cur ? 'now' : '')) + '"><i>' + (i < cur ? '&#10003;' : (i + 1)) + '</i><span>' + esc(s) + '</span></li>'; }).join('') + '</ol>';
+  }
   function render() {
     var r = D.role, t = D.totals || {}, h = header();
     if (r === 'client') {
       h += kpis([['Services', t.services], ['Chal rahe', t.active], ['Complete', t.completed], ['Total paid', rs(t.paid)], ['Pending dues', rs(t.pending), t.pending > 0]]);
       h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Meri services</h2>' + ((D.engagements || []).length ? D.engagements.map(function (e) { return engCard(e, 'client'); }).join('') : '<p class="cp-meta">Abhi koi service record nahi hai.</p>') + '<div class="cp-row"><a class="cp-btn" href="services.html">Nayi service lijiye</a><a class="cp-btn o" href="https://wa.me/918860084000?text=PORTAL" target="_blank" rel="noopener">WhatsApp support</a></div></div>';
+      h += '<div id="cv-box"></div>';
       if (D.kit_pending) { h += '<div class="cp-card" style="border-left:4px solid #e0a100"><h2 style="margin-top:0;font-size:1.15rem">Client Documentation sign karna baaki hai</h2><p class="cp-meta">Engagement terms, Schedule of Compliances aur Letter of Authority online sign kariye. Lagbhag 10 minute lagenge.</p><div class="cp-row"><a class="cp-btn" href="' + esc(D.kit_pending) + '">Abhi sign kariye</a></div></div>'; }
       if (D.kits_signed && D.kits_signed.length) { h += '<div class="cp-card" style="border-left:4px solid #17773f"><h2 style="margin-top:0;font-size:1.15rem">Meri signed engagement / Client Documentation</h2><p class="cp-meta">Aapne CGA ke saath jo engagement terms, Schedule of Compliances aur Letter of Authority OTP se sign kiye, unki signed copy hamesha yahan rahegi. Kholiye, print ya PDF save kariye.</p>' + D.kits_signed.map(function (k) { return '<div class="cp-row" style="justify-content:space-between;border-top:1px solid #e3eaef;padding:.55rem 0;margin:0"><div><b>' + esc(k.name || 'Client Documentation') + '</b><br><span class="cp-meta">Ref. ' + esc(k.kit_id) + (k.fy ? ' &middot; FY ' + esc(k.fy) : '') + ' &middot; Signed ' + esc(k.signed_at) + (k.signer ? ' by ' + esc(k.signer) : '') + '</span></div><a class="cp-btn o s" href="' + esc(k.link) + '" target="_blank" rel="noopener">Signed copy dekhiye</a></div>'; }).join('') + '</div>'; }
       if (D.compliance) { var CC = D.compliance; h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Mera compliance calendar</h2><p class="cp-meta">Ye due dates aapke Schedule of Compliances se hain. CGA har date se pehle aapse data mangega.</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.5rem;margin:.6rem 0">' + (CC.calendar || []).map(function (x) { return '<div style="border:1px solid #e3eaef;border-radius:8px;padding:.45rem .6rem;font-size:.86rem"><b style="display:block;color:#0b4a6e;font-size:.78rem">' + esc(new Date(x.d + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })) + '</b>' + esc(x.t) + '</div>'; }).join('') + '</div><details><summary style="cursor:pointer;font-weight:600">CGA ki zimmedari wali compliances (' + (CC.items || []).length + ')</summary><ul style="margin:.5rem 0 0 1rem;padding:0">' + (CC.items || []).map(function (i) { return '<li style="margin:.25rem 0">' + esc(i.name) + ' <span class="cp-meta">(' + esc(i.freq) + ', ' + esc(i.when) + ')</span></li>'; }).join('') + '</ul></details><div class="cp-row"><a class="cp-btn o" href="' + esc(CC.link) + '">Signed documents dekhiye</a></div></div>'; }
@@ -874,6 +932,7 @@ fbq('init','1350244116690583');fbq('track','PageView');
       h += kpis(k);
       var tabs = [['work', (r === 'admin' || r === 'senior') ? 'All engagements' : 'Mera kaam']];
       tabs.push(['fmt', 'Formats (free)']);
+      tabs.push(['val', 'Bachat & Referrals']);
       if (r === 'admin' || r === 'senior') { tabs.push(['perf', 'Staff ka kaam']); }
       if (r === 'admin') { tabs.push(['pay', 'Payments']); tabs.push(['team', 'Team']); tabs.push(['viewas', 'Kisi ka dashboard']); }
       h += '<div class="cp-tabs">' + tabs.map(function (x) { return '<button class="cp-tab' + (tab === x[0] ? ' on' : '') + '" data-tab="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
@@ -883,6 +942,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
         h += L.length ? L.map(function (e) { return engCard(e, r); }).join('') : '<div class="cp-card"><p class="cp-meta">' + (r === 'staff' ? 'Abhi aapko koi kaam allot nahi hai.' : 'Koi record nahi.') + '</p></div>';
       } else if (tab === 'pay') {
         h += '<div class="cp-card"><div class="cp-kpis" style="margin-bottom:.6rem"><div class="cp-kpi"><small>Is mahine</small><b>' + rs(t.revenue_month) + '</b></div><div class="cp-kpi"><small>Total online</small><b>' + rs(t.revenue_all) + '</b></div></div>' + payTable(D.payments, true) + '</div>';
+      } else if (tab === 'val') {
+        h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">Client ki bachat aur referrals</h2><div id="tv-box"><p class="cp-meta">Load ho raha hai...</p></div></div>';
       } else if (tab === 'fmt') {
         h += '<div class="cp-card"><h2 style="margin-top:0;font-size:1.15rem">CGA Formats Library &mdash; team ke liye free</h2><p class="cp-meta">Website par ye formats clients ko paid milte hain. CGA team inhe client ke kaam ke liye free use kar sakti hai: <b>Copy</b> se apni Google Docs copy banaiye (original kabhi edit nahi hota), ya Word / PDF download kariye.</p><p class="cp-meta" style="background:#fff4e0;border-left:4px solid #8a5a00;padding:.5rem .7rem;border-radius:6px">Ye links client ya bahar kisi ko forward mat kariye. Client ko khud format chahiye to <a href="templates.html" target="_blank" rel="noopener">templates page</a> ka link bhejiye. Client ka kaam ho to bhara hua final document hi bhejiye.</p><input class="cp-in cp-search" id="fmt-q" placeholder="Search format: rent, director, gift, GST..." style="margin:.4rem 0 .8rem"><div id="fmt-box"><p class="cp-meta">Formats load ho rahe hain...</p></div></div>';
       } else if (tab === 'perf') {
@@ -925,6 +986,8 @@ fbq('init','1350244116690583');fbq('track','PageView');
     document.getElementById('cp-ref').onclick = dash;
     if (document.getElementById('perf-box')) { perfLoad(); }
     if (document.getElementById('fmt-box')) { fmtLoad(); }
+    if (document.getElementById('cv-box')) { cvLoad(); }
+    if (document.getElementById('tv-box')) { tvLoad(); }
     Array.prototype.forEach.call(document.querySelectorAll('[data-pp]'), function (b) { b.onclick = function () { perfP = Number(b.getAttribute('data-pp')); render(); }; });
     Array.prototype.forEach.call(document.querySelectorAll('[data-tab]'), function (b) { b.onclick = function () { tab = b.getAttribute('data-tab'); render(); }; });
     var q = document.getElementById('cp-q');
