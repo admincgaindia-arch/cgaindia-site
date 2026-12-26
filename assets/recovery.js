@@ -44,7 +44,7 @@
     }
     if (f.udyam.value === 'micro-small' && dInv !== null && dInv > 45) { routes.push(['hot', 'MSME Samadhaan (MSMED Act)', 'Micro/Small supplier ko 45 din se zyada deri par buyer se compound interest maangne ka haq hai, aur MSME Samadhaan portal par case daala ja sakta hai. Invoice ' + dInv + ' din purani hai.']); }
     routes.push(['base', 'Legal notice: ₹999 (GST sahit)', 'Advocate ka drafted demand notice, aapke documents milne ke 1 working day mein. Zyadatar maamle notice ke baad hi settle ho jaate hain.']);
-    routes.push(['base', 'GST aur tax ka hissa (CA team)', 'Jo paisa nahi mila, uska GST already bhar diya hai to uska hisaab, aur bad debt ka income tax treatment: CGA ki CA team dekhegi.']);
+    routes.push(['base', 'GST aur tax ka hissa (tax team)', 'Jo paisa nahi mila, uska GST already bhar diya hai to uska hisaab, aur bad debt ka income tax treatment: CGA ki tax team dekhegi.']);
     var body = { kind: 'enquiry', name: f.name.value.trim(), mobile: mob, email: f.email.value.trim().toLowerCase(), city: f.city.value.trim(), service: '', service_name: 'Recovery Desk' + (cheque ? ' - cheque bounce' : '') + ' - ' + inr(amt), website: f.website.value, page: location.pathname,
       message: 'Firm: ' + f.firm.value.trim() + ' | Party: ' + f.debtor.value.trim() + (f.dcity.value ? ' (' + f.dcity.value.trim() + ')' : '') + ' | Amount: ' + inr(amt) + ' | Oldest invoice: ' + f.invdate.value + ' (' + dInv + ' din) | Udyam: ' + (f.udyam.value || '-') + ' | Cheque bounce: ' + (cheque ? 'haan, memo ' + (f.memodate.value || '-') : 'nahi') + ' | Notes: ' + f.notes.value.trim() };
     var b = f.querySelector('button[type=submit]'); b.disabled = true; msg.className = 'rd-msg'; msg.textContent = 'Check ho raha hai...';
