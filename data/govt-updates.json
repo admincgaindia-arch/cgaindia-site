@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-25T02:31:21.361Z",
+  "last_updated": "2026-12-26T02:31:16.215Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPFO ne PF amnesty scheme 6 mahine badhaya",
+          "what": "EPFO ne provident fund amnesty scheme ko 6 mahine ke liye extend kiya hai. Employers aur trusts ko compliance ka ek aur mauka milega.",
+          "who": "Private aur government employers, trusts jinhone PF compliance nahi kiya tha.",
+          "action": "Scheme mein enroll karke pending PF dues settle karen. Extra time mila hai.",
+          "deadline": "",
+          "source_name": "Livemint",
+          "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNY1VtYURKLW1ISzY5QTFQSTc5MWxrdFBkc2otU0Fubm0xT2M4d292dEwyMC1sbm9fdWR2bHNXOHdiYW5DQTNIaG1GNnBWcGJwVllBc3EzeUZMXzRERWVlMjJfYmFMSmF4YXJCTERIcmhiN0Z0RkN0V1c2VHlCYXE5MlRsU2c1Tk1vSWRLamFFV3pKbWRFTG1DclB6MkVXRDlHUXNRRGs5WXBqaDByNnhFalZSNlJfcWJ5dmxMOWpRTjFOUE43RGpqaFNfMDVNRkNYRExBQ05VdnFXekwtY1pCMUFBQ2J5UEthblk1VVRFdEpBTUgwUkdvQndQQ19lcnFEMHFIQ1lGY0ZJZ9IBjwJBVV95cUxQeFF2WG1jcXBybzVENUN1XzhSTnBCOW40SkR5QTZySUJXNHU1VmlRYUZMWXZpZ0NoMF8yalA1Z0ZwTVNXdFk5dmJ0bEliZUY4MFdmWEh6SlVmeXo1dVN3M0VySlpnTUNZUUs3WGZQNlNBeUtGUWJVU3QwSlB1SHZkcS1GdGVhSWxSaG4yeDBXbDdRbFJEWUdoWDkyal9XUUVSanYtdUd6bnk4Y0h4Qm12MGU3aXh1ZW12OWtCcFJvQm53NWdUSVFSVkdWbktuU2xnMHg5eGJSQU9CcjM1a0pFQnUyS2JNQ295bEVveEN4WWtCZFNTZG1Ea2l3YzNEVUZ5Ujd6NWhUTmdxcjBsMEFz"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "GSTN",
+          "ref": "",
+          "headline": "RCM self-invoice ke liye GST e-invoicing 1 Jan 2027 se laazmi",
+          "what": "GSTN ne announce kiya hai ki Reverse Charge Mechanism (RCM) ke self-invoices par e-invoicing mandatory hoga 1 January 2027 se.",
+          "who": "Wo businesses jo RCM ke andar self-invoice banate hain.",
+          "action": "Apne billing process ko 1 Jan 2027 tak e-invoicing ke hisaab se update karen.",
+          "deadline": "01 Jan 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/mandatory-gst-invoicing-rcm-invoices-1-january-2027.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "Notification 168/2026",
+          "headline": "Gujarat Water Supply Board ko income tax exemption",
+          "what": "CBDT ne Gujarat Water Supply and Sewerage Board ko income tax exemption di hai, Notification 168/2026 ke tehat tax years 2026-27 se 2030-31 ke liye.",
+          "who": "Sirf Gujarat Water Supply aur Sewerage Board par lagu.",
+          "action": "Board income tax mein is exemption ko claim kar sakta hai, conditions dhyan se dekhein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cbdt-notifies-gujarat-water-supply-sewerage-board-tax-exemption.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "GSTN",
+          "ref": "",
+          "headline": "GST Rule 37A: Supplier ne default kiya to ITC phir se le sakte hain",
+          "what": "FY 2025-26 ke liye GST Rule 37A me change: Supplier ne agar time par GSTR-3B file nahi ki, aap apna ITC phir se reclaim kar sakte hain - lekin pehle reconciliation karna hoga.",
+          "who": "Wo sab businesses jinka supplier ne default kiya tha aur ITC reverse karna pada tha.",
+          "action": "Apne GSTR-3B aur supplier ki filings reconcile karen, double claim na ho. Sirf eligible ITC reclaim karein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/gst-rule-37a-30-november-reconcile-supplier-defaults-reclaiming-itc.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi Govt ka tax revenue 4.9% badha FY 2025-26 mein",
+          "what": "Delhi government ka tax revenue FY 2025-26 mein 4.9% badhkar ₹62,350 crore ho gaya hai. Sarkari sankhyaon ke hisaab se aaye mein izafa.",
+          "who": "Delhi ki businesses, traders aur professionals; indirect impact.",
+          "action": "Policy aur compliance updates ke liye figures refer karen. Koi nai rate ya rule nahi announced.",
+          "deadline": "",
+          "source_name": "Hindustan Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG9UUWdDUjhuT3FPN0JZcEdsdXhYYzZiZHpIb3RUaGZZakxhVnVzYS0yMFFtcHZCTDd4QmE2eFJ6ZW1aeE1hUFRQbDNoelkybkt4TzN0YjBYUW1ReHBNRmRpV2w1QktMd0hVcWJuam9KZzlPVGU5RmozZ2EtNjFneXM3dFdkZzZnU3MybWlGRDlJa0ZyVklZWUlIczcyVW5mMVZGc0l6S0R5bFFaY0lIRFJzUmFtWjJqSVhIVkFuUjVWcGtLcndQZ0NLTdIBywFBVV95cUxNRG9UUWdDUjhuT3FPN0JZcEdsdXhYYzZiZHpIb3RUaGZZakxhVnVzYS0yMFFtcHZCTDd4QmE2eFJ6ZW1aeE1hUFRQbDNoelkybkt4TzN0YjBYUW1ReHBNRmRpV2w1QktMd0hVcWJuam9KZzlPVGU5RmozZ2EtNjFneXM3dFdkZzZnU3MybWlGRDlJa0ZyVklZWUlIczcyVW5mMVZGc0l6S0R5bFFaY0lIRFJzUmFtWjJqSVhIVkFuUjVWcGtLcndQZ0NLTQ?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi GST Bill se compliance aasaan, traders ko fayda",
+          "what": "Naya Delhi GST Bill aane se compliance burden kam hoga. Chhote vyapariyon aur traders ko asaani milegi.",
+          "who": "Delhi ke small businesses aur GST traders.",
+          "action": "Bill ke nai provisions ka detail aane par apna GST system review karen.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2pyX25oT1FpT1BDTnAtTm80NHFtWndwWTB4M2NuUy1KREdaX1lJVjduZU1pWXQ0dGhOSFBHSUNfNE96ZWFLckpaVU4tQ09jVWlaWWJRYnJmMTliSFd1OTZDUzVnak9TdmNEdzFCMElwb2ZFcC1SUmFuZlZHWFZvSl9heUxDbUNlTEFvUWo4QzJWaWpfeEo0ZmpMNUlHSVMxd3JMM3FZNmJUaUFWLUZv?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Government",
+          "ref": "",
+          "headline": "Delhi sarkar ka MSMEs ke liye export ko badhava",
+          "what": "State govt ne MSMEs ko international bazaar tak pahunchne ki initiative liya hai, buyer-seller meet mein bayan diya gaya.",
+          "who": "Delhi ki MSMEs jo export karna chahte hain.",
+          "action": "Export-Linked government initiative ko closely follow karen aur naye mauke dekhein.",
+          "deadline": "",
+          "source_name": "ANI News",
+          "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMHF3M3JWODVVQWYtVElZSEJlUUpoYXRPbmZHME5yMG5ZSXNTOGFFT0hGZTRYN1NiTWZ4Mmh4al92YTNZRzJKSDN0d3NrWjhKWGhVWHpVQjlPelNLVUxGUi1xQ1d3UExfNTA3WFk3Vnc1WW01ZGNoN1VkUWxFbThKSUhGTmVfckU3dVVBZHBJd0dMME1XN0U2V1lwLUQyUU00Z2J2d0NXVmlKNURSVDd1YTNKQ2ljUFpycW9ENEFVOG0ycjV0TmtocjZoazVZczlrTXZRd0xUdjZISUQxcnludllJcnJRcUpSMXUzUk9zTzZLTEpNUlRoYjdsMXNJUk95NFE?"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
@@ -4183,76 +4279,6 @@
           "deadline": "",
           "source_name": "Kashmir News Service",
           "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1RaTFVfaWpCRTJXbV96N2dncXZmMjR4RERObUxkNzRST0laU2toV3A2VW80SUJoYjRTWm5iZndrUkhzbmFRbGRWa2hicWRFMk16aElYVWE5Mm5yRng4aWZuclYyRjA4R0VOdTBWMVNmcE9IQ2lDU2JWbi1ydEJnNjJYYVVkUzJMT1dWX25ScGpsc1lEOVdmejVZeU5EdGxXZEp2LWM3a0VReFBVYVFLVFcwQy1Hckt0NFE?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "items": [
-        {
-          "jur": "Tamil Nadu",
-          "cat": "GST",
-          "authority": "Tamil Nadu Govt",
-          "ref": "",
-          "headline": "Tamil Nadu GST refund process made faster",
-          "what": "Tamil Nadu government ne GST law mein amendment kiya hai jisse refunds jaldi mil sakenge.",
-          "who": "Sabhi GST taxpayers jo refund claim karte hain Tamil Nadu mein.",
-          "action": "Agar refund claim pending hai, process mein kuch changes aaye hon to naye rules check karo.",
-          "deadline": "",
-          "source_name": "DT Next",
-          "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUxBVkVnMlY5NjFINW5qODdEUzh6LU5xcE5OT1htd1lDMkQyLWpUbzhKazN5bnNCd1lMUml2Q1M4ZVVYeTBKZjVyZjdDYmhMOElGU19sVVpFX0dtN0xUWk41NW84d3NnR2huR29ialVRcGZNTUtjQlg1bTA4MXJjOWxZRGo3NDljX0w00gGYAUFVX3lxTFBRdWRBeFFlcUZibENRRTc5MlA1ZnR1dTVYSENCdWxpYTJsNllSZ0ZGX001eDJUcHJOd3ZMRVczOG94SzhrZERGanNJZEU0QkV4TmlRWHVvT0dhbWwxODRvMXFNeW1XZGE3eVhpSjhKQXJoUDZlUl9TVXVDMHVUel9pMTNNdGFwcEdsdVl3WEl0TmRJTlFmTGdP?oc=5"
-        },
-        {
-          "jur": "Chhattisgarh",
-          "cat": "GST",
-          "authority": "Chhattisgarh AAR",
-          "ref": "",
-          "headline": "IIM Raipur ki consultancy par 18% GST: Chhattisgarh AAR",
-          "what": "Chhattisgarh AAR ne decide kiya hai ki IIM Raipur Foundation ki consultancy services under Rural Livelihood Project par 18% GST lagega.",
-          "who": "IIM Raipur Foundation aur koi bhi similar consultancy service provider Chhattisgarh mein.",
-          "action": "Aap agar consultancy de rahe hain aise project par, apne invoices mein 18% GST lagayein.",
-          "deadline": "",
-          "source_name": "LiveLawBiz",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUG42a0xmNGJqLUp0VHg3cGVvZmwtbDlyamJzellMOEFZVlBkekwzOXlQRHg0ME5pNl85M25KRFd6VGQ4VTlaMk1VeWxPMzcwU3pGWGZMaEw0Y05CbVFERG5BOFBZSXR4UFhZSHNUZV9fYm1Lck16MjVBWkR4ODA3WHFEZ08wMk5FMzVyQ25qT3k2QXRQR0RFcFdLUGhEcWIzNFVjSThfRmFkLXB20gGsAUFVX3lxTE5QbjZrTGY0YmotSnRUeDdwZW9mbC1sOXJqYnN6WUw4QVlWUGR6TDM5eVBEeDQwTmk2XzkzbkpEV3pUZDhVOVoyTVV5bE8zNzBTekZYZkxoTDRjTkJtUUREbkE4UFlJdHhQWFlIc1RlX19ibUtyTXoyNUFaRHg4MDdYcURnTzAyTkUzNXJDbmpPeTZBdFBHREVwV0tQaERxYjM0VWNJOF9GYWQtcHY?oc=5"
-        },
-        {
-          "jur": "Karnataka",
-          "cat": "GST",
-          "authority": "Karnataka AAR",
-          "ref": "",
-          "headline": "Cashew nut shell liquid par 5% GST, HSN code bhi fix",
-          "what": "Karnataka AAR ne decide kiya hai ki crude cashew nut shell liquid HSN 13021920 ke under aayega aur is par 5% GST lagega.",
-          "who": "Business ya manufacturer jo cashew nut shell liquid deal karte hain.",
-          "action": "Billing karte waqt is HSN code ke saath 5% GST rate apply karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/crude-cashew-nut-shell-liquid-classifiable-hsn-13021920-taxable-5-percent-gst-karnataka-aar.html"
-        },
-        {
-          "jur": "Gujarat",
-          "cat": "GST",
-          "authority": "Gujarat AAR",
-          "ref": "",
-          "headline": "Biodegradable packing bags par 5% GST, HSN bhi fixed",
-          "what": "Gujarat AAR ne decide kiya koi bhi biodegradable packing bag HSN 39269099 ke under aayega aur 5% GST lagega.",
-          "who": "Manufacturer aur trader jo biodegradable packing bags sale karte hain Gujarat mein.",
-          "action": "Tax invoice mein HSN 39269099 dikhayein aur 5% GST lagayein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/biodegradable-packing-bags-classified-hsn-39269099-5-percent-gst-gujarat-aar.html"
-        },
-        {
-          "jur": "Telangana",
-          "cat": "GST",
-          "authority": "Telangana AAR",
-          "ref": "",
-          "headline": "RWA maintenance ₹7500 se upar par poora 18% GST lagega",
-          "what": "Telangana AAR ne decide kiya hai ki agar Resident Welfare Association (RWA) ko maintenance charge ₹7,500 se jyada hai to poori amount par 18% GST lagega.",
-          "who": "Sabhi housing societies/RWA, aur unke members Telangana mein.",
-          "action": "Maintenance charge collection par full 18% GST apply karein agar ₹7,500 se upar ho.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-rwa-maintenance-rs-7-500-taxable-full-18-percent-telangana-aar.html"
         }
       ]
     }
