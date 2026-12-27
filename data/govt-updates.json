@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-26T02:31:16.215Z",
+  "last_updated": "2026-12-27T02:31:13.871Z",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "MCA / ROC",
+          "authority": "Corporate Laws Amendment Bill, 2026",
+          "ref": "",
+          "headline": "DIN deactivate/cancel rules propose hue",
+          "what": "Corporate Laws Amendment Bill, 2026 mein DIN (Director Identification Number) ko deactivate ya cancel karne ki provisions propose hui hain. Ye disqualification aur KYC compliance se judi hui hain.",
+          "who": "Sabhi company directors jinke DIN active hain, un par lagu.",
+          "action": "DIN compliance aur KYC updates check karo. Disqualification rules samjho.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/company-law/din-deactivation-cancellation-corporate-laws-amendment-bill-2026.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "State Tax & Stamp Duty",
+          "authority": "Delhi Excise Policy",
+          "ref": "",
+          "headline": "Liquor par retail margin 5-15% propose",
+          "what": "Delhi Excise Policy ke draft mein liquor brands ke liye 5-15% retail margin introduce karna propose hua hai.",
+          "who": "Delhi ke liquor retailers aur wholesalers ke liye hai.",
+          "action": "Retail margin proposal ka wait karo, official notification aane par margin policy check karo.",
+          "deadline": "",
+          "source_name": "Aabkari Times",
+          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFpQc1QwOThtSURucjdmNm9EZ1BtWGIwUFFCbkF0T3FoakdwUTg2MjhqbnNIMXNNV2RkWVlEUVJ1RVhSai01OGZIeS1GOEF6aThFc0djZDFiVWlLN0J2VHhNRkwtMUdmTC1rSVk3bV9FNklXVnRmdFdaLW42VmpFb3Q5WEp2TjVScXJSdXRYWGFDRl9yN2lDb2dSR2c5d0dDajYzb01Mcw?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "Customs / DGFT",
+          "authority": "CAAR Delhi",
+          "ref": "",
+          "headline": "Sugarcane residue ki custom duty classification",
+          "what": "CAAR Delhi ne bola untreated sugarcane residue CTH 1214 mein aata hai, treated residue CTH 2308 mein.",
+          "who": "Import/export karne wale jo sugarcane residues ka dealing karte hain.",
+          "action": "Apne sugarcane residue ka tarika (treated/untreated) check karo aur sahi custom category dekho.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/untreated-sugarcane-residues-fall-cth-1214-treated-residues-cth-2308-caar-delhi.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "GST Council",
+          "ref": "",
+          "headline": "GST Council ki 57th meeting: naye recommendation",
+          "what": "GST Council ki 57th meeting mein naye recommendations diye gaye hain. Details abhi update ki jaayengi.",
+          "who": "Sabhi GST taxpayers par impact ho sakta hai.",
+          "action": "Official summary aur notifications aane ka wait karo, naye rules aur changes padho.",
+          "deadline": "",
+          "source_name": "Press Information Bureau",
+          "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1cndQTHE3LUdXcGlicEF5X3Z3Sm5FdU9LcEE5NXdNcGs3VUFzRHVwQnB6ZzJBSlY1Rmd6d0lWQjJUUHlybDJzZzdNZUxteFNWWkRvQjlfenBtcTM3MVJXZVNwZ3NmVXQtWFVGcDRucktOcXpvTHZlSlB3aU5xdw?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "DGFT",
+          "ref": "",
+          "headline": "Computer hardware import authorisation aur ek saal badha",
+          "what": "Computer hardware import authorisation system ko ek aur saal ke liye extend kar diya gaya hai.",
+          "who": "India me computer hardware import karne wale sabhi businesses aur importers.",
+          "action": "Import authorisation purana ya naya apply karte waqt extension ka benefit uthao.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkpRc004anRSNUZqV0JQSXNOYUZoVndUOUpILVdxTUFjNkFWdjdxYmRsOG5NQ1B6NDdRQWVqRUctVUdJa19HSGZJeTQ4bDREM0l0c2dLNUlhU1V1ZWNaWERLaG9NOHN6anhYMWdHMURqUXNTUHlCRzdyeGt5RHZBTEtSUVRvMW9hTTFDMktBQk1HQ2RsRzFMWm9R?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "",
+          "headline": "Gujarat Water Board ko 5 saal ka tax exemption",
+          "what": "CBDT ne Gujarat Water Supply and Sewerage Board ko 2026-27 se 2030-31 tak Income Tax se exemption notify kiya hai.",
+          "who": "Sirf Gujarat Water Supply and Sewerage Board ke liye hai.",
+          "action": "Board ko is period ke liye tax filing mein exemption ka use karna hai.",
+          "deadline": "",
+          "source_name": "A2Z Taxcorp LLP",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3RoYTNTMkJycTBDS3IydU0xM1ZsUEJVb3BicEstZjY1WnhhdElURDMyR3JzSGE2M0FvR280RXE3Ny1oSlM3RkRwUUNpcXV2N0J3MHB4TDYwaXVNRG5xYkdXNHVoUFM5TjdzQlpZRnU5aDJaSkxqSWoxNzJ2MUlILW9iZVZXclZfaV9oZ09Lb3h0WVk4Y0lWelBRVHd5VW1EbHdOZDBReUxnRy1mcHN2N29Wc2huMEF5Q2ZGS1BuWnEwdXN5U3JKRjNfMExvVGVMSTQwV2xNbVQwUVVNSnc?oc=5"
+        },
+        {
+          "jur": "Tamil Nadu",
+          "cat": "GST",
+          "authority": "AAR Tamil Nadu",
+          "ref": "",
+          "headline": "Municipal cleaning waste service GST se exempt",
+          "what": "AAR Tamil Nadu ne bola ki municipal cleaning aur waste collection services par GST nahi lagega.",
+          "who": "Tamil Nadu ki municipal authorities, waste collection agencies, aur contractors.",
+          "action": "Ab GST ke liye cleaning aur waste collection services ko exempt category mein treat karo.",
+          "deadline": "",
+          "source_name": "TaxGuru",
+          "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanRuN2QyeWdkeDREbWNqZmx4WUdJZXNuQVkyQjFVMXMzeWlPU0h4bzdDRmJYbFYwSmhsZHFuR2xQekdQSlVPTVVFWHN1enlPOURZbHRHa3VaeGFJbDlFakcybUdDUXd0MWZQazJPTEVLZEZsMVIzTUJEQ1VXczNob2JtQndmanV5dE5RR2Z6TXFQMThJTVNXZjYyMnMwR3JVemxaX1Y4UHpPanhaTHJFTUZVUm8xQWM?"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
@@ -4196,89 +4292,6 @@
           "deadline": "",
           "source_name": "Taxscan",
           "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3Q1ZThYR2hyQzRzbGU1VUVoMGY1aWdrM0VZTUNsYkRSbUgxMUxQamZiSnhKYmExMDhEVE5CcHNWZ0RMTVBab3hJel9XOVJGSTNHRHRBQ1JkcDF5OXNteDlWQy0xeW10TFctb25qSHdkOTE5VFQ5MGR1bUZLNkxKZ1c4Q0NnaVdhcmp4ejdqY1p3TUk?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "",
-          "headline": "Halal certification deadline for meat to Egypt extended",
-          "what": "DGFT ne Halal Certification ki deadline ko 3 mahine badha diya hai. Transition period ab 12 months hoga pehle ke 9 months ki jagah.",
-          "who": "Meat exporters jo Egypt ko export karte hain.",
-          "action": "Halal certification compliance ke naye deadline ko check karein aur apni shipments uske hisaab se plan karein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ0NNM0dhOUJnQXVVR29yXzBZUU1ucVdqMGJlZTZfcGQ3bTJDV2JyVXdCVFVxLXd2ZWt3WUN2VzNGSmp6TlVZemFXa2M5blBNc3daRktfS1VMUUpBX01FYVJNQ0NSbG1rdHI4N2JsQWZsclpfb2F0NWtXN1F0WlRzbUVfb1VKS3lVWXZNTXZ3Q0RzUGlvVHNsRm5hVjExdFN1OU5yc0o3Q0diWHlvS1FXaHBvbm1fVVNiN2s4TnRDRGhqaThHMVhxaGM5Vnloa2hwWFpyaFNJWFV4aE55bVAtUmt1ZFpaV3E0NlA1dUdRWDNTN3lyMWJvNHVJLWFzNm0tOGtyUjZQNA?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "Union Cabinet",
-          "ref": "",
-          "headline": "Stand-Up India Scheme extended till 2031",
-          "what": "Cabinet ne Stand-Up India Scheme ko 2031 tak badha diya hai. Iske liye Rs 4,111 crore corpus bhi approve hua hai, jisse 2.5 lakh naye entrepreneurs ko support milega.",
-          "who": "SC/ST, women entrepreneurs aur naye business shuru karne wale log.",
-          "action": "Agar eligibility ho to Stand-Up India Scheme ke liye apply karen aur naya loan ya support lein.",
-          "deadline": "",
-          "source_name": "The Tribune",
-          "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZi0wVkJoVmF4VjJKZUh0bFFIR3U5S3dTVElCdHkyVGtXZHhvTVpEd0FndnpxUTZLMWhsX1gtNzZiTzhoajFEWDBjYllLd2Q5VEhtQ2djenQycTdocUdZRzF3dTktYWxjZV9GendjZE53NTJROEI4Ym04MEIzcEpTWUhwYTdxMTRkWjEyeUZjRmRkX3YwakY2ZERqR1g4Nnd3bTVDM1JLczhYZ0dVN1JObWFZcTZTZ2VOMXhJRFlzWUd2UTFraDVLaTFkQks3Z0F3WWxILVJJWnRTdjhTejhSbkt6QWNuaER6WVFGMnRsMkVqZWptUHfSAfYBQVVfeXFMTWYtMFZCaFZheFYySmVIdGxRSEd1OUt3U1RJQnR5MlRrV2R4b01aRHdBZ3Z6cVE2SzFobF9YLTc2Yk84aGoxRFgwY2JZS3dkOVRIbUNnY3p0MnE3aHFHWUcxd3U5LWFsY2VfRnp3Y2ROdzUyUThCOGJtODBCM3BKU1lIcGE3cTE0ZFoxMnlGY0ZkZF92MGpGNmREakdYODZ3d201QzNSS3M4WGdHVTdSTm1hWXE2U2dlTjF4SURZc1lHdlExa2g1S2kxZEJLN2dBd1lsSC1SSVp0U3Y4U3o4Um5LekFjbmhEellRRjJ0bDJFamVqbVB3"
-        },
-        {
-          "jur": "Central",
-          "cat": "Other",
-          "authority": "Union Cabinet",
-          "ref": "",
-          "headline": "Rs 62,370 crore P&K fertiliser subsidy approved",
-          "what": "Cabinet ne Rabi 2026-27 season ke liye Rs 62,370 crore ki subsidy P&K fertilisers par approve ki hai. Subsidy mein 64% ka increase hai pichhle saal se.",
-          "who": "Fertiliser manufacturers/distributors aur agriculture sector.",
-          "action": "Rabi season ke liye fertiliser subsidies ka benefit plan karein. Price aur subsidy structure ko check karein.",
-          "deadline": "",
-          "source_name": "The Tribune",
-          "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbmxFdDJuX3R0RUFSaUlrZzRMa3NYc0VRZUtpam82bzhrNmM4U1dCblh1bDlUa1dtREFLUUNpci1UYUw5QlA4MGZsMmhzZDRiSXRYRklSRXhFMFpCdzJHZHg2amVITGdqOW5qUVFLRHV6d3UtVFdnOUh1TlZYTTRDb3kxMVZCM3JJMjRHY1ljcVdHUkxYdjhGTDUtZms3UlEzU281TllhNHdZRW5nLVJVMllkMi03SzVaLWY2T2dCaHJkcmF2VFBRMGxnMHQySEdPRzI2czk1d0NxV1ZZbjltRlJRR3ZRaEV3b0JKZHdnbTLSAfABQVVfeXFMT25sRXQybl90dEVBUmlJa2c0TGtzWHNFUWVLaWpvNm84azZjOFNXQm5YdWw5VGtXbURBS1FDaXItVGFMOUJQODBmbDJoc2Q0Ykl0WEZJUkV4RTBaQncyR2R4NmplSExnajlualFRS0R1end1LVRXZzlIdU5WWE00Q295MTFWQjNySTI0R2NZY3FXR1JMWHY4Rkw1LWZrN1JRM1NvNU5ZYTR3WUVuZy1SVTJZZDItN0s1Wi1mNk9nQmhyZHJhdlRQUTBsZzB0MkhHT0cyNnM5NXdDcVdWWW45bUZSUUd2UWhFd29CSmR3Z20y"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "",
-          "headline": "IFSC aircraft-leasing units ke beech TDS se chhut",
-          "what": "CBDT ne IFSC aircraft-leasing units ke beech diye gaye dividend payments par TDS mein chhut di hai Income-tax Act, 2025 ke tehat.",
-          "who": "IFSC mein aircraft-leasing units jinhe dividend milta ya diya jata hai.",
-          "action": "Dividend payments par updated TDS provisions ka dhyan rakhein aur compliance accordingly karein.",
-          "deadline": "",
-          "source_name": "SCC Online",
-          "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGpYUHVaYVg2ZVEwT1FrazNzeWxIZUVNMU1HWE9aYUZXazZScHcycHJoRHR1YXBfLTJ1R2syNjNfWV9sVmxwd0pBVzNZc3RJMkc0R1VBazlYQ1cwTGowRDVhc1NfX0k2SjZ4UW1ER2p6ZFBFVlRtcHh3UXp1X2IwYWhmN3lJX19kdVdWbl9HcDNncS1pdXVLczJpaGhEMmJ0bV9neUlwTWdPQlIwU1Jj"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "",
-          "headline": "AIS par ab dekh sakte hain foreign assets",
-          "what": "CBDT ne taxpayers ke liye IT e-Filing portal ke AIS (Annual Information Statement) me foreign assets dekhna enable kar diya hai.",
-          "who": "All income tax taxpayers jin ke paas India ke bahar assets hain.",
-          "action": "AIS me apni foreign assets ki details verify karein aur ITR file karte waqt use consider karein.",
-          "deadline": "",
-          "source_name": "News On AIR",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdWUyTjA4bG12ZTBHTlB5bEpnYzhzZ2otaVR6RFBUQkpjSHc0LUhWRVVRaG4xTE5IU0pLa1FBaFZuVEpNTHQ3dmhmbXVLQnRINnZFSHVkWFRqWWlOMTlrREo0bHR1Zi1fWFcyQVVoOTJwYmRoenQ1N2FsMjNqeV9QeFpQNFBkTVdydEN1TVpPc21jNTdacm1WMlRMV3lOS3V1LS1QSDhSQy0?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "RBI",
-          "ref": "",
-          "headline": "MSMEs ko J&K, Ladakh me formalise aur credit support badhega",
-          "what": "RBI ne J&K aur Ladakh me MSMEs ko aur formalise karne aur credit support mazboot karne ka call diya hai.",
-          "who": "Micro, Small aur Medium Enterprises in J&K aur Ladakh.",
-          "action": "MSME units apne credit options aur formalisation ke liye local banks/authorities se sampark karein.",
-          "deadline": "",
-          "source_name": "Kashmir News Service",
-          "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1RaTFVfaWpCRTJXbV96N2dncXZmMjR4RERObUxkNzRST0laU2toV3A2VW80SUJoYjRTWm5iZndrUkhzbmFRbGRWa2hicWRFMk16aElYVWE5Mm5yRng4aWZuclYyRjA4R0VOdTBWMVNmcE9IQ2lDU2JWbi1ydEJnNjJYYVVkUzJMT1dWX25ScGpsc1lEOVdmejVZeU5EdGxXZEp2LWM3a0VReFBVYVFLVFcwQy1Hckt0NFE?oc=5"
         }
       ]
     }
