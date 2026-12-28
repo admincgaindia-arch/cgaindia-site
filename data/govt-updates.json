@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-27T02:31:13.871Z",
+  "last_updated": "2026-12-28T02:31:14.865Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "EPFO ne PF deposit par 8.25% interest rate rakha",
+          "what": "EPFO ne 2025-26 ke liye Provident Fund deposits par 8.25% interest rate ko barkarar rakha hai.",
+          "who": "Sare PF account holders par lagu hai.",
+          "action": "Interest calculation aur settlement 8.25% ke hisaab se hoga, salary slips check karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTFnVmFyMnlVQ2IxS3E3SEpDTUJDbzU5bXU0NUhMNzlxcDBSVllEdmNWVlE5TDNFM3BvRHJEN0NuZU0zbE5xN0tSN2hEcUV4SHV4RzBIUVI4SmZYeW4tYkhJdFcxRm01R2tVUlZvWktTV3hjMkZ2V0Z2b1lOby1lZWVuMjRPZVVINncwOA?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Income Tax",
+          "authority": "CBDT",
+          "ref": "Notification No. 5/2026",
+          "headline": "Crypto Asset Reporting: Form 167 aur ITDREIN mandatory",
+          "what": "CBDT ne crypto-asset reporting ke liye procedure, ITDREIN registration aur Form 167 filing ka order diya hai. Correction statement aur data security ki bhi guideline hai.",
+          "who": "Wo entities jo crypto-asset transaction report karte hain.",
+          "action": "ITDREIN registration karen, Form 167 bhar ke submit karein, aur data secure rakhein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/income-tax/cbdt-prescribes-crypto-asset-reporting-procedure-form-167-section-509.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "Unknown",
+          "ref": "",
+          "headline": "GST E-Invoicing expansion 1 Jan se test phase mein",
+          "what": "GST E-Invoicing ka expansion 1 January se data systems par test ke liye start ho raha hai.",
+          "who": "Wo businesses jin par E-Invoicing lagu hota hai.",
+          "action": "System test karein, compliance aur connectivity check karein, errors ko pehle hi fix karein.",
+          "deadline": "1 Jan",
+          "source_name": "TechnoSports Media Group",
+          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmZhOHRPcjVnUWdHcG9BQ2RoVFB2OGxYV2x4cGpUTEFyWVZvdjk3dUM3VmxTbmJBdlZkUHBWSU1EalQ4c1VyTzdUVVlNbWRBOUlybV9wY0JjdjhVUERjTUNQd0h0V3NySnBHNDlEZ3U3QXhCMFJFTFIzaElqRHFHcHhkWVJKZmNPNHdRc3FjVWdJUVhROXN6MXYxalEzZm42UWItSDA2U0s?oc=5"
+        },
+        {
+          "jur": "Goa",
+          "cat": "Labour",
+          "authority": "Unknown",
+          "ref": "",
+          "headline": "Goa: 2026 minimum wages, skill aur zone ke hisaab se",
+          "what": "Goa sarkar ne 2026 ke liye naye daily minimum wage rates announce kiye hain, alag-alag skill aur zone wise.",
+          "who": "Goa ke sabhi employers aur workers par lagu.",
+          "action": "Naye wage rate implement karein aur compliance ensure karein.",
+          "deadline": "",
+          "source_name": "ItsGoa",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Hek1lTlUzUkZJYThDR0U3U3Y5QXFTNnlxeFZETnZGdFIyY0hQekFuQkNkeERiS05YUFd0WVJ4MkY5SjB4aWVEOFFqRHZkTzFRTk1Fckxn?oc=5"
+        },
+        {
+          "jur": "Bihar",
+          "cat": "MSME & Scheme",
+          "authority": "Unknown",
+          "ref": "",
+          "headline": "Bihar Semiconductor Policy 2026: naye incentive diye gaye",
+          "what": "Bihar ne Semiconductor Policy 2026 ke andar kaafi incentives announce kiye hain, semiconductor units ke liye support badhaya gaya hai.",
+          "who": "Jo units Bihar me semiconductor manufacturing ya investment karne wale hain.",
+          "action": "Policy ki detailed guidelines dekhein aur incentive ke liye apply karein.",
+          "deadline": "",
+          "source_name": "DQ",
+          "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXQwMVg2N3R3bUF3MklQYlNYeUoyQnBMdEEzb2oxOFBhUEI4OThwUmNpT01aamRyNHN1endMeFRrSDlBY2swV2s0b284ZjJMZnNMWk9IOXBUaVNFZUhYNkJZQUpiWEp2NGZNdG9mZHc4ZnYyRDZ2SEhNOFdsUk5xaVFjTkJySllfUHFsbHliSXZDUHpjTUFyMHpockNVS2RhSUMzRDRJWXU5R3lmUmfSAa4BQVVfeXFMTUl0MDFYNjd0d21BdzJJUGJTWHlKMkJwTHRBM29qMThQYVBCODk4cFJjaU9NWmpkcjRzdXp3THhUa0g5QWNrMFdrNG9vOGYyTGZzTFpPSDlwVGlTRWVIWDZCWUFKYlhKdjRmTXRvZmR3OGZ2MkQ2dkhITThXbFJOcWlRY05CckpZX1BxbGx5Ykl2Q1B6Y01BcjB6aHJDVUtkYUlDM0Q0SVl1OUd5ZlJn?oc=5"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "MCA / ROC",
+          "authority": "Union Cabinet",
+          "ref": "",
+          "headline": "Purane trucks, buses hatane ko ₹9,585 cr scheme Delhi-NCR ke liye",
+          "what": "Union Cabinet ne ₹9,585 crore ki scheme Delhi-NCR me purane trucks aur buses replace karne ke liye approve ki hai.",
+          "who": "Delhi-NCR ke truck, bus owners par asar padega.",
+          "action": "Eligibility check karein, scheme ke process ko follow karein aur apply karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczNUTG5lNkc0RExUN3dHMUhyNUNGRW1BT1VUX2c4M0ExbXdYOGIzc3A3b21NcFVmM0tCNks0T3M3V0xfdGpNcFlXbkNhNGxrLTBIV0JtNlhpQjJFVUFhMkpRWHhmT0JzdXBySkRTUVhsazJ2a0pnemVYczM1d3Zqb1Q3YmNFSjF3OE9LYUdpUmZadDctQzhHV1ROaFFxRmhVQ3lqOG1VRGVZTVFoTjB2Tjl6RG0?oc=5"
+        },
+        {
+          "jur": "Uttar Pradesh",
+          "cat": "MSME & Scheme",
+          "authority": "Unknown",
+          "ref": "",
+          "headline": "CM Kamal Yojana: UP me application status, ₹10,000 check",
+          "what": "CM Kamal Yojana ke tahet beneficiaries apna application aur ₹10,000 payment status online check kar sakte hain.",
+          "who": "Uttar Pradesh ke CM Kamal Yojana ke eligible beneficiaries.",
+          "action": "Portal par login karein aur apni application status aur payment status dekhein.",
+          "deadline": "",
+          "source_name": "Business Today",
+          "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSWxDTTQtT0FXNllFV0R1N3VqQ3l2eVUxUkd0RTNvMk1nbEo3VEdoWFNnUzY2Zk1RZ2d5c3NXYlNxeDdrS2pmM2ZtSTdtak5VbElBeGR1U3FVeERDLUdfcXdoQjc4ekZFWVNPWWdIc0JLd0JraUxZU1ZWTmNiX0RtV2N0R290S1J3S0xsQ2xnZlRnVzVQclh1WFZaXzhMSnNGTWs1MWZValcwWGdfVVh4TEF1a1Q3V0libWlvTF9PbEdPeXg4YmZ2Wmg3aEozYUJiY2NFWlRlUWdVYVc4THNHRFZheFpXTkowTEEzSlRCVDNVYmlMUlRIei1XYTBEMEhFSU9oQnlR0gGLAkFVX3lxTE1fTS1OeWhfYmR6WjE4eHlPcE9IRlJVb0xGNnVORjdRN0xLQmhrMkpUb1RpdWt0SmlxQ2FYQV9KM3dmRnVwcTdXaWtkNFNSdGFpejJRX3RHcG9tTDE3OE42YThjdUxwVUZ3bjRGSnh1SEt1ZG03U01TOENhc2hHd092Zmw1QUpwd3prY01oVldiRWxra0tsUGVyUFg4YkhKVkI2aldlem9xYTh4SzVZZjlWOUFsa2hER1B1VnRlaFUwdmVnRWxtbFBaN3d6X0s5UUhfN2J5T2hpYXJMd0RwS0h6QjBnWUY0Szd5R1BSWnRSUjZna2Z6Q1l3SXY0OXAtQzZ2Z1hfS2pQQVdXMA?oc=5"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -4209,89 +4305,6 @@
           "deadline": "",
           "source_name": "DD News",
           "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmZqanZTdE1NUG1KY1lUeTFXUGVvR2NCWDQybHhnM3N3cGlTVFpVbnBwUm11TjRKQmtHcWRqb1pTMnlZbWhiRXE0T1luOVlza2hBNnA2MTMyVmg2MzFtWDVHZVA4Zjhpdm9ERm1TcUExTW5sVkJOSkpGN1lHSXRGM3czQzZRRHRkeS1IWDgtcjduRURyeTVTQzkxYnktSUNhVjdDblF2SndsajJEYVRVXw?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "items": [
-        {
-          "jur": "Gujarat",
-          "cat": "GST",
-          "authority": "Gujarat AAR",
-          "ref": "",
-          "headline": "Biodegradable bags par 5% GST, proof zaruri",
-          "what": "Gujarat AAR ne decide kiya hai ki biodegradable bags par 5% GST lagega, bas yeh proven hona chahiye ki bag biodegradable hai.",
-          "who": "Biodegradable bag manufacturers aur traders Gujarat mein.",
-          "action": "Biodegradability proof ready rakhen GST rate claim karne ke liye.",
-          "deadline": "",
-          "source_name": "LiveLawBiz",
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZGsycDdlaXNoREFURnkxWWsxQXRIM1Z0Y0dOelNlM2UtWTVCdmEzVnkweEpuUjlBeXg0WEsyZFlKWXhSQkRkREc2a0FqZWpIdExtWGNweG9DMEliTEc3VlVmb3ZQaHJqVk9vSzN2T2xsek8yTkw0Q0dCU09MRWo0NzJmbFo0V0MyWC1rQU5aMkZWT0VzeDBPcWt5NHpuWEFyZXd0ZWxFWVUyT3FvelNudlFCSHBxQdIBtgFBVV95cUxQZGsycDdlaXNoREFURnkxWWsxQXRIM1Z0Y0dOelNlM2UtWTVCdmEzVnkweEpuUjlBeXg0WEsyZFlKWXhSQkRkREc2a0FqZWpIdExtWGNweG9DMEliTEc3VlVmb3ZQaHJqVk9vSzN2T2xsek8yTkw0Q0dCU09MRWo0NzJmbFo0V0MyWC1rQU5aMkZWT0VzeDBPcWt5NHpuWEFyZXd0ZWxFWVUyT3FvelNudlFCSHBxQQ?oc=5"
-        },
-        {
-          "jur": "Tamil Nadu",
-          "cat": "GST",
-          "authority": "Tamil Nadu AAR",
-          "ref": "",
-          "headline": "Plastic nursery pots, trays par 18% GST: TN AAR",
-          "what": "Tamil Nadu AAR ne bola hai ki plastic nursery pots aur seedling trays par 18% GST lagega.",
-          "who": "Nursery pot and tray suppliers, plastic product businesses in Tamil Nadu.",
-          "action": "GST invoices par 18% rate lagayen for in products.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/plastic-nursery-pots-seedling-trays-attract-18-percent-gst-tamil-nadu-aar.html"
-        },
-        {
-          "jur": "Chhattisgarh",
-          "cat": "GST",
-          "authority": "Chhattisgarh AAR",
-          "ref": "",
-          "headline": "IIM Raipur consultancy par 18% GST laga: CG AAR",
-          "what": "IIM Raipur Foundation ki rural livelihood consultancy par 18% GST laga hai, as per Chhattisgarh AAR.",
-          "who": "Consultancy services under rural livelihood projects in Chhattisgarh.",
-          "action": "Consultancy invoice banate waqt 18% GST charge karein.",
-          "deadline": "",
-          "source_name": "LiveLawBiz",
-          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUG42a0xmNGJqLUp0VHg3cGVvZmwtbDlyamJzellMOEFZVlBkekwzOXlQRHg0ME5pNl85M25KRFd6VGQ4VTlaMk1VeWxPMzcwU3pGWGZMaEw0Y05CbVFERG5BOFBZSXR4UFhZSHNUZV9fYm1Lck16MjVBWkR4ODA3WHFEZ08wMk5FMzVyQ25qT3k2QXRQR0RFcFdLUGhEcWIzNFVjSThfRmFkLXB20gGsAUFVX3lxTE5QbjZrTGY0YmotSnRUeDdwZW9mbC1sOXJqYnN6WUw4QVlWUGR6TDM5eVBEeDQwTmk2XzkzbkpEV3pUZDhVOVoyTVV5bE8zNzBTekZYZkxoTDRjTkJtUUREbkE4UFlJdHhQWFlIc1RlX19ibUtyTXoyNUFaRHg4MDdYcURnTzAyTkUzNXJDbmpPeTZBdFBHREVwV0tQaERxYjM0VWNJOF9GYWQtcHY?oc=5"
-        },
-        {
-          "jur": "Delhi",
-          "cat": "Other",
-          "authority": "Delhi government",
-          "ref": "",
-          "headline": "Delhi ne public services delivery Act notify kiya",
-          "what": "Delhi government ne 2026 ka naya Act notify kiya hai jo public services ki time-bound delivery ko assure karta hai.",
-          "who": "Delhi ke residents aur businesses jinhe sarkari services timely chahiye.",
-          "action": "Update rakhain ki kaun kaun services is Act ke scope me aati hain; delay hone par complaint kar sakte hain.",
-          "deadline": "",
-          "source_name": "Hindustan Times",
-          "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVmRyN1FiRUt5OFdyVm4tbXlqVDIzemNrTVJjZVp2OExud2pQNGtJLXhnXzY5SmZLUW5GSXpJUnBmX0lzLXhsdWNpTkJKQ1loNXRHZUZUZHdKekdTQnVNRktfcEZMVzdLR0t1X1l2MFlTa2E0dUVLVzN2eTIzM0NvOU1URDhURTlZUm9XcDBoLTRLbjByZjFJd3RRMk9aVTBOQzJsRXdQUHNqVUpkX3ZibERHX01BTGJYeVlHMk9RQXpjUkc5cXJQYV9HakZLajZMR2htX2JvX1NpZUduY0VIUtIB5gFBVV95cUxQR1FDMDlqcXlsaDQzcEVFR3ZCbVl0UnBtNXhHSDU2ZUYzUjlUN0RERkdWUUpsWXFFaDRYblJKSUlOb3hYMkxyc01Xd2hhZTlqVTZFMlh1TkswUkZoY0Q3cGtKMDFFSGd4Q1FFc3I5b0lZSmlFeUJaMW9SS19PMVYxWXVsMFBOQVpYYkp3R2psclJtRmZvRThCWnRNaWFVRFdMUVV3aG9HUVZnS0ZxMlU2b2JRMlpHcFpQZzIzcFMtRGhGYy0ybU45d1VTcVdrZHA2aGp4RkxjWTVONmw1ZkdueGhBQzlFUQ?oc=5"
-        },
-        {
-          "jur": "Kerala",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "Kerala Excise dept.",
-          "ref": "",
-          "headline": "Kerala: naye liquor licence par temporary ban",
-          "what": "Kerala Excise dept ne nayi liquor licences dena abhi rok diya hai jab tak nayi govt liquor policy aa nahi jati.",
-          "who": "Restaurants, shops, applicants Kerala mein jo new liquor licence chahte hain.",
-          "action": "Naya licence apply mat karein, jab tak nayi policy announce nahi hoti.",
-          "deadline": "",
-          "source_name": "The Hindu",
-          "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTWtoRDZYbEYxeFZDWVJJYl8yZ0hpNEo2c0d1bmNLZ2xtY3ByUk9xdHNPY3Fab2RNb2tqZkU3TEluSXNkOFZRSXo2cXNIaWJIQ0JPNmpzWmktZWQ4bVZSdE5td09Jb1Yxb3NnOHpUMFNLdVlQNjMwdURaVEsxWDlwVVBaS2tTdWFDbkdHNGpDZEJkc05VdDR5MFdMd1ZXQWFCYmt3TkFRMzlxQl9uMnNJNFdhOTRiVjVxQ0s1Wk02c3ZjUGtsV0JiTFA5aTZLVmZLSmh6Sk5XclM4QnhBRlhYZzdUcExNUmFzTmE2YjBVTjk0YzBiUGZSWkg1ZUtiT1JlMmfSAYgCQVVfeXFMTXlVNVpZZjFldzM0eTE1cnVtQnBEWHd3dkUxUzFLMGdVM1g2R2FiQWJiOU1ZZEVjTWFXV2xqT3NqZnNSVG9CNFhJWTJsd25CcHg2UXROS2JWT28tWGY1MjlKZ2FrdkJTVnpBeWVXZDUxQmlLbm5KQ2tGdC1xSF9UYUtEU3pKS2hJNkp4XzdLd3JQeWlqdzRLUEZ1OXdrVDZjbENaTjNwd0JsZzZMak5GX2VwaFlWTk0tQ2FlanVfeEpuYXo4RlpQdTh3MEVZMkVmSXJrYjVReUdyeXVtQUQyMU1ZejB5SHdaWWhzV3ZxODRuNXBvRjJEd0hITndMaE9MM1NPcGUxYnVL?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "New E-Way Bill Format 2027 se lagu hoga",
-          "what": "E-Way Bill ka naya numbering format 2027 se lagu hoga. Key changes finalize ho gaye hain.",
-          "who": "Sab GST registered businesses jo inter/intra state supply karte hain.",
-          "action": "ERP/software update plan karein naya format ke liye.",
-          "deadline": "",
-          "source_name": "Taxscan",
-          "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU3Q1ZThYR2hyQzRzbGU1VUVoMGY1aWdrM0VZTUNsYkRSbUgxMUxQamZiSnhKYmExMDhEVE5CcHNWZ0RMTVBab3hJel9XOVJGSTNHRHRBQ1JkcDF5OXNteDlWQy0xeW10TFctb25qSHdkOTE5VFQ5MGR1bUZLNkxKZ1c4Q0NnaVdhcmp4ejdqY1p3TUk?oc=5"
         }
       ]
     }
