@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-28T02:31:14.865Z",
+  "last_updated": "2026-12-29T02:31:13.573Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "Labour",
+          "authority": "EPFO",
+          "ref": "",
+          "headline": "PF interest 8.25% rahega 2025-26 mein",
+          "what": "EPFO ne 2025-26 ke liye provident fund par 8.25% interest rate barkarar rakha hai.",
+          "who": "Sabhi EPF mebers, companies jinke employees ki PF deduction hoti hai.",
+          "action": "2025-26 salary processing mein 8.25% rate ke hisab se interest calculation karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTFnVmFyMnlVQ2IxS3E3SEpDTUJDbzU5bXU0NUhMNzlxcDBSVllEdmNWVlE5TDNFM3BvRHJEN0NuZU0zbE5xN0tSN2hEcUV4SHV4RzBIUVI4SmZYeW4tYkhJdFcxRm01R2tVUlZvWktTV3hjMkZ2V0Z2b1lOby1lZWVuMjRPZVVINncwOA?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "DGFT",
+          "ref": "",
+          "headline": "Micro aur small exporters ko LIFT mein 40% freight reimbursement",
+          "what": "DGFT ne LIFT scheme mein micro aur small exporters ke liye freight reimbursement badhakar 40% kar diya hai.",
+          "who": "Micro aur small exporters jo LIFT scheme ka use karte hain.",
+          "action": "Scheme ki naye reimbursement rate ke hisab se claim file karein.",
+          "deadline": "",
+          "source_name": "TaxGuru",
+          "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRUhoRTVCZVM0UUpsZ25lZ0xCQlBGWnBHVDF4S2VxbmFtc3hQNG50T0hoQ1VScV9mM3M1d2VrOGJDalhQNnhBNUlyWlBFODVhc1JndkdTTVloTkZRNjlMU0FtZV9jUnk5TjhPMzBuT0gwbmF2WkRVTm1NRnBfSE1Cd0JPSEhLQmt5Wm0tNkFsOUNfMzZvT3kyc3FRc1hZWjNSUkE?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "MCA / ROC",
+          "authority": "MCA",
+          "ref": "",
+          "headline": "Company/LLP incorporation sirf 1–2 din mein ab!",
+          "what": "MCA ne SPICe+, AGILE-PRO-S aur FiLLiP forms se company aur LLP ka incorporation 1–2 working days mein kar diya hai.",
+          "who": "Naye company/LLP banwane wale business owners/professionals.",
+          "action": "Incorporation ke liye updated forms ka use karein, plan banate samay nayi timing ka dhyaan rakhein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/company-law/mca-simplifies-company-llp-incorporation-spice-fillip.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "MCA / ROC",
+          "authority": "MCA",
+          "ref": "",
+          "headline": "Company audit statements: Ind AS 118 effective 1 April 2027",
+          "what": "MCA ne Companies (Indian Accounting Standards) Second Amendment Rules, 2026 notify kiya. Ind AS 118 audit statements ki presentation/disclosure pe lagu hoga. Effective 1 April 2027.",
+          "who": "Sab listed companies aur Ind AS follow karne wali entities.",
+          "action": "Audit/accounting policy Ind AS 118 ke hisab se revise karein, 1 April 2027 ke pehle prepare ho jaayein.",
+          "deadline": "01 Apr 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/company-law/companies-indian-accounting-standards-amendment-rules-2026.html"
+        },
+        {
+          "jur": "Delhi",
+          "cat": "MSME & Scheme",
+          "authority": "Union Cabinet",
+          "ref": "",
+          "headline": "Delhi-NCR: ₹9,585-cr trucks/buses replacement scheme approved",
+          "what": "Cabinet ne purane trucks aur buses ko replace karne ke liye ₹9,585 crore ki scheme manzoor ki hai. Scheme Delhi-NCR mein lagu hogi.",
+          "who": "Commercial vehicle owners (trucks, buses) operating in Delhi-NCR.",
+          "action": "Aapke purane vehicles ko replace karne ki yojna ko jald implement karne ke liye sarkari guidelines ka intezar karein.",
+          "deadline": "",
+          "source_name": "DD News",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczNUTG5lNkc0RExUN3dHMUhyNUNGRW1BT1VUX2c4M0ExbXdYOGIzc3A3b21NcFVmM0tCNks0T3M3V0xfdGpNcFlXbkNhNGxrLTBIV0JtNlhpQjJFVUFhMkpRWHhmT0JzdXBySkRTUVhsazJ2a0pnemVYczM1d3Zqb1Q3YmNFSjF3OE9LYUdpUmZadDctQzhHV1ROaFFxRmhVQ3lqOG1VRGVZTVFoTjB2Tjl6RG0?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "Parliament",
+          "ref": "",
+          "headline": "3 GST amendment bills Parliament se pass hue",
+          "what": "Parliament ne 3 GST amendment bills ko manzoori di hai. In bills se GST law mein updates aayenge.",
+          "who": "Sab GST taxpayers, businesses, professionals ko ye updates lagu honge.",
+          "action": "New amendments ke notification aur details aane par GST compliance process ko update karein.",
+          "deadline": "",
+          "source_name": "thekashmirimages.com",
+          "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0dhZ3lqbjI4RHZLMXlybkFERXE5SnY2R0FQY1c4cG0zQWhvb18wRDZhTXZ0VmpQLU1iTnZtaWRhTjhjTkJjTHJ4QjZQdDdxUnd6UkktUHVJMTdROW9HTzRMaFpIMjV3UDZGcG9rZ0ZJMm53NEVDLVhHc1JZMmxzX2JwVkhwdGNZaWc?oc=5"
+        },
+        {
+          "jur": "West Bengal",
+          "cat": "GST",
+          "authority": "State GST Department, West Bengal",
+          "ref": "Trade Circular 12/2026",
+          "headline": "West Bengal GST refund dashboard launch hua",
+          "what": "West Bengal ne GST refund process ke liye public dashboard launch kiya. Ismein application tracking, deficiency memo aur refund sanction show hoga.",
+          "who": "West Bengal ke GST taxpayers jo refund ke liye apply karte hain.",
+          "action": "Refund application ki status aur updates ke liye dashboard ka istemal karein.",
+          "deadline": "",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/goods-and-service-tax/west-bengal-launches-public-dashboard-gst-refund-processing.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -4196,115 +4292,6 @@
           "deadline": "",
           "source_name": "A2Z Taxcorp LLP",
           "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YTTdtbGc5VUxhNGZESGhqcERTRm5EcXdzQ3IxZUNibWxkTjBhOUtFcmx5Q0g0UVVNc2lVeE9VZHh6ODBGWl91Y01TNGk4NmVHQ3lwVDNmOTlzTWIxMS1aOTRuQURGOTZIWU1NbWxfZlBrMVFvdDlxQmhn?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "-",
-          "ref": "-",
-          "headline": "Form 3CFA for patent royalty: 21 Nov deadline",
-          "what": "AY 2026-27 ke resident patentees ke liye Form 3CFA file karne ki deadline 21 November hai, audit-return category waalon ke liye. 10% patent royalty rate, eligibility aur 5 saal continue rehne ka rule hai.",
-          "who": "Resident patentee jinke return covered audit category mein aate hain.",
-          "action": "Eligible log 21 Nov se pehle Form 3CFA file karein. 5 saal ki continuity ka dhyaan rakhein.",
-          "deadline": "21 November 2026",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/form-3cfa-patent-royalty-21-november-2026-option-deadline-section-115bbf-controls.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Labour",
-          "authority": "EPFO",
-          "ref": "-",
-          "headline": "Oct 2026 EPF return aur deposit ki last date 15 Nov",
-          "what": "EPFO ne alert diya hai ki employers October 2026 ka ECR file karein aur EPF contribution 15 November tak deposit karein.",
-          "who": "Saare employers jin par EPF lagu hota hai.",
-          "action": "October 2026 ECR file karke EPF paisa 15 Nov tak jama karein.",
-          "deadline": "15 November 2026",
-          "source_name": "Livemint",
-          "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDRWTk9uTEQ3Zk0wV3Y4R1h5eGtkckFGOWFEblR2dUoxZjEwUEc2N2lIREdLeHdXWGFIcDh4QUR5MlpoU3hlWjVMY1ZJRzNDTHVsLS04Mzl3ZDhxWUxJVzNSVndTdzZ2elB2UmJNTkUzT19DamNUTDZSZ1hvV2tfUG5HQzBWbjhZN09aNXJSVUFJeGFwUHNtYkNsbEg5TW16dU45TFR4ejZWemZnMGpxVm5UY2FTZVprRHNQaHlXZGpEc1lOcjN1Y2NKbGQ2bmdwMVpmTmxNNDFRTE9OVm5lRE9KRU5XYTFTamtOMUg2S1RBZEJRWGw40gH3AUFVX3lxTE94NFZOT25MRDdmTTBXdjhHWHl4a2RyQUY5YURuVHZ1SjFmMTBQRzY3aUhER0t4d1dYYUhwOHhBRHkyWmhTeGVaNUxjVklHM0NMdWwtLTgzOXdkOHFZTElXM1JWd1N3NnZ6UHZSYk1ORTNPX0NqY1RMNlJnWG9Xa19QbkdDMFZuOFk3T1o1clJVQUl4YXBQc21iQ2xsSDlNbXp1TjlMVHh6NlZ6ZmcwanFWblRjYVNlWmtEc1BoeVdkakRzWU5yM3VjY0psZDZuZ3AxWmZObE00MVFMT05WbmVET0pFTldhMVNqa04xSDZLVEFkQlFYbDg?"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "DGFT",
-          "ref": "-",
-          "headline": "Lithium-Ion Battery Black Mass export ab banned",
-          "what": "DGFT ne Lithium-Ion Battery Black Mass ka export ITC (HS) Code 85491400 ke under rok diya hai. Yeh turant lagu hai.",
-          "who": "Jo bhi exporter Lithium-Ion Battery Black Mass bech rahe hain.",
-          "action": "Ab is item ka export na karein. Export plan bana rahe hain to update karein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnVjVFFzRExCRXQ1VXRsUThyRDc5bWdpYklqUlBBU3oxejhNdDljLXFlVXlmeW83TVVSZWM0d2NoY3VudXJRY0FEWXRWOUl3OHI3Yl9VTXNCV2NpbVg3SHRMMmI4RVdId2piYUZZUXJfUktDY2EtWUVaWFpMMEs1S1lBYUNHNkllUWFJUTFtVHVvQ2w1STd1eUJ5eXhtblBac3Z1aFFQZzdadV8taThwVDQ4dkZTdU5YeE5sdGFybkd1Z3NYalpj?"
-        },
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "Union Cabinet",
-          "ref": "-",
-          "headline": "Stand-Up India scheme ab aur aage continue hoga",
-          "what": "Cabinet ne Stand-Up India Scheme ko continue karne ki approval de di hai. ₹4,111 crore ka credit guarantee corpus hai, target 2.5 lakh women, SC aur ST entrepreneurs ko support karna.",
-          "who": "Women, SC aur ST entrepreneurs jo Stand-Up India scheme ka benefit lena chahte hain.",
-          "action": "Yogya candidates Stand-Up India scheme ke liye apply karein, credit facilities ka faayda uthayein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOekFGRlJxd05OWTlMRExsRFAtUXJFQkkzSGJpWjlKTmpzbkJpYW1KQnFLb3RzZFdpX1p2eVQwRmI4bUUwbVNNT1pnUDRjZi1mNFY4cnJhOXVHOXpTbWZ5WDNGaTBJV1d2bVdwb2Z5d2hMTUlBUklHTXRiSzZNa0pYMUtOQmJkLVp4YW1XdnZEdFB3dFQxZk5SY3NEY0NWQUo5ZE5xMXFueFdld1BLVnYzV2gycUh0aU95SGxaU09tdm8zSnpyTVd4TmkyaVRfdGxhTUw0b0pPYnJzSEZtdGdORGtqNHIxcG1nZnhqLVFYdHBCUzRoMWlVQmdON2NlRUluN3c?"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "-",
-          "ref": "-",
-          "headline": "Presumptive Taxation Section 58 ka samjhauta",
-          "what": "Section 58 ke under presumptive taxation ki basic rules, profit rates, eligibility, books, tax audit, aur restrictions ki samajh di gayi hai.",
-          "who": "Taxpayers jo presumptive taxation ka option use karte hain / karna chahte hain.",
-          "action": "Section 58 ke norms follow karein aur check karein ki eligibility hai ya nahi.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/income-tax/presumptive-taxation-income-tax-act-2025-section-58.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "-",
-          "headline": "GST TDS: Section 51 ke rules aur GSTR-7 filing",
-          "what": "GST TDS Section 51: 2% deduction, ₹2.5 lakh threshold, GSTR-7 filing aur metal scrap ke liye special rule. Late fees aur supplier credit ki conditions bhi batayi gayi hain.",
-          "who": "Registered persons jin par Section 51 GST TDS lagu hota hai (e.g., sarkari department, notified company).",
-          "action": "GST TDS rule samjhein, sahi tareeke se GSTR-7 file karein, threshold par dhyaan dein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/goods-and-service-tax/gst-tds-section-51-gstr-7-rate-due-date-registration-compliance.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CAAR Delhi",
-          "ref": "-",
-          "headline": "5G modules: CTH 8517 62 90, customs exemption nahi",
-          "what": "CAAR Delhi ne Telit 5G modules ko CTH 8517 62 90 mein classify kiya hai aur customs duty exemption provide nahi kiya.",
-          "who": "5G module importers jo Telit brand items mangwa rahe hain.",
-          "action": "Import me correct CTH use karein, exemption claim mat karein.",
-          "deadline": "",
-          "source_name": "taxguru.in",
-          "source_url": "https://taxguru.in/custom-duty/caar-delhi-classifies-telit-5g-modules-cth-8517-62-90-denies-customs-duty-exemption.html"
-        },
-        {
-          "jur": "Central",
-          "cat": "MSME & Scheme",
-          "authority": "DGFT",
-          "ref": "-",
-          "headline": "RELIEF scheme: exporters ke liye sarkari support",
-          "what": "Sarkar ne RELIEF scheme launch ki hai, taaki West Asia logistics disruption ke time exporters ko support mile.",
-          "who": "Sare exporters jo West Asia logistics disruption se affected hain.",
-          "action": "Agar aap affected exporter hain to scheme ke details dekhein aur support ke liye apply karein.",
-          "deadline": "",
-          "source_name": "DD News",
-          "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmZqanZTdE1NUG1KY1lUeTFXUGVvR2NCWDQybHhnM3N3cGlTVFpVbnBwUm11TjRKQmtHcWRqb1pTMnlZbWhiRXE0T1luOVlza2hBNnA2MTMyVmg2MzFtWDVHZVA4Zjhpdm9ERm1TcUExTW5sVkJOSkpGN1lHSXRGM3czQzZRRHRkeS1IWDgtcjduRURyeTVTQzkxYnktSUNhVjdDblF2SndsajJEYVRVXw?oc=5"
         }
       ]
     }
