@@ -1036,7 +1036,7 @@
    Team members can exclude their own visits by opening any page with ?notrack=1 (undo: ?notrack=0). */
 (function () {
   try {
-    return; /* disabled 14 Nov 2026: visitor tracking moved to GA4 to save n8n executions. Remove this line to re-enable. */
+    /* re-enabled 31 Dec 2026 for the daily 11:50 PM visitor report */
     var API = 'https://cga.app.n8n.cloud/webhook/cga-track';
     if (navigator.webdriver || /bot|crawl|spider|headless|lighthouse/i.test(navigator.userAgent || '')) { return; }
     var q = location.search || '';
