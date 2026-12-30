@@ -300,6 +300,18 @@ function finish(){
  }
 
  var wa='https://wa.me/918860084000?text='+encodeURIComponent(waText(r));
+ h+='<form class="hc-lead" id="hcLead" novalidate style="margin:26px 0 8px;padding:20px 20px 18px;border:1px solid #e3d3a8;border-radius:14px;background:#fffaf0">'
+  +'<p style="margin:0 0 4px;font-weight:700;font-size:17px;color:#1F3364">Ye report WhatsApp par muft paaiye</p>'
+  +'<p style="margin:0 0 14px;font-size:14px;color:#5a6470">Naam aur mobile daaliye. CGA team aapke points dekh kar ek working day mein call karegi, koi charge nahi.</p>'
+  +'<div style="display:flex;flex-wrap:wrap;gap:10px">'
+  +'<input name="name" type="text" autocomplete="name" placeholder="Aapka naam" maxlength="80" style="flex:1 1 180px;padding:12px 14px;border:1px solid #cfd6de;border-radius:10px;font-size:15px">'
+  +'<input name="mobile" type="tel" inputmode="numeric" autocomplete="tel" placeholder="Mobile number" maxlength="15" style="flex:1 1 160px;padding:12px 14px;border:1px solid #cfd6de;border-radius:10px;font-size:15px">'
+  +'<input name="company" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
+  +'<button class="btn btn-gold" type="submit" style="flex:0 0 auto">Report bhejiye</button>'
+  +'</div>'
+  +'<p class="hc-lead-err" style="display:none;margin:10px 0 0;color:#b3261e;font-size:14px"></p>'
+  +'<p style="margin:10px 0 0;font-size:12px;color:#8a95a0">Aapka number sirf is enquiry ke liye use hoga.</p>'
+  +'</form>';
  h+='<div class="hc-act">'
   +'<p class="hc-hint">Aage baat karni ho toh ye button aapke jawab saath le jata hai — dobara sab likhna nahi padega.</p>'
   +'<a class="btn btn-gold" data-wa href="'+wa+'" target="_blank" rel="noopener">Ye result WhatsApp par bhejiye</a>'
@@ -312,6 +324,25 @@ function finish(){
  res.classList.add('show');
  bar.style.width='100%';
  if(typeof fbq==='function'){try{fbq('trackCustom','HealthCheckComplete');}catch(e){}}
+ var lf=document.getElementById('hcLead');
+ if(lf)lf.addEventListener('submit',function(ev){
+   ev.preventDefault();
+   var err=lf.querySelector('.hc-lead-err'),btn=lf.querySelector('button');
+   var nm=lf.name.value.trim(),mb=lf.mobile.value.trim(),dg=mb.replace(/[^0-9]/g,'');
+   if(nm.length<2){err.textContent='Apna naam likh dijiye.';err.style.display='block';return;}
+   if(dg.length<10){err.textContent='Sahi mobile number likhiye.';err.style.display='block';return;}
+   err.style.display='none';btn.disabled=true;btn.textContent='Bhej rahe hain\u2026';
+   var msg=waText(r).split(String.fromCharCode(10)).filter(Boolean).join(' | ').slice(0,900);
+   var d={name:nm,mobile:mb,service:'Compliance Health Check',message:msg,company:lf.company.value,page:'health-check.html'+(location.search||'')};
+   var ok=function(){
+     lf.innerHTML='<p style="margin:0;font-weight:700;font-size:17px;color:#17773f">&#10003; Shukriya '+esc(nm)+' ji!</p>'
+      +'<p style="margin:6px 0 0;font-size:14px;color:#5a6470">Aapko WhatsApp par message aa raha hai. CGA team ek working day mein call karegi. Jaldi ho toh abhi WhatsApp kar lijiye.</p>';
+     if(typeof fbq==='function'){try{fbq('track','Lead',{content_name:'Health Check'});}catch(e){}}
+   };
+   var t=setTimeout(ok,12000);
+   fetch('https://cga.app.n8n.cloud/webhook/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .then(function(){clearTimeout(t);ok();}).catch(function(){clearTimeout(t);ok();});
+ });
  var ag=document.getElementById('hcAgain');
  if(ag)ag.addEventListener('click',function(){
    A={};i=0;res.classList.remove('show');res.innerHTML='';ask.style.display='';draw();
