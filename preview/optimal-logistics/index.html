@@ -6,246 +6,377 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Optimal Logistics Advisory | Supply chain optimization, delivered</title>
 <meta name="description" content="Independent logistics and technology advisory for fleet owners in India, tested on a fleet of 350+ vehicles.">
+<meta name="theme-color" content="#061B35">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://websitework.online/optimal-logistics/assets/images/kanchengna.jpeg">
 <style>
-body{margin:0;background:#F3F1EC}
-a{color:#10151F}a:hover{color:#D9480F}
-.w{max-width:1240px;margin:0 auto;padding:0 40px;box-sizing:border-box}
-.mono{font-family:'IBM Plex Mono',monospace}
-.row:hover .arrow{transform:translateX(6px);color:#D9480F}
-.arrow{transition:transform .2s ease,color .2s ease}
-@media (prefers-reduced-motion: reduce){.arrow{transition:none}}
-@media (max-width:760px){.w{padding:0 20px}.big{font-size:52px!important}.h2{font-size:36px!important}.quote{font-size:34px!important}}
-</style>
-<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}img,svg{max-width:100%}</style>
-<style>
-@media (max-width:760px){
- header nav{gap:6px 18px!important;font-size:14px!important}
- .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
- .stats>div{padding:22px 12px 22px 0!important;border-right:none!important;border-bottom:1px solid #C9C5BB}
- .stats>div div:first-child{font-size:44px!important}
- .ffp{padding:32px 24px!important}
- .row{padding:24px 0!important}
- .row h3{font-size:22px!important}
- .row .arrow{display:none}
- section{scroll-margin-top:16px}
- #top{padding-top:48px!important}
+:root{--navy:#061B35;--navy2:#0B2748;--red:#E0262D;--red2:#FF4A50;--ink:#0E1726;--mute:#5C6676;--line:#E3E7EE;--bg:#F6F8FB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0;letter-spacing:-0.02em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:600;font-size:15px;padding:16px 26px;border-radius:999px;transition:transform .25s ease,background .25s ease,box-shadow .25s ease;min-height:48px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 30px -10px rgba(224,38,45,.7)}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn svg{transition:transform .25s ease}.btn:hover svg{transform:translateX(4px)}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s ease,box-shadow .35s ease,padding .35s ease;padding:22px 0}
+.nav.solid{background:rgba(6,27,53,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 8px 30px -12px rgba(0,0,0,.5);padding:12px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo img{height:46px;width:auto}
+.links{display:flex;align-items:center;gap:30px;font-family:Sora,sans-serif;font-size:14px;font-weight:600;color:#fff}
+.links a.l{opacity:.85;position:relative;padding:6px 0}
+.links a.l:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .3s ease}
+.links a.l:hover{opacity:1}.links a.l:hover:after{width:100%}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);border-radius:10px;width:46px;height:46px;color:#fff;cursor:pointer}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;background:url(https://websitework.online/optimal-logistics/assets/images/kanchengna.jpeg) center/cover no-repeat;animation:kb 24s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,27,53,.96) 0%,rgba(6,27,53,.82) 38%,rgba(6,27,53,.35) 70%,rgba(6,27,53,.55) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:120px;width:100%}
+.hero h1{font-size:clamp(44px,7vw,96px);line-height:.98;font-weight:800;max-width:900px}
+.hero h1 .r{color:var(--red2)}
+.hero p.lead{font-size:clamp(17px,1.6vw,21px);line-height:1.6;color:#D3DBE7;max-width:620px;margin:28px 0 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:72px;border-top:1px solid rgba(255,255,255,.18);max-width:980px}
+.stat{padding:26px 24px 0 0}
+.stat b{display:block;font-family:Sora,sans-serif;font-size:clamp(34px,4vw,52px);font-weight:800;line-height:1}
+.stat span{display:block;margin-top:10px;font-size:14px;color:#AFBBCC;line-height:1.45;max-width:200px}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.5);border-radius:14px}
+.scroll-cue:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;background:#fff;border-radius:2px;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* MARQUEE */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-family:Sora,sans-serif;font-weight:600;font-size:16px}
+.marquee .track{display:inline-flex;gap:48px;padding:18px 0;animation:mq 38s linear infinite}
+.marquee span{display:inline-flex;align-items:center;gap:48px}
+.marquee span:after{content:"✦";opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section.s{padding:120px 0}
+.sec-head{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between;margin-bottom:56px}
+.sec-head h2{font-size:clamp(34px,4.4vw,58px);line-height:1.04;font-weight:800;max-width:760px;margin-top:16px;color:var(--navy)}
+.sec-head p{max-width:420px;font-size:18px;line-height:1.6;color:var(--mute);margin:0}
+
+/* SPLIT PANELS */
+.panels{display:flex;flex-direction:column;gap:28px}
+.panel{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:var(--bg);min-height:420px}
+.panel:nth-child(even){grid-template-columns:1fr 1.15fr}
+.panel:nth-child(even) .ph{order:2}
+.ph{position:relative;overflow:hidden;min-height:320px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.panel:hover .ph img{transform:scale(1.06)}
+.ph .num{position:absolute;left:24px;top:24px;font-family:Sora,sans-serif;font-weight:800;font-size:15px;background:rgba(6,27,53,.85);color:#fff;border-radius:999px;padding:8px 14px;backdrop-filter:blur(6px)}
+.pt{padding:56px;display:flex;flex-direction:column;justify-content:center}
+.pt h3{font-size:clamp(26px,2.6vw,36px);line-height:1.12;font-weight:700;color:var(--navy)}
+.pt p{font-size:17px;line-height:1.7;color:#3B4556;margin:18px 0 0}
+.pt ul{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.pt li{font-size:13px;font-weight:600;font-family:Sora,sans-serif;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+
+/* TECH CARDS */
+.tech{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.tech .sec-head h2{color:#fff}.tech .sec-head p{color:#AFBBCC}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{position:relative;border-radius:24px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,27,53,0) 20%,rgba(6,27,53,.92) 78%)}
+.card:hover img{transform:scale(1.07)}
+.card .in{padding:30px}
+.card .tag{font-family:Sora,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--red2)}
+.card h3{font-size:26px;line-height:1.15;margin-top:10px}
+.card p{font-size:15px;line-height:1.6;color:#C8D2E0;margin:12px 0 0}
+
+/* PROOF */
+.proof{position:relative;color:#fff;overflow:hidden;background:#071426}
+.proof-bg{position:absolute;inset:0;background:url(https://websitework.online/optimal-logistics/assets/images/hero-fleet-tech-hd.png) center/cover no-repeat;opacity:.35;background-attachment:fixed}
+.proof .wrap{position:relative}
+.proof .sec-head h2{color:#fff}.proof .sec-head p{color:#C3CDDB}
+.plist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.pitem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:26px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .3s ease,border-color .3s ease}
+.pitem:hover{transform:translateY(-6px);border-color:var(--red2)}
+.pitem i{font-style:normal;font-family:Sora,sans-serif;font-weight:800;font-size:14px;color:var(--red2)}
+.pitem h3{font-size:19px;line-height:1.25;margin-top:16px}
+.pitem p{font-size:14px;line-height:1.55;color:#C3CDDB;margin:10px 0 0}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:12px;font-weight:600;color:#6EE7B7}
+.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+
+/* PRINCIPLE */
+.principle{padding:140px 0;background:#fff;text-align:center}
+.principle blockquote{margin:0 auto;max-width:1000px;font-family:Sora,sans-serif;font-size:clamp(30px,4.2vw,56px);line-height:1.15;font-weight:700;color:var(--navy);letter-spacing:-0.025em}
+.principle blockquote em{font-style:normal;color:var(--red)}
+.principle small{display:block;margin-top:28px;font-size:15px;color:var(--mute)}
+
+/* FLEET FIRST */
+.ff{position:relative;border-radius:32px;overflow:hidden;color:#fff;min-height:520px;display:flex;align-items:center;isolation:isolate}
+.ff img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ff:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,27,53,.97) 0%,rgba(6,27,53,.85) 45%,rgba(6,27,53,.2) 100%)}
+.ff .in{padding:72px;max-width:640px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-family:Sora,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px}
+.ff h2{font-size:clamp(44px,5.5vw,76px);font-weight:800;margin-top:22px;line-height:1}
+.ff h2 span{color:var(--red2)}
+.ff p{font-size:18px;line-height:1.65;color:#D3DBE7;margin:20px 0 0}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about h2{font-size:clamp(34px,4.2vw,54px);line-height:1.06;font-weight:800;color:var(--navy);margin-top:16px}
+.about p{font-size:18px;line-height:1.7;color:#3B4556;margin:22px 0 0}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cred{background:var(--bg);border-radius:20px;padding:28px;border:1px solid var(--line);transition:transform .3s ease,box-shadow .3s ease}
+.cred:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(6,27,53,.35)}
+.cred b{font-family:Sora,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.cred div{margin-top:10px;font-family:Sora,sans-serif;font-weight:600;font-size:18px;line-height:1.35;color:var(--navy)}
+
+/* CONTACT */
+.contact{position:relative;color:#fff;overflow:hidden;isolation:isolate;padding:140px 0}
+.contact img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.contact:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,27,53,.88),rgba(6,27,53,.96))}
+.contact h2{font-size:clamp(40px,6vw,84px);font-weight:800;line-height:1;max-width:900px}
+.contact h2 span{color:var(--red2)}
+.contact p{font-size:19px;color:#C8D2E0;margin:22px 0 0;max-width:560px;line-height:1.6}
+.contact .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+footer{background:#04111F;color:#8C99AD;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-top:28px;padding-bottom:28px}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a:hover{color:#fff}
+
+/* FLOATING */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:12px}
+.fab a{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:transform .25s ease}
+.fab a:hover{transform:scale(1.08)}
+.fab .wa{background:#25D366}.fab .ph2{background:var(--red)}
+
+/* REVEAL */
+.rv{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}.js .rv.d4{transition-delay:.4s}
+
+@media (prefers-reduced-motion: reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .rv{opacity:1;transform:none}
+ .proof-bg{background-attachment:scroll}
 }
-@media (min-width:761px) and (max-width:1100px){.big{font-size:80px!important}}
+@media (max-width:1100px){.plist{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr 1fr}.cards .card:last-child{grid-column:1/-1;min-height:380px}}
+@media (max-width:900px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(6,27,53,.98);padding:12px 24px 24px}
+ .links.open{display:flex}.links a.l{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+ .links .btn{margin-top:16px;justify-content:center}
+ .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+ .panel,.panel:nth-child(even){grid-template-columns:1fr}.panel:nth-child(even) .ph{order:0}
+ .ph{min-height:260px}.pt{padding:32px 26px}
+ .about{grid-template-columns:1fr;gap:40px}
+ .ff .in{padding:40px 28px}
+ .ff:before{background:linear-gradient(180deg,rgba(6,27,53,.55) 0%,rgba(6,27,53,.95) 55%)}
+ .proof-bg{background-attachment:scroll}
+}
+@media (max-width:640px){
+ .wrap{padding:0 20px}
+ section.s{padding:80px 0}.principle{padding:96px 0}.contact{padding:100px 0}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:48px}
+ .stat{padding:20px 12px 0 0}
+ .cards{grid-template-columns:1fr}.card{min-height:400px}.cards .card:last-child{min-height:400px}
+ .plist{grid-template-columns:1fr}
+ .creds{grid-template-columns:1fr}
+ .logo img{height:38px}
+ .scroll-cue{display:none}
+ .hero .wrap{padding-top:120px;padding-bottom:64px}
+}
 </style>
 </head>
 <body>
-<div style="font-family:Archivo,system-ui,sans-serif;color:#10151F;background:#F3F1EC">
 
-<header class="w" style="display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px">
-<a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none">
-<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" fill="none" stroke="#10151F" stroke-width="2"/><path d="M6 21 H24" stroke="#D9480F" stroke-width="3"/><path d="M6 15 H18" stroke="#10151F" stroke-width="3"/><path d="M6 9 H12" stroke="#10151F" stroke-width="3"/></svg>
-<span style="font-weight:800;font-size:17px;letter-spacing:-0.01em">Optimal Logistics Advisory</span>
-</a>
-<nav style="display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-size:15px;font-weight:500">
-<a href="#practice" style="text-decoration:none">Practice</a>
-<a href="#work" style="text-decoration:none">Work</a>
-<a href="#fleetfirst" style="text-decoration:none">Fleet First</a>
-<a href="#about" style="text-decoration:none">About</a>
-<a href="#contact" style="text-decoration:none;border-bottom:2px solid #D9480F;padding-bottom:2px">Talk to an advisor</a>
-</nav>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Optimal Logistics Advisory home"><img src="https://websitework.online/optimal-logistics/assets/images/optimal-logo-white.png" alt="Optimal Logistics Advisory" width="138" height="46"></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="links"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <nav class="links" id="links">
+   <a class="l" href="#services">Services</a>
+   <a class="l" href="#technology">Technology</a>
+   <a class="l" href="#work">Our Systems</a>
+   <a class="l" href="#fleetfirst">Fleet First</a>
+   <a class="l" href="#about">About</a>
+   <a class="btn btn-red" href="#contact">Talk to an Advisor</a>
+  </nav>
+ </div>
 </header>
-<div class="w"><div style="height:1px;background:#10151F"></div></div>
 
-<section id="top" class="w" style="padding-top:88px;padding-bottom:72px">
-<div class="mono" style="font-size:13px;color:#5B6270;display:flex;flex-wrap:wrap;gap:8px 28px"><span>Logistics advisory</span><span>Technology advisory</span><span>India</span></div>
-<h1 class="big" style="margin:28px 0 0;font-size:108px;line-height:0.95;font-weight:800;letter-spacing:-0.045em;max-width:1100px">Supply chain optimization, delivered<span style="color:#D9480F">.</span></h1>
-<div style="display:flex;flex-wrap:wrap;gap:32px 64px;margin-top:56px;align-items:flex-end;justify-content:space-between">
-<p style="margin:0;font-size:22px;line-height:1.5;color:#2A303B;max-width:620px;flex:1 1 420px">Logistics in India is complicated and gatekept. We give fleet owners independent, data-driven advice, tested on our own fleet of more than 350 vehicles.</p>
-<a href="#contact" style="flex:0 0 auto;background:#10151F;color:#F3F1EC;text-decoration:none;font-weight:600;font-size:17px;padding:20px 30px;display:flex;align-items:center;gap:14px">Talk to an advisor <span aria-hidden="true">→</span></a>
-</div>
+<main>
+<section class="hero" id="top">
+ <div class="hero-bg" role="img" aria-label="Snow-capped Himalayan peak at dawn"></div>
+ <div class="wrap">
+  <div class="eyebrow rv" style="color:#FF6B70">Advisory · Execution · Negotiation · Insights</div>
+  <h1 class="rv d1" style="margin-top:22px">Supply chain optimization, <span class="r">delivered.</span></h1>
+  <p class="lead rv d2">Logistics in India is complicated and gatekept. We optimize it with the whole truth, backed by data and deep experience from running our own fleet.</p>
+  <div class="cta rv d3">
+   <a class="btn btn-red" href="#contact">Talk to an Advisor <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn btn-ghost" href="#services">Explore services</a>
+  </div>
+  <div class="stats rv d4">
+   <div class="stat"><b><span class="count" data-to="350">350</span>+</b><span>vehicles in our own fleet, where advice is tested first</span></div>
+   <div class="stat"><b><span class="count" data-to="0">0</span>%</b><span>vendor commission. We are paid only for advice.</span></div>
+   <div class="stat"><b><span class="count" data-to="5">5</span></b><span>AI and data systems live in our operations</span></div>
+   <div class="stat"><b><span class="count" data-to="2">2</span></b><span>practices: logistics and technology</span></div>
+  </div>
+ </div>
+ <a class="scroll-cue" href="#services" aria-label="Scroll to services"></a>
 </section>
 
-<section class="w">
-<div class="stats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid #10151F;border-bottom:1px solid #10151F">
-<div style="padding:32px 28px 32px 0;border-right:1px solid #C9C5BB"><div style="font-size:64px;font-weight:800;letter-spacing:-0.04em;line-height:1">350+</div><div style="margin-top:12px;font-size:15px;color:#4A515E;line-height:1.45">vehicles in our own fleet, where every recommendation is tested first</div></div>
-<div style="padding:32px 28px;border-right:1px solid #C9C5BB"><div style="font-size:64px;font-weight:800;letter-spacing:-0.04em;line-height:1">0</div><div style="margin-top:12px;font-size:15px;color:#4A515E;line-height:1.45">commission taken from any vendor. We are paid only for advice.</div></div>
-<div style="padding:32px 28px;border-right:1px solid #C9C5BB"><div style="font-size:64px;font-weight:800;letter-spacing:-0.04em;line-height:1">5</div><div style="margin-top:12px;font-size:15px;color:#4A515E;line-height:1.45">AI and data systems running in our own operations today</div></div>
-<div style="padding:32px 0 32px 28px"><div style="font-size:64px;font-weight:800;letter-spacing:-0.04em;line-height:1">2</div><div style="margin-top:12px;font-size:15px;color:#4A515E;line-height:1.45">practices: logistics optimization and technology advisory</div></div>
-</div>
+<div class="marquee" aria-hidden="true"><div class="track">
+ <span>Truck TCO analysis</span><span>Tyre selection</span><span>Supply chain audit</span><span>RTO &amp; VLTD compliance</span><span>IoT &amp; telematics</span><span>ERP implementation</span><span>AI control tower</span>
+ <span>Truck TCO analysis</span><span>Tyre selection</span><span>Supply chain audit</span><span>RTO &amp; VLTD compliance</span><span>IoT &amp; telematics</span><span>ERP implementation</span><span>AI control tower</span>
+</div></div>
+
+<section class="s" id="services">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow rv">01 · Logistics Optimization</div><h2 class="rv d1">The questions every fleet owner asks, answered with real numbers.</h2></div>
+   <p class="rv d2">Every recommendation is tested on our own fleet of 350+ vehicles before it reaches yours.</p>
+  </div>
+  <div class="panels">
+   <article class="panel rv">
+    <div class="ph"><img src="https://websitework.online/optimal-logistics/assets/images/hero-moving-truck.png" alt="Commercial truck on a highway at sunset" loading="lazy" width="1600" height="902"><span class="num">01</span></div>
+    <div class="pt"><h3>Which is the best truck for my application?</h3><p>We compare total cost of ownership over the life of the vehicle, covering fuel, DEF, uptime and maintenance, so you buy on numbers, not on the sticker price.</p><ul><li>TCO model</li><li>Fuel &amp; DEF</li><li>Uptime</li></ul></div>
+   </article>
+   <article class="panel rv">
+    <div class="ph"><img src="https://websitework.online/optimal-logistics/assets/images/hero-tyres-hd.png" alt="Commercial vehicle tyres being evaluated" loading="lazy" width="1600" height="900"><span class="num">02</span></div>
+    <div class="pt"><h3>Which tyre suits my routes and loads?</h3><p>Low rolling-resistance and the right tread for your application take real cost out of every kilometre. We tell you which tyre, and why.</p><ul><li>Rolling resistance</li><li>Cost per km</li><li>Application fit</li></ul></div>
+   </article>
+   <article class="panel rv">
+    <div class="ph"><img src="https://websitework.online/optimal-logistics/assets/images/hero-highway-hd.png" alt="Fleet moving on an open highway" loading="lazy" width="1600" height="900"><span class="num">03</span></div>
+    <div class="pt"><h3>Supply chain audit &amp; optimization</h3><p>A close look at logistics cost, warehouse utilisation and vendor relationships, with a clear plan to stop the leaks and lift margins.</p><ul><li>Cost audit</li><li>Warehousing</li><li>Vendor review</li></ul></div>
+   </article>
+   <article class="panel rv">
+    <div class="ph"><img src="https://websitework.online/optimal-logistics/assets/images/hero-advisor-truck-v2.png" alt="Advisor reviewing truck compliance documents" loading="lazy" width="1600" height="900"><span class="num">04</span></div>
+    <div class="pt"><h3>Compliance advisory</h3><p>Vehicle registration, VLTD devices, RTO agents and certifications, handled without the runaround so your trucks stay on the road.</p><ul><li>Registration</li><li>VLTD</li><li>RTO &amp; certification</li></ul></div>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section id="practice" class="w" style="padding-top:120px">
-<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:baseline">
-<span class="mono" style="font-size:14px;color:#D9480F;flex:0 0 120px">01</span>
-<div style="flex:1 1 600px;min-width:0">
-<h2 class="h2" style="margin:0;font-size:56px;line-height:1.02;font-weight:800;letter-spacing:-0.035em">Logistics optimization</h2>
-<p style="margin:16px 0 0;font-size:19px;color:#4A515E;max-width:620px;line-height:1.5">The questions every fleet owner asks, answered with numbers from a working fleet.</p>
-</div>
-</div>
-<div style="margin-top:48px;border-top:1px solid #10151F">
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">1.1</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Which is the best truck?</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">Total cost of ownership over the life of the vehicle: fuel, DEF, uptime and maintenance, not the sticker price.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">1.2</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Which tyre suits my application?</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">Low rolling-resistance and the right tread for your routes and loads take real cost out of every kilometre.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">1.3</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Supply chain audit and optimization</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">A close look at logistics cost, warehouse utilisation and vendor relationships, with a plan to stop the leaks.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">1.4</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Compliance advisory</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">Vehicle registration, VLTD devices, RTO agents and certification, handled without the runaround.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-</div>
+<section class="s tech" id="technology">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow rv" style="color:#FF6B70">02 · Technology Advisory</div><h2 class="rv d1">Independent advice on the tech that runs a modern fleet.</h2></div>
+   <p class="rv d2">No vendor behind our recommendations. Just what works, proven on our own trucks.</p>
+  </div>
+  <div class="cards">
+   <article class="card rv"><img src="https://websitework.online/optimal-logistics/assets/images/hero-highway-hd.png" alt="Connected fleet using IoT and telematics" loading="lazy"><div class="in"><div class="tag">IOT &amp; TELEMATICS</div><h3>Which IoT stack is right for me?</h3><p>Telematics, locks and ERP choices compared independently for your fleet size and routes.</p></div></article>
+   <article class="card rv d1"><img src="https://websitework.online/optimal-logistics/assets/images/hero-advisor-fleet-v2.png" alt="Fleet team implementing an ERP system" loading="lazy"><div class="in"><div class="tag">ERP</div><h3>ERP implementation</h3><p>ERP is mostly a people and process problem. We plan the rollout so your team actually uses it.</p></div></article>
+   <article class="card rv d2"><img src="https://websitework.online/optimal-logistics/assets/images/hero-fleet-tech-hd.png" alt="AI-enabled logistics control tower" loading="lazy"><div class="in"><div class="tag">PRACTICAL AI</div><h3>AI that pays for itself</h3><p>Automated payment follow-up, an AI control tower and other tools that deliver results in months.</p></div></article>
+  </div>
+ </div>
 </section>
 
-<section class="w" style="padding-top:120px">
-<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:baseline">
-<span class="mono" style="font-size:14px;color:#D9480F;flex:0 0 120px">02</span>
-<div style="flex:1 1 600px;min-width:0">
-<h2 class="h2" style="margin:0;font-size:56px;line-height:1.02;font-weight:800;letter-spacing:-0.035em">Technology advisory</h2>
-<p style="margin:16px 0 0;font-size:19px;color:#4A515E;max-width:620px;line-height:1.5">Independent guidance on the tools that run a modern fleet, with no vendor behind the recommendation.</p>
-</div>
-</div>
-<div style="margin-top:48px;border-top:1px solid #10151F">
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">2.1</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Which IoT stack is right for me?</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">Telematics, locks and ERP choices compared independently, for your fleet size and routes.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">2.2</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">ERP implementation</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">ERP is mostly a people and process problem. We plan the rollout so your team actually uses it.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-<div class="row" style="display:flex;flex-wrap:wrap;gap:12px 64px;padding:32px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">2.3</span>
-<h3 style="margin:0;flex:1 1 380px;font-size:28px;font-weight:700;letter-spacing:-0.02em;line-height:1.2">Practical AI implementation</h3>
-<p style="margin:0;flex:1 1 380px;font-size:17px;line-height:1.6;color:#3A404B">Automated payment follow-up, an AI control tower and other tools that pay for themselves.</p>
-<span class="arrow" aria-hidden="true" style="flex:0 0 24px;font-size:22px">→</span>
-</div>
-
-</div>
+<section class="s proof" id="work">
+ <div class="proof-bg" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow rv" style="color:#FF6B70">Proof, not pitch</div><h2 class="rv d1">Systems running in our own operations today.</h2></div>
+   <p class="rv d2">We only recommend what we have built and used ourselves.</p>
+  </div>
+  <div class="plist">
+   <div class="pitem rv"><i>01</i><h3>AI control tower</h3><p>One live view of the fleet, with multiple GPS providers integrated.</p><span class="live">Live</span></div>
+   <div class="pitem rv d1"><i>02</i><h3>AI payment follow-up</h3><p>Automated reminders and follow-up on receivables.</p><span class="live">Live</span></div>
+   <div class="pitem rv d2"><i>03</i><h3>Bank integration</h3><p>Vendor payments made directly from the ERP.</p><span class="live">Live</span></div>
+   <div class="pitem rv d3"><i>04</i><h3>AI maintenance advisory</h3><p>Maintenance decisions guided by vehicle data.</p><span class="live">Live</span></div>
+   <div class="pitem rv d4"><i>05</i><h3>Intangles analytics</h3><p>Vehicle health and driving analytics in daily operations.</p><span class="live">Live</span></div>
+  </div>
+ </div>
 </section>
 
-<section style="margin-top:140px;background:#10151F;color:#F3F1EC">
-<div class="w" style="padding-top:120px;padding-bottom:120px">
-<p class="quote" style="margin:0;font-size:56px;line-height:1.12;font-weight:700;letter-spacing:-0.03em;max-width:1050px">“We never take commissions from vendors. Our only interest is <span style="color:#FF7A3D">your margin</span>.”</p>
-<div class="mono" style="margin-top:40px;font-size:14px;color:#A7ADB8">The principle behind every engagement</div>
-</div>
+<section class="principle">
+ <div class="wrap">
+  <blockquote class="rv">“We never take commissions from vendors. Our only interest is <em>your margin</em>.”</blockquote>
+  <small class="rv d1">The principle behind every engagement</small>
+ </div>
 </section>
 
-<section id="work" class="w" style="padding-top:120px">
-<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:baseline">
-<span class="mono" style="font-size:14px;color:#D9480F;flex:0 0 120px">Work</span>
-<div style="flex:1 1 600px;min-width:0">
-<h2 class="h2" style="margin:0;font-size:56px;line-height:1.02;font-weight:800;letter-spacing:-0.035em">Built and running in our own operations</h2>
-</div>
-</div>
-<div style="margin-top:48px;border-top:1px solid #10151F">
-
-<div style="display:flex;flex-wrap:wrap;gap:8px 64px;padding:26px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">01</span>
-<span style="flex:1 1 380px;font-weight:700;font-size:24px;letter-spacing:-0.01em">AI control tower</span>
-<span style="flex:1 1 380px;font-size:17px;color:#3A404B;line-height:1.55">One live view of the fleet, with multiple GPS providers integrated.</span>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px 64px;padding:26px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">02</span>
-<span style="flex:1 1 380px;font-weight:700;font-size:24px;letter-spacing:-0.01em">AI payment follow-up</span>
-<span style="flex:1 1 380px;font-size:17px;color:#3A404B;line-height:1.55">Automated reminders and follow-up on receivables.</span>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px 64px;padding:26px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">03</span>
-<span style="flex:1 1 380px;font-weight:700;font-size:24px;letter-spacing:-0.01em">Bank integration</span>
-<span style="flex:1 1 380px;font-size:17px;color:#3A404B;line-height:1.55">Vendor payments made directly from the ERP.</span>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px 64px;padding:26px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">04</span>
-<span style="flex:1 1 380px;font-weight:700;font-size:24px;letter-spacing:-0.01em">AI maintenance advisory</span>
-<span style="flex:1 1 380px;font-size:17px;color:#3A404B;line-height:1.55">Maintenance decisions guided by vehicle data.</span>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px 64px;padding:26px 0;border-bottom:1px solid #C9C5BB;align-items:baseline">
-<span class="mono" style="flex:0 0 120px;font-size:14px;color:#5F6672">05</span>
-<span style="flex:1 1 380px;font-weight:700;font-size:24px;letter-spacing:-0.01em">Intangles analytics</span>
-<span style="flex:1 1 380px;font-size:17px;color:#3A404B;line-height:1.55">Vehicle health and driving analytics built into daily operations.</span>
-</div>
-
-</div>
+<section class="s" id="fleetfirst" style="padding-top:0">
+ <div class="wrap">
+  <div class="ff rv">
+   <img src="https://websitework.online/optimal-logistics/assets/images/hero-fleet-tech-hd.png" alt="Fleet manager using a digital control tower" loading="lazy">
+   <div class="in">
+    <span class="badge">Coming soon</span>
+    <h2>Fleet <span>First</span></h2>
+    <p>Our technology arm. Custom products for fleet operators, and SaaS built from systems already proven on our own trucks every day.</p>
+    <div style="margin-top:32px"><a class="btn btn-red" href="#contact">Get early access <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+   </div>
+  </div>
+ </div>
 </section>
 
-<section id="fleetfirst" class="w" style="padding-top:120px">
-<div style="border:1px solid #10151F;display:flex;flex-wrap:wrap">
-<div class="ffp" style="flex:1 1 560px;min-width:0;padding:56px;box-sizing:border-box">
-<div class="mono" style="font-size:13px;color:#C2410C">In development</div>
-<h2 class="h2" style="margin:16px 0 0;font-size:64px;line-height:1;font-weight:800;letter-spacing:-0.04em">Fleet First</h2>
-<p style="margin:20px 0 0;font-size:19px;line-height:1.55;color:#2A303B;max-width:520px">Our technology arm. Custom products for fleet operators, and SaaS built from systems already proven on our own trucks.</p>
-<a href="#contact" style="display:inline-block;margin-top:32px;font-weight:600;font-size:17px;text-decoration:none;border-bottom:2px solid #D9480F;padding-bottom:4px">Request early access →</a>
-</div>
-<div style="flex:1 1 380px;min-width:0;background:#E6E2D8;display:flex;align-items:center;justify-content:center;padding:40px;box-sizing:border-box">
-<svg viewBox="0 0 360 220" style="width:100%;max-width:420px;height:auto" role="img" aria-label="Dashboard sketch with a rising fleet uptime line">
-<rect x="1" y="1" width="358" height="218" fill="#F3F1EC" stroke="#10151F" stroke-width="2"/>
-<path d="M1 36 H359" stroke="#10151F" stroke-width="1"/>
-<circle cx="18" cy="18" r="5" fill="#D9480F"/><rect x="34" y="14" width="90" height="8" fill="#10151F"/>
-<rect x="24" y="52" width="70" height="28" fill="#10151F"/><rect x="104" y="52" width="70" height="28" fill="none" stroke="#10151F"/><rect x="184" y="52" width="70" height="28" fill="none" stroke="#10151F"/>
-<path d="M24 180 L80 150 L130 160 L190 110 L250 122 L330 90" fill="none" stroke="#D9480F" stroke-width="3"/>
-<path d="M24 196 H336" stroke="#C9C5BB"/>
-</svg>
-</div>
-</div>
+<section class="s" id="about" style="background:#fff;padding-top:40px">
+ <div class="wrap about">
+  <div>
+   <div class="eyebrow rv">About</div>
+   <h2 class="rv d1">Advice from someone who actually runs a fleet.</h2>
+   <p class="rv d2">We have tested trucks, tyres, telematics and technology across a fleet of more than 350 vehicles. Our goal is simple: raise our clients’ profits and help bring down the cost of logistics in India.</p>
+  </div>
+  <div class="creds">
+   <div class="cred rv"><b>Education</b><div>MSc Economics, University of St Andrews</div></div>
+   <div class="cred rv d1"><b>Data</b><div>OECD, Paris and Reserve Bank of India</div></div>
+   <div class="cred rv d2"><b>Operations</b><div>Fleet and labour operations at scale</div></div>
+   <div class="cred rv d3"><b>Model</b><div>Fee-only. Zero vendor commission.</div></div>
+  </div>
+ </div>
 </section>
 
-<section id="about" class="w" style="padding-top:120px">
-<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:baseline">
-<span class="mono" style="font-size:14px;color:#D9480F;flex:0 0 120px">About</span>
-<div style="flex:1 1 600px;min-width:0">
-<h2 class="h2" style="margin:0;font-size:56px;line-height:1.02;font-weight:800;letter-spacing:-0.035em">Advice from someone who runs a fleet</h2>
-<p style="margin:24px 0 0;font-size:19px;line-height:1.6;color:#2A303B;max-width:760px">We have tested trucks, tyres, telematics and technology across a fleet of more than 350 vehicles. Our aim is simple: raise our clients’ profits and help bring down the cost of logistics in India.</p>
-</div>
-</div>
-<div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px;border-top:1px solid #10151F">
-<div style="padding:28px 0;border-bottom:1px solid #C9C5BB"><div class="mono" style="font-size:13px;color:#5B6270">Education</div><div style="margin-top:10px;font-size:19px;font-weight:600;line-height:1.35">MSc Economics, University of St Andrews</div></div>
-<div style="padding:28px 0;border-bottom:1px solid #C9C5BB"><div class="mono" style="font-size:13px;color:#5B6270">Data</div><div style="margin-top:10px;font-size:19px;font-weight:600;line-height:1.35">OECD, Paris and Reserve Bank of India</div></div>
-<div style="padding:28px 0;border-bottom:1px solid #C9C5BB"><div class="mono" style="font-size:13px;color:#5B6270">Operations</div><div style="margin-top:10px;font-size:19px;font-weight:600;line-height:1.35">Fleet and labour operations at scale</div></div>
-</div>
+<section class="contact" id="contact">
+ <img src="https://websitework.online/optimal-logistics/assets/images/hero-moving-truck.png" alt="" loading="lazy">
+ <div class="wrap">
+  <div class="eyebrow rv" style="color:#FF6B70">Speak with us</div>
+  <h2 class="rv d1" style="margin-top:20px">Let’s lower your cost per <span>kilometre.</span></h2>
+  <p class="rv d2">A short call on your fleet, routes or tech stack. No pitch, no vendor tie-ups.</p>
+  <div class="cta rv d3">
+   <a class="btn btn-red" href="tel:+917065131313">Call +91 70651 31313</a>
+   <a class="btn btn-ghost" href="mailto:tansher@abctransport.co.in">tansher@abctransport.co.in</a>
+  </div>
+ </div>
 </section>
+</main>
 
-<section id="contact" class="w" style="padding-top:140px;padding-bottom:120px">
-<h2 class="big" style="margin:0;font-size:96px;line-height:0.95;font-weight:800;letter-spacing:-0.045em;max-width:1000px">Let’s lower your cost per kilometre<span style="color:#D9480F">.</span></h2>
-<div style="margin-top:56px;display:flex;flex-wrap:wrap;gap:16px">
-<a href="tel:+917065131313" style="background:#10151F;color:#F3F1EC;text-decoration:none;font-weight:600;font-size:18px;padding:22px 32px">Call +91 70651 31313</a>
-<a href="mailto:tansher@abctransport.co.in" style="border:1px solid #10151F;text-decoration:none;font-weight:600;font-size:18px;padding:21px 32px">tansher@abctransport.co.in</a>
-</div>
-</section>
-
-<footer class="w" style="padding-bottom:40px">
-<div style="height:1px;background:#10151F"></div>
-<div style="display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-top:24px;font-size:14px;color:#5B6270">
-<span>© 2027 Optimal Logistics Advisory · [Registered entity name and address]</span>
-<span style="display:flex;flex-wrap:wrap;gap:24px"><a href="#top" style="color:#5B6270">Privacy policy</a><a href="#top" style="color:#5B6270">Terms of use</a><a href="#top" style="color:#5B6270">Disclaimer</a></span>
-</div>
+<footer>
+ <div class="wrap">
+  <span>© 2027 Optimal Logistics Advisory · [Registered entity name and address]</span>
+  <nav><a href="#top">Privacy policy</a><a href="#top">Terms of use</a><a href="#top">Disclaimer</a></nav>
+ </div>
 </footer>
+
+<div class="fab">
+ <a class="wa" href="https://wa.me/917065131313" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.5-.2zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+ <a class="ph2" href="tel:+917065131313" aria-label="Call"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
 </div>
+
+<script>
+(function(){
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.documentElement.classList.add('js');
+ var nav=document.getElementById('nav');
+ function onScroll(){nav.classList.toggle('solid',window.scrollY>40)}
+ onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+ var btn=document.getElementById('menuBtn'),links=document.getElementById('links');
+ btn.addEventListener('click',function(){var o=links.classList.toggle('open');btn.setAttribute('aria-expanded',o);nav.classList.add('solid')});
+ links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+ var els=document.querySelectorAll('.rv');
+ if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+ else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)})}
+ var counts=document.querySelectorAll('.count');
+ if(!reduce){counts.forEach(function(c){var to=+c.getAttribute('data-to');if(!to)return;c.textContent='0';var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}setTimeout(function(){requestAnimationFrame(step)},500)})}
+})();
+</script>
 </body>
 </html>
