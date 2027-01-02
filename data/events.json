@@ -1,42 +1,8 @@
 {
- "updated": "2027-01-01T01:13:26.215Z",
- "today": "2027-01-01",
- "count": 38,
+ "updated": "2027-01-02T01:13:25.490Z",
+ "today": "2027-01-02",
+ "count": 39,
  "events": [
-  {
-   "title": "Webinar on Leveraging Artificial Intelligence in Internal Audit",
-   "org": "ICAI - Internal Audit Standards Board (IASB)",
-   "start": "2027-01-01",
-   "end": "",
-   "time": "05:00 PM to 07:00 PM",
-   "mode": "Online",
-   "city": "",
-   "topic": "Audit & Accounting",
-   "aud": "Professionals",
-   "fee": "",
-   "cpe": "",
-   "about": "Internal audit mein AI ka istemal seekhne ke liye CA professionals ke liye.",
-   "link": "https://live.icai.org/index.php",
-   "source_name": "ICAI Digital Learning Hub",
-   "src": "auto"
-  },
-  {
-   "title": "Leveraging Artificial Intelligence in Internal Audit",
-   "org": "ICAI - Internal Audit Standards Board (IASB)",
-   "start": "2027-01-01",
-   "end": "",
-   "time": "05:00 PM to 07:00 PM",
-   "mode": "Online",
-   "city": "",
-   "topic": "Technology & AI",
-   "aud": "Professionals",
-   "fee": "",
-   "cpe": "",
-   "about": "Internal audit mein AI ka use seekhne ka mauka.",
-   "link": "https://live.icai.org/index.php",
-   "source_name": "ICAI Digital Learning Hub",
-   "src": "auto"
-  },
   {
    "title": "Startup Business Networking Meetup - Noida",
    "org": "Allevents",
@@ -89,6 +55,23 @@
    "src": "auto"
   },
   {
+   "title": "Webinar on \"The Next-Generation CA Firm: Leveraging AI for Scale and Growth\"",
+   "org": "ICAI - Committee for Aggregation of CA Firms (CACAF)",
+   "start": "2027-01-04",
+   "end": "",
+   "time": "03:00 PM to 05:00 PM",
+   "mode": "Online",
+   "city": "",
+   "topic": "Technology & AI",
+   "aud": "Professionals",
+   "fee": "",
+   "cpe": "",
+   "about": "CA firms ke liye AI se growth aur scale par webinar hai.",
+   "link": "https://live.icai.org/index.php",
+   "source_name": "ICAI Digital Learning Hub",
+   "src": "auto"
+  },
+  {
    "title": "Webinar on Decoding GST (Amendment) Bills 2026",
    "org": "ICAI - GST & Indirect Taxes Committee (IDTC)",
    "start": "2027-01-05",
@@ -100,7 +83,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "GST amendment bills 2026 par practical discussion CA professionals ke liye.",
+   "about": "GST amendment bills 2026 par professionals ke liye webinar hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -158,7 +141,7 @@
   },
   {
    "title": "6 Days Workshop on Setting Up Practice of Real Estate Consultancy: Compliance, Advisory & Evolving Frontiers",
-   "org": "ICAI Coimbatore Branch (SIRC) - Members in Practice Committee",
+   "org": "ICAI Member in Practice Committee & Coimbatore Branch (SIRC)",
    "start": "2027-01-05",
    "end": "2027-01-10",
    "time": "10.00 AM to 05.30 PM",
@@ -168,7 +151,7 @@
    "aud": "Professionals",
    "fee": "₹7000 + GST",
    "cpe": "30 CPE hours",
-   "about": "Real estate consultancy practice setup par 6 din ka workshop CA professionals ke liye.",
+   "about": "Real estate consultancy practice setup par 6 din ka workshop hai.",
    "link": "https://cmp.icai.org/upcoming-events/",
    "source_name": "ICAI CMP Committee",
    "src": "auto"
@@ -185,7 +168,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "IPR awareness programme business owners aur MSME ke liye.",
+   "about": "IPR awareness par business owners ke liye ek din ka programme hai.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -202,7 +185,24 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "AI audit par focus karta hai, CA professionals ke liye.",
+   "about": "AI auditing par CA professionals ke liye webinar hai.",
+   "link": "https://live.icai.org/index.php",
+   "source_name": "ICAI Digital Learning Hub",
+   "src": "auto"
+  },
+  {
+   "title": "Transfer Pricing Overview and Selection of TP Methods",
+   "org": "ICAI - Committee of International Taxation (CITAX)",
+   "start": "2027-01-06",
+   "end": "",
+   "time": "04:00 PM to 06:00 PM",
+   "mode": "Online",
+   "city": "",
+   "topic": "FEMA & International",
+   "aud": "Professionals",
+   "fee": "",
+   "cpe": "",
+   "about": "Transfer pricing aur TP methods par professionals ke liye session hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -219,7 +219,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Electronics industry ke liye B2B expo, manufacturers aur traders ke liye.",
+   "about": "Electronics manufacturing aur export ke liye expo hai.",
    "link": "https://allevents.in/new%20delhi/business",
    "source_name": "Allevents Delhi Business",
    "src": "auto"
@@ -236,7 +236,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Farming, agri business aur exporters ke liye trade expo.",
+   "about": "Farming, agri business aur trade ke liye expo hai.",
    "link": "https://allevents.in/new%20delhi/business",
    "source_name": "Allevents Delhi Business",
    "src": "auto"
@@ -253,7 +253,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Indusfood manufacturing expo food exporters aur manufacturers ke liye.",
+   "about": "Indusfood manufacturing aur export ke liye business expo hai.",
    "link": "https://allevents.in/new%20delhi/business",
    "source_name": "Allevents Delhi Business",
    "src": "auto"
@@ -270,7 +270,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "ICoFR par webinar audit professionals ke liye kaam ka hai.",
+   "about": "ICoFR par professionals ke liye webinar hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -287,7 +287,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Ind AS 118 ke presentation aur disclosure par auditors ke liye webinar.",
+   "about": "Ind AS 118 ke presentation aur disclosure par auditors ke liye session hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -310,18 +310,18 @@
    "src": "auto"
   },
   {
-   "title": "Webinar on Enhancing India’s Fiscal Capacity: Strategies for Tax Revenue and Non-Tax Revenue Mobilisation",
+   "title": "Webinar on 'Enhancing India’s Fiscal Capacity: Strategies for Tax Revenue and Non-Tax Revenue Mobilisation'",
    "org": "ICAI - Public & Government Financial Management Committee (PGFMC)",
    "start": "2027-01-07",
    "end": "",
    "time": "03:00 PM to 05:00 PM",
    "mode": "Online",
    "city": "",
-   "topic": "Income Tax",
+   "topic": "Other",
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Tax revenue aur non-tax revenue mobilisation par CA professionals ke liye.",
+   "about": "Fiscal capacity aur revenue mobilisation par professionals ke liye webinar hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -338,13 +338,13 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "Income Tax Act ki jurisprudence par CA professionals ke liye webinar.",
+   "about": "Income-tax Act ki jurisprudence par professionals ke liye session hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
   },
   {
-   "title": "Webinar on FCRA Compliance: Every CA Essentials– Practical Aspects, Common Mistakes and Key Considerations",
+   "title": "Webinar on : \"FCRA Compliance: Every CA Essentials– Practical Aspects, Common Mistakes and Key Considerations\"",
    "org": "ICAI - Commercial Laws & Economic Advisory Committee (CLEAC)",
    "start": "2027-01-07",
    "end": "",
@@ -355,7 +355,7 @@
    "aud": "Professionals",
    "fee": "",
    "cpe": "",
-   "about": "FCRA compliance par practical aspects CA professionals ke liye.",
+   "about": "FCRA compliance par CA professionals ke liye practical webinar hai.",
    "link": "https://live.icai.org/index.php",
    "source_name": "ICAI Digital Learning Hub",
    "src": "auto"
@@ -378,6 +378,23 @@
    "src": "auto"
   },
   {
+   "title": "PALM Delhi 2027",
+   "org": "Allevents",
+   "start": "2027-01-07",
+   "end": "",
+   "time": "10:00 AM",
+   "mode": "Offline",
+   "city": "New Delhi",
+   "topic": "Export & Trade",
+   "aud": "Business",
+   "fee": "",
+   "cpe": "",
+   "about": "Pro audio, lighting, music industry ke liye trade expo hai.",
+   "link": "https://allevents.in/new%20delhi/business",
+   "source_name": "Allevents Delhi Business",
+   "src": "auto"
+  },
+  {
    "title": "Executive Workshop on Data Privacy in the Digital Era-‘Compliance, cyber resilience, India’s DPDP Act and AI-enabled experiences’",
    "org": "PHDCCI",
    "start": "2027-01-08",
@@ -389,7 +406,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Data privacy aur AI compliance par workshop business aur professionals ke liye.",
+   "about": "Data privacy aur AI compliance par business professionals ke liye workshop hai.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -423,7 +440,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Food export aur trade ke liye B2B expo Noida mein.",
+   "about": "Food export aur trade ke liye business expo hai.",
    "link": "https://allevents.in/noida/business",
    "source_name": "Allevents Noida Business",
    "src": "auto"
@@ -474,7 +491,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "GST par webinar business owners aur MSME ke liye.",
+   "about": "GST par business owners ke liye online webinar hai.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -491,7 +508,7 @@
    "aud": "Business",
    "fee": "Free",
    "cpe": "",
-   "about": "Bihar ke startups, MSME aur entrepreneurs ke liye networking aur growth event.",
+   "about": "Bihar ke startups, MSMEs aur entrepreneurs ke liye conclave hai.",
    "link": "https://www.ibsea.in/events",
    "source_name": "IBSEA Events",
    "src": "auto"
@@ -525,14 +542,14 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Corporate due diligence par seminar business aur professionals ke liye.",
+   "about": "Corporate due diligence par business aur professionals ke liye seminar hai.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
   },
   {
    "title": "Global Startups Club | Startup Networking Gurugram | 23 January 2027",
-   "org": "Allevents",
+   "org": "HARTRON, IAMAI, NASSCOM",
    "start": "2027-01-23",
    "end": "",
    "time": "10:30 AM",
@@ -542,7 +559,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Startup founders aur investors ke liye networking event Gurugram mein.",
+   "about": "Startups aur MSME ke liye networking aur growth event hai.",
    "link": "https://allevents.in/gurgaon/business",
    "source_name": "Allevents Gurugram Business",
    "src": "auto"
@@ -559,13 +576,13 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Labour aur payroll related business event Noida mein.",
+   "about": "Labour aur payroll se jude business owners ke liye event hai.",
    "link": "https://allevents.in/noida/business",
    "source_name": "Allevents Noida Business",
    "src": "auto"
   },
   {
-   "title": "THE AUTHORITY BLUEPRINT From Unknown to Unforgettable – Build Your Identity, Positioning & Personal Authority",
+   "title": "THE AUTHORITY BLUEPRINT From Unknown to Unforgettable – Build Your Identity, Positioning & Personal Authority | JANUARY 2027",
    "org": "IBSEA",
    "start": "2027-01-28",
    "end": "",
@@ -576,7 +593,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Entrepreneurs aur professionals ke liye branding aur authority building masterclass.",
+   "about": "Entrepreneurs aur professionals ke liye personal branding masterclass hai.",
    "link": "https://www.ibsea.in/events",
    "source_name": "IBSEA Events",
    "src": "auto"
@@ -593,7 +610,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Industry 5.0 aur technology adoption par summit business aur MSME ke liye.",
+   "about": "Industry 5.0 aur technology par business aur professionals ke liye summit hai.",
    "link": "https://www.phdcci.in/upcoming-events/",
    "source_name": "PHDCCI Upcoming Events",
    "src": "auto"
@@ -610,7 +627,7 @@
    "aud": "Business",
    "fee": "",
    "cpe": "",
-   "about": "Business expo aur awards MSME, exporters aur traders ke liye.",
+   "about": "Business, MSME aur exporters ke liye expo aur awards event hai.",
    "link": "https://allevents.in/noida/business",
    "source_name": "Allevents Noida Business",
    "src": "auto"
