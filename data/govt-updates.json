@@ -1,6 +1,76 @@
 {
-  "last_updated": "2027-01-01T02:31:23.512Z",
+  "last_updated": "2027-01-02T02:31:12.857Z",
   "days": [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "jur": "Central",
+          "cat": "GST",
+          "authority": "GSTN",
+          "ref": "",
+          "headline": "e-Invoicing must for RCM & import services from Jan 1, 2027",
+          "what": "GSTN ne advisory jaari ki hai ki ab RCM supply aur import of services ke liye bhi e-Invoicing zaroori hai. Ye naya rule 1 January 2027 se lagu hoga.",
+          "who": "Jo bhi business RCM (Reverse Charge Mechanism) wale domestic supply ya import of services lete hai.",
+          "action": "RCM domestic supply aur import of services ke liye ab se e-invoice generate karo, naye compliance ke hisaab se system update karo.",
+          "deadline": "01 Jan 2027",
+          "source_name": "StudyCafe",
+          "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM20yVlJTMFhreEZsQ2JHbHpMY1ZMd0RLb3FzSEpkbmhYeGxfT1dRMVJ1MHAzdmtFVUJlbzVBa1MzSVFQWWdPNi10UWhBbzlPVG12SE8xekVEVHhPeTEwdUYzcmF0aFRTdFhjNEp6T2xCdXJuaS1pZjN3anZ5bUdpM0NXaTBOY28wQ3VxN2F5VmR2VzRvTjIzaWU0bkFSTGNldDhpV3RHRmhCTV9JUjk3dnp1aGdRYTU1NFRYT0VpTWkzNVM3SHZoTnB0ZlhVRURsSDNvSlJ6UFp2QQ?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "111/2026-Customs (N.T.)",
+          "headline": "Edible oil, gold, silver tariff value revise hue 1 Jan se",
+          "what": "CBIC ne edible oils, brass scrap, gold aur silver ki customs tariff values revise ki hai. Naye rates 1 January 2027 se lagu hue.",
+          "who": "Edible oil, brass, gold, ya silver importers aur traders.",
+          "action": "January se latest tariff value apne import calculation mein use karo, invoice aur IGST accordingly adjust karo.",
+          "deadline": "01 Jan 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-edible-oils-brass-scrap-gold-silver-1-january-2027.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "CBIC",
+          "ref": "48/2026-Customs",
+          "headline": "Cotton import duty exemption ab 30 June 2027 tak",
+          "what": "CBIC ne cotton imports par Basic Customs Duty aur AIDC exemption ka period extend kiya hai. Ab yeh chhoot 30 June 2027 tak milegi.",
+          "who": "Cotton importers aur relevant textile industry stake holders.",
+          "action": "Cotton import par ab 30 June 2027 tak duty exemption ka labh uthao; relevant documentation taiyar rakho.",
+          "deadline": "30 Jun 2027",
+          "source_name": "taxguru.in",
+          "source_url": "https://taxguru.in/custom-duty/customs-duty-exemption-cotton-imports-extended-30-june-2027.html"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "DGFT",
+          "ref": "",
+          "headline": "Natural honey export ka minimum price ab March 2027 tak",
+          "what": "DGFT ne natural honey export par Minimum Export Price ka rule March 2027 tak extend kiya hai.",
+          "who": "Honey exporters aur international traders.",
+          "action": "March 2027 tak export par existing minimum price rule follow karo, compliance papers sahi rakho.",
+          "deadline": "31 Mar 2027",
+          "source_name": "TaxGuru",
+          "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWZCWGVOSWY2VTFXbjRfTDI5SUwtSU5yWGlRd05RZ3JfWndQbE9ybXo1aHdQZlhiMU1fZ09sVEVzQVhCdU85d2hVOXNwUlhCWmlHTVp6T0RVWDdmSjVrQTk5eUE5aXEtVkpqVnVHc0lIMmFiUDIzclJmVVFVX3M2T01vV0tldXc5RHdObk8zTEY?oc=5"
+        },
+        {
+          "jur": "Central",
+          "cat": "Customs / DGFT",
+          "authority": "",
+          "ref": "",
+          "headline": "Windfall tax on diesel export finish, effect 1 Jan se",
+          "what": "India ne diesel exports par windfall tax khatam kar diya hai. Naya rule 1 January 2027 se lagu hai.",
+          "who": "Diesel exporters, oil refineries, aur related logistics companies.",
+          "action": "Ab se diesel export karte waqt windfall tax ko apni pricing mein mat jodo. Invoicing aur returns accordingly adjust karo.",
+          "deadline": "01 Jan 2027",
+          "source_name": "TechnoSports Media Group",
+          "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHRIRVVVMlNBdGlSaU4yX1NmY2Vldi00azdPNndub1FBa2lBRjJyOHg3dGhqb1d3enB3dGp3QjBzNFZHV29leTR4MFYzY05YeTdhWWR4cGUyWkxqa0dVRm9uVDFFUGVBT1FaYTJfRllwZzUxWGNyVTFEaC04X2FmMVBpeUVkbW1iazlxeQ?oc=5"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "items": [
@@ -4183,102 +4253,6 @@
           "deadline": "",
           "source_name": "IMPRI Impact and Policy Research Institute",
           "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdThiQlBmc3Y1UHFsejVQeDRJOUhPWURHbXF0X3hwWFIxSnVudzBMMVo0OVZvMDBNTmhud3U2Q3lOdjNZQzRGZFZzaDMtbXJVVmRxRWdzUWNCQngzYVpxbnE1TkxmS0NnRHRWdWIyZVFzS09VVkFXeG5MSGpRSVNDQkhwckhscWJHOWZfUnNZWHdnRGJORXFzb0JYWXRaa2ZG"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        {
-          "jur": "Central",
-          "cat": "GST",
-          "authority": "GSTN",
-          "ref": "",
-          "headline": "GSTN advisory: e-Invoicing RCM, imports mandatory from Jan 2027",
-          "what": "GSTN ne advisory jaari ki hai ki domestic reverse charge supplies (RCMDOM) aur import of services (RCMIMP) par e-invoicing lagu hoga. Yeh implementation 1 January 2027 se lagu hoga.",
-          "who": "GST registered businesses jo reverse charge supply ya import of services karte hain.",
-          "action": "Reverse charge aur import supplies par 1 Jan 2027 se e-invoicing system use karein. ERP ya billing software update karein.",
-          "deadline": "01 Jan 2027",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYk1OSEp2OE5QSjdQLU1jYkdmV2xVYk5tLVNDNHV0OVF1MlJTN0hHQ2huRUdZcWRENVRSWGY4ZDd0WXhpSEY4U1RTZ2JocHFjWW0yUFM4c05QUVNwUlV1Q1ZpS2F2SlVXWEJjYXdXYjJ1S0ZlbC1vVUVBZDRQOUxfQnR4Y0xVOEEtRWhHa2ozTDB5MUctUW5XU0JpVm1NWkk2SG9FRXdEZjdSNkhWTENOa0pMdW5OZEpNaGlkU2gxd042dTI5WE93UDhyc1dxVUZubzRQMTk3Y3ZvWVpSVUVwNElKT0dSUmdZU1dGRVJmX1Q2dEM1clJEX1MxbjA?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "CBIC",
-          "ref": "",
-          "headline": "Ramayapatnam Port Andhra Pradesh ko Customs Port ghoshit",
-          "what": "CBIC ne Ramayapatnam Port, Andhra Pradesh ko import-export goods ke liye ek naya Customs Port ghoshit kiya hai.",
-          "who": "Importers, exporters aur logistic companies jo Ramayapatnam Port ka istemal karte hain.",
-          "action": "Ab import-export Ramayapatnam Port se Customs clearance ke saath kiya ja sakta hai.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmlqODZTWTR2VlBOMFI0YUFKY1NhQlRERnVKbVFqb2pCZm4wbk1TbjNJMXpsLWx1R0UtQmhKRGJxemtpYl9UelNCMmNyYVJxcWVQMFZIVmF5SE1KM2JzMjJuMDBpSUNBVGFrbWVnay1JVG9kaWljR20tdW9na3Y2SG5iM1lzVmJLWjFEaXlLUG12QjAtcmNqcmxyZnJneWluM0dIcUt2dlFVak4xVVp0WkJ0NmVMa0l2bmkwUg?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Income Tax",
-          "authority": "CBDT",
-          "ref": "",
-          "headline": "CBDT ne Joint Plant Committee ko 2026-27 ke liye Income Tax exemption di",
-          "what": "CBDT ne Joint Plant Committee ko specified income par tax year 2026-27 ke liye income tax exemption grant ki hai.",
-          "who": "Joint Plant Committee aur iske financial stakeholders.",
-          "action": "Tax compliance mein is exemption ka dhyaan rakhein. Specified income par exemption claim karein.",
-          "deadline": "",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDZQMHlKR1RXaFJ0VksxSkg0T0ZDZ0xNa19hUE9ORC1CY1VrZVpwcm40VVpyclpUbHc5Qk9VaDB4VTZZeGNwS1Z6Zk1yMEZfVFhLV1VrNmFsSFp5SEZ0c21NSkVNOHZtaXh0LUNfTF80cUhZaUd0bkRmcDhGcm9wMEI2LWM3eG9nN1puSWZ6M2gzOVp2eHQzU1NZd2tWMmlBbTlacGFMR3FPUXE4YU96b0tnSjdGaVZrcFJnMmZHYw?oc=5"
-        },
-        {
-          "jur": "Central",
-          "cat": "Customs / DGFT",
-          "authority": "Central Government",
-          "ref": "",
-          "headline": "SAED on Petrol, Diesel, ATF revised; effective 16 Nov 2026",
-          "what": "Central sarkar ne Special Additional Excise Duty (SAED) export par revise ki hai. Petrol, diesel aur ATF export par nai rates 16 November 2026 se lagu hongi.",
-          "who": "Exporters of petrol, diesel, and ATF.",
-          "action": "Ab naye SAED rates ke hisaab se export duty calculate karein. Export ki planning accordingly karein.",
-          "deadline": "16 Nov 2026",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdDE4dzRhUjVUNElnb1F4cjdfODFYZUItbENoaFVhNkVvUm5CMFlNUzAzdzVJVnFTRWxiaU1Tb0o2dU5xTDZmY3FFcTZRd0ZuMVlfdnRVeUZnM2phal81S1haSHUtVWRKR1FrN09ZcGt5bzByWkloWmw3cUl3UDhZUEV4TTBXaWUyQTdVcjhQX3Y4c1FrTThrZVhlYm5jSDdMUkJwN1JGWWgwUHlURjdqRWpVY3E1UnNYSnE0eHhZbDlEcTM4c1lvSGVpX3c3a05rSUM2Y3owazJubVVl?oc=5"
-        },
-        {
-          "jur": "Chandigarh",
-          "cat": "Other",
-          "authority": "Chandigarh Administration",
-          "ref": "",
-          "headline": "Chandigarh: New Fire Safety Rules notify, 1991 rules ki jagah",
-          "what": "Chandigarh Administration ne naye Fire Safety Rules notify kiye hai. Purane 1991 regulations ab officially repeal ho gaye hain.",
-          "who": "Chandigarh ke sabhi businesses, offices, aur industrial establishments.",
-          "action": "Apne premises fire safety compliance ke liye naye rules padhein aur lagu karein.",
-          "deadline": "",
-          "source_name": "The Tribune",
-          "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDU3V2hIWi16eURVSERvdk9WTDlycElVOFd4aHFuQmNhdkpZeHpObFVLbERuN0h3T1IxSEFJUkV6RzZWZVFmOXpPdHVpbWJrc1IzQ2lBZFVZeXdvZFZUVmJscl9mV04xX2NQMXJWZHRXWm9fdVhLeVcweTRNRXE0Zk5aOVpid21WX3kxV0pPNVhEcW9jSWZnbWM4Rk5qeWU1Vy1TelJaNkTSAawBQVVfeXFMTkY1MHJHTG8yb1RwVW5CVVRndDlNOHpkMGFxRFRMVHhyVXQ1X1FMZ3pyOUtjRGJKOEVEdWpHMUV6dFREdVlSN2gxVTgxeWI2QlNySnRRWU1kRTBKZmRXZUJrT3ZSNmpTa0dlMlhhNFZ0U0hKSENDVG8xNFoyWkluNGtiXzRJcDlaVTFpQkFnS3o0eWo4SC1XUkxjMmozR3lfakwyelFkQ2VhRXp1Yg?oc=5"
-        },
-        {
-          "jur": "Maharashtra",
-          "cat": "State Tax & Stamp Duty",
-          "authority": "Maharashtra Government",
-          "ref": "",
-          "headline": "Maharashtra extends reduced 7% VAT on jet fuel (ATF) till April 2027",
-          "what": "Maharashtra sarkar ne Aviation Turbine Fuel par 7% VAT ki chhuti ab 14 April 2027 tak badha di hai. Airlines ko abhi yahi rate milta rahega.",
-          "who": "ATF kharidne wali airlines aur ATF dealers in Maharashtra.",
-          "action": "Jet fuel procurement aur billing mein 7% VAT ka benefit continue rakhein till notified date.",
-          "deadline": "14 Apr 2027",
-          "source_name": "A2Z Taxcorp LLP",
-          "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVEJaUVBWLTd6UGZYTENuN1ZkbktXd3ZVN1pVNGZZSktCc3lnaXNBR2hVWDF0Z1pWUkZfSUYtTnMxakttdkJUbzlKSWdpd0hqbFNFLWtnLUQ0NXNaUHFMdExETktWaHhwUG9vVnV6SFVteDNLMWljX1doRE1KcVp0X2dhSWN1YWVFMVR6dGh1bm0zNGtlR1JvbVZxSFMzdkZjXzVGdTEwQ09hODBmQWRIWFc3Q2ZaczZBZWxjcnZHdF84Zw?oc=5"
-        },
-        {
-          "jur": "Maharashtra",
-          "cat": "Other",
-          "authority": "Maharashtra Government",
-          "ref": "",
-          "headline": "Lifts, Escalators Act 2017: Naye licensing rules 1 Nov 2026 se lagu",
-          "what": "Maharashtra Lifts, Escalators and Moving Walks Act, 2017 ke licensing requirements aur compliance obligations 1 November 2026 se effective hain.",
-          "who": "Maharashtra mein lifts, escalators, ya moving walks install ya maintain karne wale businesses aur contractors.",
-          "action": "1 November 2026 se naye statutory framework aur licensing obligations ka palan karein.",
-          "deadline": "01 Nov 2026",
-          "source_name": "TaxCorp AI",
-          "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkpYU1hSM0NKbnE2RWwzTm1MZURER2stWmdGUDZWUWxPYXRUbWJ4MEU5NUplM2xnYU5mOWxaVFdObFZFM1JqMkRUSVRMZUpCTHlUcE9YSklURWZ1WHppeXZLZUxKazJuUGVxODhBaWRodU5OR3lBUlAwemdYenpXVHJSZ243Wjdxc2xwOFhJaEdCR09KUms4dC1wUFlfMFhsc2ZCUUsxaw?oc=5"
         }
       ]
     }
