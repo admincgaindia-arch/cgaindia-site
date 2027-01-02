@@ -80,7 +80,7 @@
 })();
 
 /* CGA layout guard: long words (e.g. ACIT/ITO) never push a page sideways */
-(function () { var st = document.createElement('style'); st.textContent = 'h1,h2,h3,h4{overflow-wrap:break-word}'; (document.head || document.documentElement).appendChild(st); })();
+(function () { var st = document.createElement('style'); st.textContent = 'h1,h2,h3,h4{overflow-wrap:break-word}@media(max-width:760px){footer a,.ft-cities a,.ft-legal a,.ft-mail,a[href^="tel:"]:not(.topbar a),a[href^="mailto:"]:not(.topbar a),.crumb a{display:inline-block;padding-top:6px;padding-bottom:6px;min-height:32px}}'; (document.head || document.documentElement).appendChild(st); })();
 
 /* CGA mega menu v2 — rebuilds the Services dropdown on English pages (one place for every service) */
 (function () {
